@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T05:10:53Z",
+ "actualizado": "2026-12-14T05:20:56Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,6 +17,17 @@
      "destino": "AR SLO",
      "desde": "2026-12-14T00:59:23Z",
      "desde_antes": true
+    },
+    {
+     "mmsi": "352002453",
+     "nombre": "MINIMATA",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "calado": 7.2,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-14T04:50:54Z",
+     "desde_antes": false
     }
    ]
   },
@@ -53,6 +64,17 @@
      "destino": "ARSOL",
      "desde": "2026-12-14T00:59:23Z",
      "desde_antes": true
+    },
+    {
+     "mmsi": "563054100",
+     "nombre": "MTM BIG APPLE",
+     "bandera": "SG",
+     "tipo": "tanquero",
+     "eslora": 180.0,
+     "calado": 7.7,
+     "destino": "ARSLO",
+     "desde": "2026-12-14T04:50:54Z",
+     "desde_antes": false
     }
    ]
   },
@@ -421,17 +443,6 @@
    "eslora": 199.0,
    "calado": 7.0,
    "destino": "SAN LORENZO",
-   "desde": "2026-12-14T00:59:23Z",
-   "desde_antes": true
-  },
-  {
-   "mmsi": "636013854",
-   "nombre": "MARCO",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 225.0,
-   "calado": 7.1,
-   "destino": "ARDGU",
    "desde": "2026-12-14T00:59:23Z",
    "desde_antes": true
   },
