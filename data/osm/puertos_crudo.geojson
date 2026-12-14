@@ -48,6 +48,5285 @@
   },
   {
    "type": "Feature",
+   "id": "node/10000665049",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7107494,
+     -33.0934245
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Estación Paraíso",
+    "tags": {
+     "name": "Estación Paraíso",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10007194825",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7801116,
+     -32.6776551
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Barrio Aceitero",
+    "tags": {
+     "name": "Barrio Aceitero",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10054587826",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7576192,
+     -32.7430472
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Villa Robles",
+    "tags": {
+     "name": "Villa Robles",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1005647110",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7640293,
+     -32.7063104
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "San Sebastián",
+    "tags": {
+     "name": "San Sebastián",
+     "place": "suburb",
+     "source_ref": "http://www.mpgsm.gov.ar/"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10096542495",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8516622,
+     -32.5553592
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Campo Timbó - Oliveros",
+    "tags": {
+     "name": "Campo Timbó - Oliveros",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10147556169",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.5384276,
+     -33.1154798
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Vitta",
+    "tags": {
+     "alt_name": "Vitta 1",
+     "contact:website": "https://vittagl.com.ar/",
+     "name": "Vitta",
+     "operator": "Grupo Roma",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10724085325",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8135534,
+     -32.8411593
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Cinco Lagos",
+    "tags": {
+     "alt_name": "5 Lagos",
+     "contact:website": "https://www.cincolagos.com.ar/",
+     "name": "Cinco Lagos",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10856471938",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.5508685,
+     -33.1127791
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Lagos Point",
+    "tags": {
+     "contact:instagram": "lagospoint",
+     "contact:website": "https://lagospoint.com/",
+     "name": "Lagos Point",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10916094451",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7385588,
+     -32.8087025
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Cercano",
+    "tags": {
+     "construction:place": "suburb",
+     "contact:website": "https://barriocercano.com/",
+     "name": "Cercano",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10955743726",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7317466,
+     -33.0797473
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Estancia Piñero",
+    "tags": {
+     "name": "Estancia Piñero",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10955743745",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7333875,
+     -33.0934201
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Lagos de Piñero",
+    "tags": {
+     "name": "Lagos de Piñero",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10990568697",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7105243,
+     -33.1381351
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Neander",
+    "tags": {
+     "name": "Neander",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11012446490",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6857819,
+     -33.0363002
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Los Eucaliptus",
+    "tags": {
+     "name": "Los Eucaliptus",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11197976125",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.618192,
+     -33.0583179
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Centro",
+    "tags": {
+     "alt_name": "Casco Histórico",
+     "name": "Centro",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11198623301",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.5945885,
+     -33.0595632
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Astengo",
+    "tags": {
+     "name": "Astengo",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11198652654",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6901932,
+     -33.0612627
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Villa Rosa",
+    "tags": {
+     "name": "Villa Rosa",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11198652771",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7030249,
+     -33.1057154
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Arbilla II",
+    "tags": {
+     "alt_name": "Arbilla 2",
+     "name": "Arbilla II",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11374553576",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7417682,
+     -32.7803254
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Granaderos",
+    "tags": {
+     "name": "Granaderos",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11548132983",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7191503,
+     -33.1486905
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "El Caramelo",
+    "tags": {
+     "name": "El Caramelo",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11559749942",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7372934,
+     -33.1838421
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Santa Clara",
+    "tags": {
+     "name": "Santa Clara",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11862334004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7878925,
+     -32.7656882
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Vistalba",
+    "tags": {
+     "name": "Vistalba",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11896039096",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.5512977,
+     -33.095465
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Ría",
+    "tags": {
+     "name": "Ría",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12044835688",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.5461907,
+     -33.0912269
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Playa Grande",
+    "tags": {
+     "name": "Playa Grande",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12044835689",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.54824,
+     -33.0882247
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Playa Chica",
+    "tags": {
+     "name": "Playa Chica",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12090445567",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6161642,
+     -33.0464431
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Estación Norte",
+    "tags": {
+     "contact:website": "https://www.jcbasileuo.com.ar/estacion-norte/",
+     "name": "Estación Norte",
+     "operator": "JCB Desarrollos",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12521639577",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.720073,
+     -33.1406416
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Sapiens",
+    "tags": {
+     "name": "Sapiens",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12874180486",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.5629385,
+     -33.1181258
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Gaia",
+    "tags": {
+     "name": "Gaia",
+     "operator": "Rosental Inversiones; GRIT Desarrollos",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13003017163",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8929789,
+     -32.8870473
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Áurea",
+    "tags": {
+     "name": "Áurea",
+     "operator": "Desarrolladora G",
+     "operator:website": "https://desarrolladorag.com.ar/",
+     "place": "suburb",
+     "related_law": "Ordenanza Municipal 1292-25"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13306940145",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.5883553,
+     -33.034497
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Ibai-Ondo",
+    "tags": {
+     "alt_name": "Ibaiondo",
+     "name": "Ibai-Ondo",
+     "place": "suburb",
+     "source_ref:url": "https://vggmunicipalidad.gov.ar/galeria/archivos/revista_vecinales.pdf"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13306940146",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6113577,
+     -33.0362082
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Progreso",
+    "tags": {
+     "name": "Progreso",
+     "place": "suburb",
+     "related_law": "Ordenanza Municipal 2776/21",
+     "related_law:url": "https://concejovgg.gob.ar/ord-no-2776-21-reglamento-de-vecinales-de-villa-gobernador-galvez-y-sus-respectivos-anexos/",
+     "source_ref:url": "https://vggmunicipalidad.gov.ar/galeria/archivos/revista_vecinales.pdf"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13615058842",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7163141,
+     -32.8330823
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Villa del Prado",
+    "tags": {
+     "name": "Villa del Prado",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198407075",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.724921,
+     -32.8886692
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Nuevo Alberdi",
+    "tags": {
+     "is_in:country": "Argentina",
+     "is_in:country_code": "AR",
+     "is_in:state": "Santa Fe",
+     "name": "Nuevo Alberdi",
+     "place": "suburb",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198407551",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8544516,
+     -32.5741774
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Oliveros",
+    "tags": {
+     "name": "Oliveros",
+     "place": "village",
+     "population": "4697",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q2776771",
+     "wikipedia": "es:Oliveros (Santa Fe)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198409888",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.4065545,
+     -33.2432347
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Pavón",
+    "tags": {
+     "name": "Pavón",
+     "place": "village",
+     "population": "1880",
+     "postal_code": "S2918",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q2077993",
+     "wikipedia": "es:Pavón (Santa Fe)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198409902",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8242434,
+     -33.3116666
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Pavón Arriba",
+    "tags": {
+     "name": "Pavón Arriba",
+     "place": "village",
+     "population": "1992",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q9057147",
+     "wikipedia": "es:Pavón Arriba"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198410129",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7708529,
+     -32.9982237
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Pérez",
+    "tags": {
+     "name": "Pérez",
+     "place": "town",
+     "population": "32066",
+     "population:2010": "27439",
+     "population:date": "2022",
+     "postal_code": "S2121",
+     "source:population": "INDEC, Redatam, Cruce múltiple por localidad, tipo de vivienda agrupado, edad en grandes grupos",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "source_ref:population": "https://censo.gob.ar/index.php/datos_definitivos/",
+     "wikidata": "Q7264669",
+     "wikipedia": "es:Pérez (Argentina)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198410838",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7966353,
+     -33.1092111
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Piñero",
+    "tags": {
+     "name": "Piñero",
+     "place": "village",
+     "population": "1816",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q10350156",
+     "wikipedia": "es:Piñero"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198412856",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8968966,
+     -33.1724748
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Pueblo Muñoz",
+    "tags": {
+     "name": "Pueblo Muñoz",
+     "place": "village",
+     "population": "980",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q6090927",
+     "wikipedia": "es:Pueblo Muñoz"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198414346",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7341243,
+     -32.7116197
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Puerto General San Martín",
+    "tags": {
+     "name": "Puerto General San Martín",
+     "place": "town",
+     "population": "17953",
+     "population:date": "2022",
+     "postal_code": "S2202",
+     "source:population": "INDEC, Redatam, Cruce múltiple por localidad, tipo de vivienda agrupado, edad en grandes grupos",
+     "source_ref": "http://www.mpgsm.gov.ar/",
+     "source_ref:population": "https://censo.gob.ar/index.php/datos_definitivos/",
+     "wikidata": "Q2183351",
+     "wikipedia": "es:Puerto General San Martín"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198416484",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7841945,
+     -32.7706675
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Ricardone",
+    "tags": {
+     "name": "Ricardone",
+     "place": "village",
+     "population": "5964",
+     "population:date": "2022",
+     "source:population": "Censo Nacional Argentino 2022",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "source_ref:population": "https://censo.gob.ar/index.php/datos_definitivos/",
+     "wikidata": "Q9069081",
+     "wikipedia": "es:Ricardone"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198417773",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6617024,
+     -32.9593609
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Rosario",
+    "tags": {
+     "name": "Rosario",
+     "name:an": "Rosario",
+     "name:ar": "روزاريو",
+     "name:be": "Расарыа",
+     "name:bg": "Росарио",
+     "name:bn": "রোসারিও",
+     "name:br": "Rosario",
+     "name:ca": "Rosario",
+     "name:ce": "Росарио",
+     "name:de": "Rosario",
+     "name:el": "Ροζάριο",
+     "name:en": "Rosario",
+     "name:es": "Rosario",
+     "name:fa": "روساریو",
+     "name:fi": "Rosario",
+     "name:gl": "Rosario",
+     "name:gn": "Rrosário",
+     "name:he": "רוסאריו",
+     "name:hi": "रोसारियो",
+     "name:hr": "Rosario",
+     "name:hu": "Rosario",
+     "name:hy": "Ռոսարիո",
+     "name:id": "Rosario",
+     "name:io": "Rosario",
+     "name:it": "Rosario",
+     "name:ja": "ロサリオ",
+     "name:jv": "Rosario",
+     "name:ka": "როსარიო",
+     "name:kk": "Росарио",
+     "name:kn": "ರೊಸಾರ್ಯೋ",
+     "name:ko": "로사리오",
+     "name:ky": "Росарио",
+     "name:la": "Rosariensis",
+     "name:lo": "ໂຣຊາຣິໂອ",
+     "name:lt": "Rosarijas",
+     "name:mi": "Rosario",
+     "name:ml": "റോസാരിയോ",
+     "name:mn": "Росарио",
+     "name:mr": "रोझारियो",
+     "name:nb": "Rosario",
+     "name:nl": "Rosario",
+     "name:oc": "Rosario",
+     "name:os": "Росарио",
+     "name:pt": "Rosário",
+     "name:qu": "Rosario",
+     "name:ru": "Росарио",
+     "name:sr": "Росарио",
+     "name:th": "โรซาริโอ",
+     "name:tl": "Rosario",
+     "name:tt": "Росарио",
+     "name:uk": "Росаріо",
+     "name:ur": "روساریو",
+     "name:wal": "Roosaariyo",
+     "name:zh": "罗萨里奥",
+     "place": "city",
+     "population": "1030069",
+     "population:date": "2022",
+     "ref:LOCODE": "ARROS",
+     "source:name:oc": "Lo Congrès",
+     "source:population": "Censo Nacional Argentino 2022;INDEC, Redatam, Cruce múltiple por localidad, tipo de vivienda agrupado, edad en grandes grupos",
+     "source_ref:population": "https://censo.gob.ar/index.php/datos_definitivos/",
+     "wikidata": "Q52535",
+     "wikipedia": "es:Rosario (Argentina)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198417906",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.4589616,
+     -33.3355941
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Rueda",
+    "tags": {
+     "name": "Rueda",
+     "place": "village",
+     "population": "626",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q3198220",
+     "wikipedia": "es:Rueda (Santa Fe)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198421733",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.743091,
+     -32.7454865
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "San Lorenzo",
+    "tags": {
+     "name": "San Lorenzo",
+     "place": "town",
+     "population": "50719",
+     "population:date": "2022",
+     "source:population": "INDEC, Redatam, Cruce múltiple por localidad, tipo de vivienda agrupado, edad en grandes grupos",
+     "source_ref": "http://geoengine.nga.mil/ftpdir/archive/vpf_data/v0soa.tar.gz",
+     "source_ref:population": "https://censo.gob.ar/index.php/datos_definitivos/",
+     "wikidata": "Q52546",
+     "wikipedia": "es:San Lorenzo (Santa Fe)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198422475",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2165909,
+     -33.3277089
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "San Nicolás de los Arroyos",
+    "tags": {
+     "name": "San Nicolás de los Arroyos",
+     "name:el": "Σαν Νικολάς ντε λος Αρόγιος",
+     "name:ru": "Сан-Николас-де-лос-Арройос",
+     "place": "city",
+     "population": "133602",
+     "postal_code": "2900",
+     "short_name": "San Nicolás",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q377965",
+     "wikipedia": "es:San Nicolás de los Arroyos"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198427206",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7553007,
+     -33.0242175
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Soldini",
+    "tags": {
+     "name": "Soldini",
+     "place": "village",
+     "population": "4302",
+     "population:date": "2022",
+     "source:population": "Censo Nacional Argentino 2022",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "source_ref:population": "https://censo.gob.ar/index.php/datos_definitivos/",
+     "wikidata": "Q7557446",
+     "wikipedia": "es:Soldini"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198429404",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.3099856,
+     -33.3101025
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Theobald",
+    "tags": {
+     "name": "Theobald",
+     "place": "village",
+     "population": "529",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q3523645",
+     "wikipedia": "es:Theobald"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198431999",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7059966,
+     -33.2637886
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Pueblo Uranga",
+    "tags": {
+     "name": "Pueblo Uranga",
+     "place": "village",
+     "population": "927",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q7899638",
+     "wikipedia": "es:Pueblo Uranga"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198432831",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8402419,
+     -32.8254578
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Vicente Echeverría",
+    "tags": {
+     "name": "Vicente Echeverría",
+     "place": "suburb",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q16646073",
+     "wikipedia": "es:Vicente Echeverría"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198433206",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6641381,
+     -33.1759838
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Villa Amelia",
+    "tags": {
+     "name": "Villa Amelia",
+     "place": "village",
+     "population": "1342",
+     "population:date": "2010",
+     "source:population": "https://es.wikipedia.org/wiki/Departamento_Rosario",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q7930267",
+     "wikipedia": "es:Villa Amelia"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198433736",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.3298225,
+     -33.227206
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Villa Constitución",
+    "tags": {
+     "name": "Villa Constitución",
+     "place": "town",
+     "population": "52204",
+     "population:date": "2022",
+     "postal_code": "2919",
+     "source:population": "INDEC, Redatam, Cruce múltiple por localidad, tipo de vivienda agrupado, edad en grandes grupos",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q2584195",
+     "wikipedia": "es:Villa Constitución"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198435044",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7232614,
+     -32.8039899
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Villa Margarita",
+    "tags": {
+     "name": "Villa Margarita",
+     "place": "suburb",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198435657",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7286981,
+     -32.8672618
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Autostrada",
+    "tags": {
+     "alt_name": "Villa Parque",
+     "name": "Autostrada",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198437352",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8788584,
+     -33.0185383
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Zavalla",
+    "tags": {
+     "name": "Zavalla",
+     "place": "village",
+     "population": "5166",
+     "population:date": "2010",
+     "source:population": "https://es.wikipedia.org/wiki/Departamento_Rosario",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q8067205",
+     "wikipedia": "es:Zavalla"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198437485",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8365105,
+     -33.2417179
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Acebal",
+    "tags": {
+     "name": "Acebal",
+     "place": "village",
+     "population": "5377",
+     "population:date": "2010",
+     "source:population": "https://es.wikipedia.org/wiki/Departamento_Rosario",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q2529861",
+     "wikipedia": "es:Acebal"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198438109",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6364048,
+     -33.2405944
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Albarellos",
+    "tags": {
+     "name": "Albarellos",
+     "place": "village",
+     "population": "324",
+     "population:date": "2010",
+     "source:population": "https://es.wikipedia.org/wiki/Departamento_Rosario",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q8193296",
+     "wikipedia": "es:Albarellos (Argentina)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198438135",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8159601,
+     -32.7046372
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Aldao",
+    "tags": {
+     "name": "Aldao",
+     "place": "village",
+     "population": "727",
+     "population:date": "2010",
+     "source:population": "Wikipedia",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q4713435",
+     "wikipedia": "es:Aldao (departamento San Lorenzo)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198438741",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8021185,
+     -33.1305513
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Álvarez",
+    "tags": {
+     "name": "Álvarez",
+     "place": "village",
+     "population": "6175",
+     "population:date": "2010",
+     "source:population": "https://es.wikipedia.org/wiki/Departamento_Rosario",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q2234585",
+     "wikipedia": "es:Álvarez (Santa Fe)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198438811",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6196127,
+     -33.057523
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Alvear",
+    "tags": {
+     "name": "Alvear",
+     "place": "village",
+     "population": "8349",
+     "population:date": "2022",
+     "source:population": "Censo Nacional Argentino 2022",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "source_ref:population": "https://censo.gob.ar/index.php/datos_definitivos/",
+     "wikidata": "Q8196822",
+     "wikipedia": "es:Alvear (Santa Fe)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198439058",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8753866,
+     -32.669687
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Pueblo Andino",
+    "tags": {
+     "name": "Pueblo Andino",
+     "place": "village",
+     "population": "2226",
+     "short_name": "Andino",
+     "source": "Wikipedia",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q5577257",
+     "wikipedia": "es:Pueblo Andino"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198439590",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.5082223,
+     -33.154614
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Arroyo Seco",
+    "tags": {
+     "name": "Arroyo Seco",
+     "place": "town",
+     "population": "22956",
+     "population:date": "2022",
+     "postal_code": "S2128",
+     "source:population": "INDEC, Redatam, Cruce múltiple por localidad, tipo de vivienda agrupado, edad en grandes grupos",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "source_ref:population": "https://censo.gob.ar/index.php/datos_definitivos/",
+     "wikidata": "Q974987",
+     "wikipedia": "es:Arroyo Seco"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198440728",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7344107,
+     -32.6995924
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Esther",
+    "tags": {
+     "name": "Esther",
+     "place": "suburb",
+     "source_ref": "http://www.mpgsm.gov.ar/"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198442024",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7166716,
+     -32.8166653
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Capitán Bermúdez",
+    "tags": {
+     "name": "Capitán Bermúdez",
+     "place": "town",
+     "population": "30564",
+     "population:date": "2022",
+     "source:population": "Censo Nacional Argentino 2022",
+     "source_ref": "http://es.wikipedia.org/wiki/Capit%C3%A1n_Berm%C3%BAdez",
+     "source_ref:population": "https://censo.gob.ar/index.php/datos_definitivos/",
+     "wikidata": "Q1620664",
+     "wikipedia": "es:Capitán Bermúdez"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198442257",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.811795,
+     -33.235991
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Carmen del Sauce",
+    "tags": {
+     "name": "Carmen del Sauce",
+     "place": "village",
+     "population": "889",
+     "population:date": "2010",
+     "source:population": "https://es.wikipedia.org/wiki/Departamento_Rosario",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q5752727",
+     "wikipedia": "es:Carmen del Sauce"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198446216",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6028608,
+     -33.3156267
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Coronel Bogado",
+    "tags": {
+     "name": "Coronel Bogado",
+     "place": "village",
+     "population": "2267",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q8351103",
+     "wikipedia": "es:Coronel Bogado (Argentina)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198446315",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7220645,
+     -33.1835265
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Coronel Domínguez",
+    "tags": {
+     "name": "Coronel Domínguez",
+     "official_name": "Coronel Rodolfo S. Domínguez",
+     "place": "village",
+     "population": "1091",
+     "population:date": "2010",
+     "source:population": "https://es.wikipedia.org/wiki/Departamento_Rosario",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q5788817",
+     "wikipedia": "es:Coronel Rodolfo S. Domínguez"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198449511",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.3803274,
+     -33.2605466
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Empalme Villa Constitución",
+    "tags": {
+     "name": "Empalme Villa Constitución",
+     "place": "village",
+     "population": "6410",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q2195040",
+     "wikipedia": "es:Empalme Villa Constitución"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198450114",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.5640762,
+     -33.0788574
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Pueblo Esther",
+    "tags": {
+     "name": "Pueblo Esther",
+     "place": "town",
+     "population": "12552",
+     "population:date": "2022",
+     "population:source": "https://www.santafe.gob.ar/noticias/noticia/263847/",
+     "source:population": "Censo Nacional Argentino 2022",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "source_ref:population": "https://censo.gob.ar/index.php/datos_definitivos/",
+     "wikidata": "Q5408077",
+     "wikipedia": "es:Pueblo Esther"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198450437",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.469476,
+     -33.1937547
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Fighiera",
+    "tags": {
+     "name": "Fighiera",
+     "place": "village",
+     "population": "5028",
+     "population:date": "2010",
+     "source:population": "https://es.wikipedia.org/wiki/Departamento_Rosario",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q5861895",
+     "wikipedia": "es:Fighiera"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198450709",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7295083,
+     -32.7874256
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Fray Luis Beltran",
+    "tags": {
+     "name": "Fray Luis Beltran",
+     "old_name": "Puerto Borgui",
+     "place": "town",
+     "population": "18399",
+     "population:date": "2022",
+     "source:population": "Censo Nacional Argentino 2022; INDEC, Redatam, Cruce múltiple por localidad, tipo de vivienda agrupado, edad en grandes grupos",
+     "source_ref": "http://es.wikipedia.org/wiki/Fray_Luis_Beltr%C3%A1n_(Santa_Fe)",
+     "source_ref:population": "https://censo.gob.ar/index.php/datos_definitivos/",
+     "wikidata": "Q5493943",
+     "wikipedia": "es:Fray Luis Beltrán (Santa Fe)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198450872",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8105603,
+     -32.9168704
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Funes",
+    "tags": {
+     "name": "Funes",
+     "name:ar": "فونيس",
+     "name:es": "Funes",
+     "name:ja": "フーネス",
+     "name:ru": "Фунес",
+     "place": "town",
+     "population": "38167",
+     "population:date": "2022",
+     "postal_code": "S2132",
+     "source:population": "Censo Nacional Argentino 2022; INDEC, Redatam, Cruce múltiple por localidad, tipo de vivienda agrupado, edad en grandes grupos",
+     "source_ref:population": "https://censo.gob.ar/index.php/datos_definitivos/",
+     "wikidata": "Q2370892",
+     "wikipedia": "es:Funes (Santa Fe)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198451493",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.5637198,
+     -33.1104302
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "General Lagos",
+    "tags": {
+     "name": "General Lagos",
+     "place": "village",
+     "population": "5073",
+     "population:date": "2022",
+     "source:population": "Censo Nacional Argentino 2022",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "source_ref:population": "https://censo.gob.ar/index.php/datos_definitivos/",
+     "wikidata": "Q2086578",
+     "wikipedia": "es:General Lagos (Argentina)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198451723",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.633744,
+     -33.0250796
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Villa Gobernador Gálvez",
+    "tags": {
+     "name": "Villa Gobernador Gálvez",
+     "place": "town",
+     "population": "92147",
+     "population:date": "2022",
+     "postal_code": "S2124",
+     "short_name": "VGG",
+     "source:population": "Censo Nacional Argentino 2022",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "source_ref:population": "https://censo.gob.ar/index.php/datos_definitivos/",
+     "wikidata": "Q2280502",
+     "wikipedia": "es:Villa Gobernador Gálvez"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198451921",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7074143,
+     -32.8547765
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Granadero Baigorria",
+    "tags": {
+     "name": "Granadero Baigorria",
+     "place": "town",
+     "population": "44098",
+     "population:date": "2022",
+     "short_name": "Baigorria",
+     "source:population": "Censo Nacional Argentino 2022; INDEC, Redatam, Cruce múltiple por localidad, tipo de vivienda agrupado, edad en grandes grupos",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "source_ref:population": "https://censo.gob.ar/index.php/datos_definitivos/",
+     "wikidata": "Q5594127",
+     "wikipedia": "es:Granadero Baigorria (Santa Fe)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198452428",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6882285,
+     -33.0164511
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Tio Rolo",
+    "tags": {
+     "name": "Tio Rolo",
+     "place": "suburb",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198452455",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7893617,
+     -32.8523641
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Ybarlucea",
+    "tags": {
+     "alt_name": "Ibarlucea",
+     "contact:facebook": "ComunaYbarlucea",
+     "contact:website": "https://ybarlucea.gob.ar/",
+     "name": "Ybarlucea",
+     "name:etymology": "Juan Manuel y Rita de Ybarlucea",
+     "official_name": "Ybarlucea",
+     "place": "village",
+     "population": "9224",
+     "population:2010": "4402",
+     "population:date": "2022",
+     "reg_name": "Ibarlucea",
+     "source:population": "Censo Nacional Argentino 2022",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "source_ref:population": "https://censo.gob.ar/index.php/datos_definitivos/",
+     "wikidata": "Q9299721",
+     "wikipedia": "es:Ibarlucea"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/198453609",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7957434,
+     -32.6674546
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Timbúes",
+    "tags": {
+     "name": "Timbúes",
+     "place": "village",
+     "population": "4294",
+     "population:date": "2010",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q2480148",
+     "wikipedia": "es:Timbúes (localidad)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1993917836",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7669678,
+     -32.9120008
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "San Eduardo",
+    "tags": {
+     "name": "San Eduardo",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1993923765",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6919153,
+     -32.8786779
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "La Florida",
+    "tags": {
+     "name": "La Florida",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1993925016",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6931818,
+     -32.8950913
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Alberdi",
+    "tags": {
+     "name": "Alberdi",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1993944977",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.751632,
+     -32.904786
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Hostal del Sol",
+    "tags": {
+     "name": "Hostal del Sol",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1993944980",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7639058,
+     -32.9050202
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Hostal del Sol Oeste",
+    "tags": {
+     "name": "Hostal del Sol Oeste",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1993946803",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.731891,
+     -32.9117036
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "7 de Septiembre",
+    "tags": {
+     "name": "7 de Septiembre",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1993951279",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7381781,
+     -32.9185666
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Fisherton",
+    "tags": {
+     "name": "Fisherton",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1993998365",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7359839,
+     -32.9383628
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Lomas de Fisherton",
+    "tags": {
+     "name": "Lomas de Fisherton",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1993999625",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7313705,
+     -32.9342027
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Antártida Argentina",
+    "tags": {
+     "name": "Antártida Argentina",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994016235",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6922182,
+     -32.9315902
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Ludueña",
+    "tags": {
+     "name": "Ludueña",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994026795",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.68773,
+     -32.9064347
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Domingo Faustino Sarmiento",
+    "tags": {
+     "name": "Domingo Faustino Sarmiento",
+     "place": "suburb",
+     "short_name": "Sarmiento"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994027659",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6771085,
+     -32.9165766
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Lisandro de la Torre",
+    "tags": {
+     "alt_name": "Lisandro de la Torre (Arroyito)",
+     "name": "Lisandro de la Torre",
+     "old_name": "Arroyito",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994029797",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6701562,
+     -32.9243398
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Islas Malvinas",
+    "tags": {
+     "alt_name": "Las Malvinas",
+     "name": "Islas Malvinas",
+     "old_name": "Refinería",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994054592",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6470486,
+     -32.9616438
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Abasto",
+    "tags": {
+     "name": "Abasto",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994054593",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6307193,
+     -32.9656226
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Republica de la Sexta",
+    "tags": {
+     "name": "Republica de la Sexta",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994054717",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6372639,
+     -32.9764777
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "General San Martín",
+    "tags": {
+     "name": "General San Martín",
+     "official_name": "General San Martín",
+     "old_name": "Tablada",
+     "place": "suburb",
+     "short_name": "San Martín",
+     "wikidata": "Q5720462",
+     "wikipedia": "es:Tablada (barrio de Rosario)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994058564",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6708274,
+     -33.0021824
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Las Delicias",
+    "tags": {
+     "name": "Las Delicias",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994059322",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6525696,
+     -32.999483
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Tiro Suizo",
+    "tags": {
+     "name": "Tiro Suizo",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994065046",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6537685,
+     -32.9818632
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Domingo Matheu",
+    "tags": {
+     "name": "Domingo Matheu",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994065047",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6558929,
+     -32.9898367
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "La Guardia",
+    "tags": {
+     "name": "La Guardia",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994115704",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6879026,
+     -32.9248871
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Industrial",
+    "tags": {
+     "name": "Industrial",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994116706",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7069312,
+     -32.9211317
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Empalme Graneros",
+    "tags": {
+     "name": "Empalme Graneros",
+     "name:etymology:wikidata": "Q118645708",
+     "place": "suburb",
+     "wikidata": "Q5831594",
+     "wikipedia": "es:Empalme Graneros"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994117431",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7184732,
+     -32.9166597
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Larrea",
+    "tags": {
+     "name": "Larrea",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994136093",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7342092,
+     -32.9066023
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Newbery",
+    "tags": {
+     "name": "Newbery",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994267033",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6393711,
+     -33.0112463
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Magnano",
+    "tags": {
+     "name": "Magnano",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994267034",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6456553,
+     -33.0115296
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Vicente Lopez y Planes",
+    "tags": {
+     "name": "Vicente Lopez y Planes",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994268888",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6304213,
+     -32.9539062
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Martin",
+    "tags": {
+     "name": "Martin",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994269328",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6608482,
+     -32.9484144
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Nuestra Señora de Lourdes",
+    "tags": {
+     "name": "Nuestra Señora de Lourdes",
+     "place": "suburb",
+     "short_name": "Lourdes"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994270958",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6596801,
+     -32.9382096
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Alberto Olmedo",
+    "tags": {
+     "alt_name": "Pichincha",
+     "name": "Alberto Olmedo",
+     "official_name": "Alberto Olmedo",
+     "old_name": "Pichincha",
+     "place": "suburb",
+     "wikidata": "Q4863746",
+     "wikipedia": "es:Pichincha (Rosario)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994273838",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.671627,
+     -32.935121
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Luis Agote",
+    "tags": {
+     "name": "Luis Agote",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994277670",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7133596,
+     -32.9409711
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Belgrano",
+    "tags": {
+     "name": "Belgrano",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994278767",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7184666,
+     -32.9236457
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Fisherton Industrial",
+    "tags": {
+     "name": "Fisherton Industrial",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994280399",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6983631,
+     -32.9425962
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Azcuénaga",
+    "tags": {
+     "name": "Azcuénaga",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994280517",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6823748,
+     -32.9436002
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Echesortu",
+    "tags": {
+     "name": "Echesortu",
+     "official_name": "Echesortu",
+     "old_name": "Remedios Escalada de San Martín",
+     "place": "suburb",
+     "wikidata": "Q615705",
+     "wikipedia": "es:Echesortu"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994280800",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6820314,
+     -32.95435
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Cinco Esquinas",
+    "tags": {
+     "name": "Cinco Esquinas",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994280817",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6680196,
+     -32.9588511
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Parque",
+    "tags": {
+     "name": "Parque",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994282073",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7043026,
+     -32.9548505
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Villa Urquiza",
+    "tags": {
+     "name": "Villa Urquiza",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994282549",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.700639,
+     -32.966975
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Triángulo",
+    "tags": {
+     "name": "Triángulo",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994282671",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6808064,
+     -32.9667511
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Bella Vista",
+    "tags": {
+     "name": "Bella Vista",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994284055",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6999252,
+     -32.977606
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Moderno",
+    "tags": {
+     "name": "Moderno",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994284565",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6785104,
+     -32.977462
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Alvear",
+    "tags": {
+     "name": "Alvear",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994285316",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6633377,
+     -32.968365
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Jorge Cura",
+    "tags": {
+     "name": "Jorge Cura",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994285329",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6705536,
+     -32.9699773
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Parque Casado",
+    "tags": {
+     "name": "Parque Casado",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994285903",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6840251,
+     -33.0019753
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Hume",
+    "tags": {
+     "name": "Hume",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994286809",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6277416,
+     -32.9999418
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Saladillo",
+    "tags": {
+     "name": "Saladillo",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994287392",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6242302,
+     -32.9949944
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Esteban Echeverría",
+    "tags": {
+     "name": "Esteban Echeverría",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994306670",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7211951,
+     -32.9650858
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Godoy",
+    "tags": {
+     "name": "Godoy",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1994340706",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.731555,
+     -32.8813538
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Cristalería",
+    "tags": {
+     "name": "Cristalería",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1998205722",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7982301,
+     -32.905751
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Funes City",
+    "tags": {
+     "name": "Funes City",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2004728492",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8602426,
+     -32.9006406
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Funes Town",
+    "tags": {
+     "name": "Funes Town",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2004728552",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8689924,
+     -32.902983
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Los Indios",
+    "tags": {
+     "name": "Los Indios",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2004729079",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8725519,
+     -32.8973732
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Acequias del Aire",
+    "tags": {
+     "name": "Acequias del Aire",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2004729109",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8835997,
+     -32.8967278
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Las Acequias",
+    "tags": {
+     "name": "Las Acequias",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2004729988",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.866955,
+     -32.8974411
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "La Estancia II",
+    "tags": {
+     "name": "La Estancia II",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2006438552",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6402892,
+     -32.9458867
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Centro",
+    "tags": {
+     "name": "Centro",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2456380797",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8104406,
+     -32.9049693
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Zona 5",
+    "tags": {
+     "name": "Zona 5",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2456380798",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8566441,
+     -32.9169518
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Profesional Country Club",
+    "tags": {
+     "contact:website": "http://www.pccfunes.com.ar/",
+     "name": "Profesional Country Club",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2456380895",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8101753,
+     -32.8993832
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Funes Norte",
+    "tags": {
+     "name": "Funes Norte",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2456381214",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8279882,
+     -32.9433852
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Kentucky",
+    "tags": {
+     "alt_name": "Barrio Kentucky",
+     "contact:website": "http://www.kcc.com.ar/",
+     "name": "Kentucky",
+     "official_name": "Kentucky Club de Campo",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2456381693",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7898451,
+     -32.9254894
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Los Solares",
+    "tags": {
+     "alt_name": "Solares del Rosario",
+     "name": "Los Solares",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2512227267",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8769982,
+     -32.9079895
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Cotos de la Alameda",
+    "tags": {
+     "name": "Cotos de la Alameda",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2565628944",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8219432,
+     -32.6381581
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Villa La Ribera",
+    "tags": {
+     "name": "Villa La Ribera",
+     "place": "suburb",
+     "population": "408",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q6162216",
+     "wikipedia": "es:Villa La Ribera"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2570824651",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8554641,
+     -32.9115283
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Zona 8",
+    "tags": {
+     "alt_name": "Sección 8",
+     "name": "Zona 8",
+     "official_name": "Zona catastral 8",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2590610594",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8548876,
+     -32.9280383
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Don Mateo",
+    "tags": {
+     "name": "Don Mateo",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2632676775",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8931158,
+     -32.9311574
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Tierra de Sueños 2",
+    "tags": {
+     "name": "Tierra de Sueños 2",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2632676776",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8847513,
+     -32.9475797
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Tierra de Sueños 3",
+    "tags": {
+     "name": "Tierra de Sueños 3",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2664153203",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8810682,
+     -32.8867796
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Las Tardes",
+    "tags": {
+     "name": "Las Tardes",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2670848630",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8079444,
+     -32.8369722
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Estancia La Rinconada",
+    "tags": {
+     "contact:website": "http://estancialarinconada.com.ar/",
+     "name": "Estancia La Rinconada",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2684517693",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8103388,
+     -32.9173262
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Zona 1",
+    "tags": {
+     "name": "Zona 1",
+     "official_name": "Zona catastral 1",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2684517694",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8104598,
+     -32.9263146
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Zona 2",
+    "tags": {
+     "name": "Zona 2",
+     "official_name": "Zona catastral 2",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2684517695",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7911165,
+     -32.9218797
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Zona 3",
+    "tags": {
+     "name": "Zona 3",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2684517696",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7801485,
+     -32.9261607
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Zona 4",
+    "tags": {
+     "name": "Zona 4",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2684517697",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8317612,
+     -32.9147952
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Zona 6",
+    "tags": {
+     "name": "Zona 6",
+     "official_name": "Zona catastral 6",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2684517698",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8317528,
+     -32.9211135
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Zona 7",
+    "tags": {
+     "name": "Zona 7",
+     "official_name": "Zona catastral 7",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2684517699",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8554626,
+     -32.9206756
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Zona 9",
+    "tags": {
+     "name": "Zona 9",
+     "official_name": "Zona catastral 9",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2709489818",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6973957,
+     -33.0108458
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Mercedes de San Martín",
+    "tags": {
+     "name": "Mercedes de San Martín",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2823215185",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7537944,
+     -32.9442671
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Tango",
+    "tags": {
+     "name": "Tango",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2965189276",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6523433,
+     -32.9713845
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "España y Hospitales",
+    "tags": {
+     "name": "España y Hospitales",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2977902645",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7248571,
+     -32.8803611
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Roberto Fontanarrosa",
+    "tags": {
+     "is_in:city": "Rosario",
+     "name": "Roberto Fontanarrosa",
+     "old_name": "Zona Cero",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2983097936",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7315058,
+     -32.7429488
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Combate",
+    "tags": {
+     "name": "Combate",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2983097940",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7393756,
+     -32.7307751
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Islas Malvinas",
+    "tags": {
+     "name": "Islas Malvinas",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2983097943",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7413051,
+     -32.754816
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Mariano Moreno",
+    "tags": {
+     "name": "Mariano Moreno",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2983097944",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7497843,
+     -32.7490283
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Mitre",
+    "tags": {
+     "name": "Mitre",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2983097949",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7401598,
+     -32.7463885
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Remedios de Escalada",
+    "tags": {
+     "name": "Remedios de Escalada",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2983097954",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7374078,
+     -32.7645333
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Villa Felisa",
+    "tags": {
+     "name": "Villa Felisa",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2983097996",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7337598,
+     -32.7540394
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "17 de Agosto",
+    "tags": {
+     "name": "17 de Agosto",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2983097999",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7498934,
+     -32.731422
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "3 de Febrero",
+    "tags": {
+     "name": "3 de Febrero",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3020735668",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7279173,
+     -32.9451452
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Altos de Mendoza",
+    "tags": {
+     "name": "Altos de Mendoza",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3051113564",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7745721,
+     -32.7049294
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Tierra de Sueños",
+    "tags": {
+     "name": "Tierra de Sueños",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3052773112",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8160199,
+     -32.6412095
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Villa Elvira",
+    "tags": {
+     "is_in:city": "Timbúes",
+     "name": "Villa Elvira",
+     "place": "suburb",
+     "population": "297",
+     "source": "Wikipedia",
+     "wikidata": "Q6162145",
+     "wikipedia": "es:Villa Elvira (Santa Fe)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3057673807",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7449403,
+     -32.8937016
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Parque Habitacional Bouchard",
+    "tags": {
+     "name": "Parque Habitacional Bouchard",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3331142141",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7454063,
+     -32.9362031
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "El Gráfico",
+    "tags": {
+     "name": "El Gráfico",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3348398631",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7163475,
+     -33.0849567
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Campiñas de Piñero",
+    "tags": {
+     "name": "Campiñas de Piñero",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3351168687",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6967745,
+     -33.091519
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Arbilla",
+    "tags": {
+     "name": "Arbilla",
+     "place": "suburb",
+     "population": "427",
+     "population:date": "2010",
+     "wikidata": "Q5702406",
+     "wikipedia": "es:Arbilla"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3404841719",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7054102,
+     -32.8877996
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "La Cerámica",
+    "tags": {
+     "name": "La Cerámica",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3406354041",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.4779207,
+     -33.1598828
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Tierra de Sueños Ciudad Náutica",
+    "tags": {
+     "name": "Tierra de Sueños Ciudad Náutica",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3594707200",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6372273,
+     -32.9874619
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "General Las Heras",
+    "tags": {
+     "name": "General Las Heras",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3595267451",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6497294,
+     -33.0134964
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Bernardo de Irigoyen",
+    "tags": {
+     "name": "Bernardo de Irigoyen",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3595267452",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6486416,
+     -33.018478
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "La Granada",
+    "tags": {
+     "name": "La Granada",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3595267453",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6317469,
+     -33.0054044
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Parque Regional Sur",
+    "tags": {
+     "name": "Parque Regional Sur",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3656156334",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7299836,
+     -32.8749265
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Celedonio Escalada",
+    "tags": {
+     "name": "Celedonio Escalada",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3656156336",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.756105,
+     -32.9383422
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Los Unidos",
+    "tags": {
+     "name": "Los Unidos",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3725152398",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7314438,
+     -32.7160301
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Centro",
+    "tags": {
+     "name": "Centro",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3725152399",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7383443,
+     -32.7146734
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Iturralde",
+    "tags": {
+     "name": "Iturralde",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4023962662",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6558304,
+     -33.016756
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Las Flores",
+    "tags": {
+     "name": "Las Flores",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4682588300",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8481109,
+     -32.5558035
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Campo Timbó - Timbúes",
+    "tags": {
+     "name": "Campo Timbó - Timbúes",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4804535313",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6108065,
+     -33.053443
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Estación Alvear",
+    "tags": {
+     "contact:website": "https://www.jcbasileuo.com.ar/estacion-alvear/",
+     "name": "Estación Alvear",
+     "operator": "JCB Desarrollos",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/547562983",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6404916,
+     -33.0063877
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Presidente Roque Saenz Peña",
+    "tags": {
+     "name": "Presidente Roque Saenz Peña",
+     "place": "suburb",
+     "short_name": "Roque Sáenz Peña"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5540185862",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.3892708,
+     -33.2522903
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Barrio Mitre",
+    "tags": {
+     "name": "Barrio Mitre",
+     "place": "suburb",
+     "population": "816",
+     "postal_code": "S2918",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q5720658",
+     "wikipedia": "es:Barrio Mitre (Santa Fe)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5540196941",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.5064243,
+     -33.1303503
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Puerto Arroyo Seco",
+    "tags": {
+     "alt_name": "Pavón",
+     "name": "Puerto Arroyo Seco",
+     "place": "village",
+     "population": "413",
+     "postal_code": "S2128",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q6091958",
+     "wikipedia": "es:Puerto Arroyo Seco"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5594661579",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6353688,
+     -33.0770237
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Monte Flores",
+    "tags": {
+     "name": "Monte Flores",
+     "place": "village",
+     "population": "166",
+     "source_ref": "http://earth-info.nga.mil/gns/html/cntyfile/ar.zip",
+     "wikidata": "Q6022407",
+     "wikipedia": "es:Monte Flores"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/568959581",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.739499,
+     -32.9697069
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Cabin 9",
+    "tags": {
+     "name": "Cabin 9",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5893667695",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.3167224,
+     -33.3492433
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "La Emilia",
+    "tags": {
+     "name": "La Emilia",
+     "place": "village",
+     "population": "5325",
+     "postal_code": "2901",
+     "wikidata": "Q10751058",
+     "wikipedia": "es:La Emilia"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5896694923",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2389705,
+     -33.3472447
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Lanza",
+    "tags": {
+     "name": "Lanza",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5896798663",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2273083,
+     -33.3484187
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Mitre",
+    "tags": {
+     "name": "Mitre",
+     "place": "suburb",
+     "postal_code": "2900"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5896826383",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2348185,
+     -33.3430412
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Oeste",
+    "tags": {
+     "name": "Oeste",
+     "place": "suburb",
+     "postal_code": "2900"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5897310824",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2022779,
+     -33.346698
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "San Isidro",
+    "tags": {
+     "name": "San Isidro",
+     "place": "suburb",
+     "postal_code": "2900"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5897413132",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2052605,
+     -33.3446276
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Don Bosco",
+    "tags": {
+     "name": "Don Bosco",
+     "place": "suburb",
+     "postal_code": "2900"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5897439601",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2086831,
+     -33.3396353
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Urquiza",
+    "tags": {
+     "name": "Urquiza",
+     "old_name": "El Abrojal",
+     "place": "suburb",
+     "postal_code": "2900"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5897503493",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2220485,
+     -33.3361037
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Centro",
+    "tags": {
+     "name": "Centro",
+     "place": "suburb",
+     "postal_code": "2900"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5897509070",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2253181,
+     -33.3235449
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Santuario",
+    "tags": {
+     "name": "Santuario",
+     "place": "suburb",
+     "postal_code": "2900"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5897541826",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2289391,
+     -33.3273549
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "14 de Abril",
+    "tags": {
+     "name": "14 de Abril",
+     "place": "suburb",
+     "postal_code": "2900"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5897564943",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2326083,
+     -33.3338628
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "José Ingenieros",
+    "tags": {
+     "name": "José Ingenieros",
+     "place": "suburb",
+     "postal_code": "2900"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5897642742",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2390886,
+     -33.3263329
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "La Loma",
+    "tags": {
+     "name": "La Loma",
+     "place": "suburb",
+     "postal_code": "2900"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5897710794",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2106357,
+     -33.349781
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Juan XXIII",
+    "tags": {
+     "name": "Juan XXIII",
+     "place": "suburb",
+     "postal_code": "2900"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5897731090",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2155495,
+     -33.3465187
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Las Flores",
+    "tags": {
+     "name": "Las Flores",
+     "place": "suburb",
+     "postal_code": "2900"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5897758454",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2352262,
+     -33.3245221
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "San Pablo",
+    "tags": {
+     "name": "San Pablo",
+     "old_name": "14 de Abril I",
+     "place": "suburb",
+     "postal_code": "2900"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5897770460",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.233016,
+     -33.3179059
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Alto Verde",
+    "tags": {
+     "name": "Alto Verde",
+     "place": "suburb",
+     "postal_code": "2900"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5897787772",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2293897,
+     -33.3174038
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Prado Español",
+    "tags": {
+     "name": "Prado Español",
+     "place": "suburb",
+     "postal_code": "2900"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5897853979",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2397215,
+     -33.3157721
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Santa Clara",
+    "tags": {
+     "name": "Santa Clara",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5897855739",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2415991,
+     -33.3152521
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "25 de Mayo",
+    "tags": {
+     "name": "25 de Mayo",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5897894203",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2524996,
+     -33.3158976
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Moreno",
+    "tags": {
+     "name": "Moreno",
+     "place": "suburb",
+     "postal_code": "2900"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5897912164",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2478862,
+     -33.311594
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Suizo",
+    "tags": {
+     "name": "Suizo",
+     "place": "suburb",
+     "postal_code": "2900"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5897937399",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2499247,
+     -33.307882
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "San Martín",
+    "tags": {
+     "name": "San Martín",
+     "place": "suburb",
+     "postal_code": "2900"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5897978856",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2638936,
+     -33.2981618
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Las Mellizas",
+    "tags": {
+     "name": "Las Mellizas",
+     "place": "suburb",
+     "postal_code": "2900"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5898102810",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2435518,
+     -33.3061963
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Parque Sarmiento",
+    "tags": {
+     "name": "Parque Sarmiento",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/5976851543",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6060482,
+     -33.0582385
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "EcoPueblo",
+    "tags": {
+     "name": "EcoPueblo",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6020717080",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7138771,
+     -32.8623264
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "San Miguel",
+    "tags": {
+     "name": "San Miguel",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6020717081",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7061416,
+     -32.8617992
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Centro",
+    "tags": {
+     "name": "Centro",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6020717082",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6975746,
+     -32.8627905
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Los Naranjos",
+    "tags": {
+     "name": "Los Naranjos",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6020717490",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7119999,
+     -32.8441227
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Los Robles",
+    "tags": {
+     "name": "Los Robles",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6020717498",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6991691,
+     -32.8580866
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "El Paraíso",
+    "tags": {
+     "name": "El Paraíso",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7038521129",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.7877346,
+     -32.9363469
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Vida Club de Campo",
+    "tags": {
+     "alt_name": "Vida 2",
+     "description": "Club de campo de 159 Ha.",
+     "name": "Vida Club de Campo",
+     "place": "suburb",
+     "source_ref": "https://www.infofunes.com.ar/noticias/ok-del-concejo-nuevo-club-de-campo-aportara-tres-millones-de-dolares-en-obras"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7188123138",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.5499578,
+     -33.2622128
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Colonia Escribano",
+    "tags": {
+     "name": "Colonia Escribano",
+     "place": "village"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8235875412",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6401009,
+     -33.0302521
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Coronel Aguirre",
+    "tags": {
+     "name": "Coronel Aguirre",
+     "place": "suburb",
+     "population": "28000",
+     "source_ref:url": "https://vggmunicipalidad.gov.ar/galeria/archivos/revista_vecinales.pdf"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8238751398",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6851581,
+     -33.0580769
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Villa Mercedes",
+    "tags": {
+     "name": "Villa Mercedes",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8242661970",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8477563,
+     -32.9055019
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Vida Crystal Lagoon",
+    "tags": {
+     "access": "private",
+     "alt_name": "Vida 3",
+     "description": "165 hectareas, lindero a Funes Town",
+     "name": "Vida Crystal Lagoon",
+     "opening_date": "2024",
+     "place": "suburb",
+     "short_name": "Vida Lagoon"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8258358832",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.5637968,
+     -33.0869932
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Villa Cozzoni",
+    "tags": {
+     "name": "Villa Cozzoni",
+     "place": "suburb",
+     "short_name": "Cozzoni"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8258393237",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.5423473,
+     -33.097309
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Puerto Paraíso",
+    "tags": {
+     "name": "Puerto Paraíso",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8258476810",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.4263684,
+     -33.233741
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "El Rincon de Pavón",
+    "tags": {
+     "name": "El Rincon de Pavón",
+     "place": "village"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8268768285",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6033187,
+     -33.0313476
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Villa Dolores",
+    "tags": {
+     "name": "Villa Dolores",
+     "place": "suburb",
+     "related_law": "Ordenanza Municipal 2776/21",
+     "related_law:url": "https://concejovgg.gob.ar/ord-no-2776-21-reglamento-de-vecinales-de-villa-gobernador-galvez-y-sus-respectivos-anexos/",
+     "source_ref:url": "https://vggmunicipalidad.gov.ar/galeria/archivos/revista_vecinales.pdf"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8268768292",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6230042,
+     -33.0260196
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Centro",
+    "tags": {
+     "name": "Centro",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8290086134",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6285828,
+     -33.0198506
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Villa Diego Oeste",
+    "tags": {
+     "name": "Villa Diego Oeste",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8303284924",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.6921647,
+     -33.074252
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Campos del Oeste",
+    "tags": {
+     "contact:website": "https://camposdeloeste.com.ar/",
+     "name": "Campos del Oeste",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9760735607",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.3511895,
+     -33.2525973
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Villa Don Carlos",
+    "tags": {
+     "contact:website": "https://www.loteovilladoncarlos.com.ar/",
+     "name": "Villa Don Carlos",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9840126718",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8194532,
+     -32.9077572
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "La Finca II",
+    "tags": {
+     "alt_name": "La Finca 2",
+     "contact:instagram": "lafinca_2",
+     "contact:website": "https://grupolafinca.com.ar/web/la-finca-2/",
+     "name": "La Finca II",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9856950076",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.8149192,
+     -32.9458176
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Damfield Residencial",
+    "tags": {
+     "name": "Damfield Residencial",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9921329588",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.5641454,
+     -33.0982568
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Distrito Cero",
+    "tags": {
+     "contact:website": "https://distritocero.com.ar/",
+     "name": "Distrito Cero",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9938078991",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.3494415,
+     -33.2347995
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Neumann",
+    "tags": {
+     "name": "Neumann",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9938104818",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.307236,
+     -33.2564224
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Galotto",
+    "tags": {
+     "name": "Galotto",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9938104820",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.3062832,
+     -33.2609449
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Luzuriaga",
+    "tags": {
+     "name": "Luzuriaga",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9938104823",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.2715111,
+     -33.2838935
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Arroyo del Medio",
+    "tags": {
+     "name": "Arroyo del Medio",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9938116655",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.3438515,
+     -33.2302946
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "25 de Mayo",
+    "tags": {
+     "alt_name": "Veinticinco de Mayo",
+     "name": "25 de Mayo",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9938116656",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.3398953,
+     -33.2262689
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Congreve",
+    "tags": {
+     "name": "Congreve",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9938116663",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.333165,
+     -33.2206154
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Santa Teresita",
+    "tags": {
+     "name": "Santa Teresita",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9938116680",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.3385319,
+     -33.2210471
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "9 de Julio",
+    "tags": {
+     "alt_name": "Nueve de Julio",
+     "name": "9 de Julio",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9938192118",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.3120901,
+     -33.2503989
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Barrio Industrial",
+    "tags": {
+     "name": "Barrio Industrial",
+     "place": "suburb",
+     "short_name": "Industrial"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9938192120",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.3098717,
+     -33.2521548
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Sagrado Corazón",
+    "tags": {
+     "name": "Sagrado Corazón",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9938192131",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.3367301,
+     -33.2334709
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Parque Sur",
+    "tags": {
+     "name": "Parque Sur",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9938192132",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.3343243,
+     -33.2380387
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Cardinali",
+    "tags": {
+     "alt_name": "Los Ceibos",
+     "name": "Cardinali",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9938192136",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.3291519,
+     -33.2279167
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Centro",
+    "tags": {
+     "alt_name": "Barrio Centro",
+     "name": "Centro",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9940167151",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.3134768,
+     -33.2401861
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Terraza de la Ribera",
+    "tags": {
+     "contact:facebook": "terrazadelaribera",
+     "contact:instagram": "terrazadelaribera",
+     "contact:website": "https://www.terrazadelaribera.com.ar/",
+     "name": "Terraza de la Ribera",
+     "place": "suburb",
+     "related_law": "Ordenanza Municipal 4599-2017",
+     "related_law:url": "https://sim.villaconstitucion.gob.ar/publico/concejo/normativa/detalle/1156/",
+     "source_ref:url": "https://villaconstitucion.gob.ar/wp-content/uploads/2024/01/TERRAZAS-DE-LA-RIBERA.pdf"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9951154547",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.3201449,
+     -33.2416487
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Malugani",
+    "tags": {
+     "name": "Malugani",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9951154576",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.3184283,
+     -33.2444932
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Santa Mónica",
+    "tags": {
+     "name": "Santa Mónica",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9951154579",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.3167224,
+     -33.2468172
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "San Lorenzo",
+    "tags": {
+     "name": "San Lorenzo",
+     "place": "suburb"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1274605657",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -60.7679455,
+       -32.9534067
+      ],
+      [
+       -60.7660412,
+       -32.9533276
+      ],
+      [
+       -60.7660014,
+       -32.9540032
+      ],
+      [
+       -60.7679057,
+       -32.9540823
+      ],
+      [
+       -60.7679455,
+       -32.9534067
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "rol": "localidad",
+    "nombre": "Morelli",
+    "tags": {
+     "contact:website": "https://morelli.com.ar/",
+     "description": "Fabricación e instalación de equipos gastronómicos.",
+     "man_made": "works",
+     "name": "Morelli",
+     "place": "plot",
+     "source": "Local knowledge"
+    }
+   }
+  },
+  {
+   "type": "Feature",
    "id": "node/2817054425",
    "geometry": {
     "type": "Point",
@@ -17101,49 +22380,6 @@
      "landuse": "industrial",
      "name": "Agricultores Federados Argentinos SCL",
      "short_name": "AFA SCL"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "way/1274605657",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -60.7679455,
-       -32.9534067
-      ],
-      [
-       -60.7660412,
-       -32.9533276
-      ],
-      [
-       -60.7660014,
-       -32.9540032
-      ],
-      [
-       -60.7679057,
-       -32.9540823
-      ],
-      [
-       -60.7679455,
-       -32.9534067
-      ]
-     ]
-    ]
-   },
-   "properties": {
-    "rol": "planta",
-    "nombre": "Morelli",
-    "tags": {
-     "contact:website": "https://morelli.com.ar/",
-     "description": "Fabricación e instalación de equipos gastronómicos.",
-     "man_made": "works",
-     "name": "Morelli",
-     "place": "plot",
-     "source": "Local knowledge"
     }
    }
   },
