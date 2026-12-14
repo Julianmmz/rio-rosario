@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T20:50:48Z",
+ "actualizado": "2026-12-14T21:01:33Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -361,6 +361,17 @@
    "calado": 6.2,
    "destino": "AR SLO",
    "desde": "2026-12-14T12:50:52Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701001264",
+   "nombre": "TRIUNFOS",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 27.0,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-14T13:10:53Z",
    "desde_antes": false
   },
   {
