@@ -1,25 +1,7 @@
 {
- "actualizado": "2026-12-14T11:10:52Z",
+ "actualizado": "2026-12-14T11:20:53Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
-  {
-   "id": "renova-oliveros",
-   "nombre": "Renova",
-   "localidad": "Oliveros",
-   "buques": [
-    {
-     "mmsi": "538010081",
-     "nombre": "PORT FUKUOKA",
-     "bandera": "MH",
-     "tipo": "carga",
-     "eslora": 200.0,
-     "calado": 10.5,
-     "destino": "ZONE ALFA",
-     "desde": "2026-12-14T00:59:23Z",
-     "desde_antes": true
-    }
-   ]
-  },
   {
    "id": "louis-dreyfus-commodities-oliveros",
    "nombre": "Louis Dreyfus Commodities",
@@ -219,24 +201,6 @@
    ]
   },
   {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "312845000",
-     "nombre": "MY LAMA",
-     "bandera": "BZ",
-     "tipo": "carga",
-     "eslora": 170.0,
-     "calado": 5.2,
-     "destino": "AR SLO",
-     "desde": "2026-12-14T10:31:15Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "cargill-argentina-alvear",
    "nombre": "Cargill Argentina",
    "localidad": "Alvear",
@@ -251,24 +215,6 @@
      "destino": "AE FJR>AR ROS",
      "desde": "2026-12-14T00:59:23Z",
      "desde_antes": true
-    }
-   ]
-  },
-  {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
-   "buques": [
-    {
-     "mmsi": "355174000",
-     "nombre": "APOGEE SPIRIT",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 171.0,
-     "calado": 5.7,
-     "destino": "ARROS",
-     "desde": "2026-12-14T09:21:01Z",
-     "desde_antes": false
     }
    ]
   },
@@ -292,17 +238,6 @@
   }
  ],
  "fondeados": [
-  {
-   "mmsi": "249827000",
-   "nombre": "SEAJOURNEY",
-   "bandera": "MT",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "calado": 6.9,
-   "destino": "ARSLO",
-   "desde": "2026-12-14T00:59:23Z",
-   "desde_antes": true
-  },
   {
    "mmsi": "314162000",
    "nombre": "AMARA",
@@ -502,7 +437,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
