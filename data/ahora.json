@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T12:01:29Z",
+ "actualizado": "2026-12-14T12:10:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -201,24 +201,6 @@
    ]
   },
   {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "312845000",
-     "nombre": "MY LAMA",
-     "bandera": "BZ",
-     "tipo": "carga",
-     "eslora": 170.0,
-     "calado": 5.2,
-     "destino": "AR SLO",
-     "desde": "2026-12-14T11:31:17Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "cargill-argentina-alvear",
    "nombre": "Cargill Argentina",
    "localidad": "Alvear",
@@ -400,6 +382,17 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006297",
+   "nombre": "ANTONIO MARIA FERRO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 45.0,
+   "calado": 3.3,
+   "destino": "KM 376",
+   "desde": "2026-12-14T10:10:54Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "209485000",
    "nombre": "MEGALOHARI",
    "bandera": "CY",
@@ -411,7 +404,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
