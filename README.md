@@ -2,47 +2,45 @@
 
 Buques y altura del río Paraná frente a Rosario.
 
-Por el Gran Rosario, de Timbúes a Villa Constitución, sale buena parte de la
-exportación de granos de la Argentina, y aun así casi nadie sabe qué barcos pasan
-frente a la costanera, de dónde vienen ni con cuánta carga salen. Este proyecto
-junta datos propios de los buques (señales AIS) y de la altura del río para
-mostrarlo y analizarlo. Un ejemplo: cuánta carga se pierde cuando el río baja.
+Por el Gran Rosario, de Timbúes a Villa Constitución, sale buena parte de la exportación
+de granos de la Argentina, y aun así casi nadie sabe qué buques pasan frente a la
+costanera, cuánto esperan ni con cuánta carga salen. Este proyecto junta datos propios
+de los buques y de la altura del río para mostrarlo y analizarlo. Un ejemplo: cuánta
+carga se pierde cuando el río baja.
 
-> **Estado: exploración.** Por ahora el repo solo tiene un *sondeo* para
-> comprobar qué datos están disponibles de verdad antes de diseñar el resto.
+> **Estado:** recolección en marcha. La página llega en los próximos pasos
+> (ver [el diseño](docs/diseno.md)).
 
-## Sondeo de fuentes
+## Datos
 
-El workflow **Sondeo de fuentes** se lanza a mano desde la pestaña *Actions*:
-
-1. Escucha [aisstream.io](https://aisstream.io) durante N minutos en la zona
-   del Gran Rosario y resume qué buques aparecen: nombre, tipo, eslora, calado y destino.
-2. Prueba si responden las fuentes de altura del río (Prefectura Naval e INA) y
-   guarda lo que devuelven.
-
-El resultado queda en el resumen de la ejecución y como artefacto descargable.
-
-### Requisito
-
-Un secret del repo llamado `AISSTREAM_API_KEY`, con una clave gratuita de
-aisstream.io (*Settings → Secrets and variables → Actions*).
+- **Altura del río** (`data/rio/`, públicos): escala diaria de Prefectura en Rosario desde
+  1900, estación automática horaria desde 2023 y el último pronóstico del INA. Se
+  actualizan una vez por día.
+- **Buques:** una foto cada 10 minutos de los buques en la zona, con posición, estado,
+  calado y destino. Las posiciones crudas se guardan en un repo privado, porque la
+  licencia de la fuente no permite republicarlas. El proyecto publica lo que se deriva de
+  ellas: escalas, tiempos de espera y estadísticas.
 
 ## Desarrollo
 
 ```bash
-python -m venv .venv && source .venv/bin/activate
-pip install -e ".[dev]"
-ruff check . && pytest
+uv sync
+uv run ruff format --check . && uv run ruff check . && uv run pytest
 ```
 
-Para correr el sondeo localmente:
+Recolectar a mano (sin dependencias externas):
 
 ```bash
-AISSTREAM_API_KEY=... python -m scripts.sondeo_ais --minutos 5
+PYTHONPATH=src python -m rio_rosario.recolectar_rio --carpeta data/rio
+PYTHONPATH=src python -m rio_rosario.recolectar_buques --carpeta /tmp/buques
 ```
 
-## Fuentes
+La puesta en marcha (tokens y disparo con cron-job.org) está en
+[docs/disparo-externo.md](docs/disparo-externo.md).
 
-- Posiciones y datos de buques: [aisstream.io](https://aisstream.io), a partir de
-  receptores AIS de voluntarios. La cobertura en el Paraná está por verificarse.
-- Altura del río: Prefectura Naval Argentina e Instituto Nacional del Agua (en evaluación).
+## Fuentes y créditos
+
+- Altura del río y pronóstico: [Instituto Nacional del Agua](https://www.argentina.gob.ar/ina),
+  sistema de alerta hidrológico (escalas de Prefectura Naval Argentina y red hidrológica nacional).
+- Buques: [Open Waters AIS](https://openwaters.io/ais/), con datos de
+  [AISHub](https://www.aishub.net) y otras redes, según la fuente de cada registro.

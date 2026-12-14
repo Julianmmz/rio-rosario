@@ -1,0 +1,55 @@
+name: Recolectar buques
+
+# Foto de los buques del Gran Rosario cada 10 minutos (Open Waters AIS). Las posiciones crudas
+# no se pueden republicar (licencia de AISHub), así que se guardan en el repo privado
+# rio-rosario-datos con el secret DATOS_TOKEN. Lo dispara cron-job.org (docs/disparo-externo.md);
+# el cron de GitHub queda de respaldo. Solo corre con el repo público: en privados los minutos
+# de Actions no alcanzan (~4.300 ejecuciones por mes).
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: recolectar-buques
+  cancel-in-progress: false
+
+jobs:
+  recolectar:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: Julianmmz/rio-rosario-datos
+          token: ${{ secrets.DATOS_TOKEN }}
+          path: privado
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      # El recolector no tiene dependencias externas: alcanza con Python.
+      - name: Tomar una observación
+        run: PYTHONPATH=src python -m rio_rosario.recolectar_buques --carpeta privado
+
+      - name: Commitear en el repo privado
+        working-directory: privado
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Sin datos nuevos"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q -m "buques: $(date -u +%FT%H:%MZ)"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase -q
+          done
+          exit 1

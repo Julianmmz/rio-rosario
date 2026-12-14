@@ -1,0 +1,45 @@
+name: Recolectar río
+
+# Alturas del Paraná en Rosario y pronóstico del INA, una vez por día (el INA carga la escala
+# diaria a la mañana; la horaria se completa sola). Lo dispara cron-job.org
+# (docs/disparo-externo.md); el cron de GitHub queda de respaldo.
+on:
+  schedule:
+    - cron: '17 14 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: recolectar-rio
+  cancel-in-progress: false
+
+jobs:
+  recolectar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Actualizar alturas y pronóstico
+        run: PYTHONPATH=src python -m rio_rosario.recolectar_rio --carpeta data/rio
+
+      - name: Commitear
+        run: |
+          git add data
+          if git diff --cached --quiet; then
+            echo "Sin datos nuevos"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q -m "río: $(date -u +%FT%H:%MZ)"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase -q
+          done
+          exit 1

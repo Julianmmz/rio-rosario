@@ -1,79 +1,118 @@
 # CLAUDE.md: contexto del proyecto Río Rosario
 
 ## Qué es
-Proyecto de portfolio de Julián (GitHub: Julianmmz). Datos propios de buques (AIS)
-y altura del río Paraná en el Gran Rosario, con mapa web y análisis. Hermano de
-Mi Bici Pronóstico (github.com/Julianmmz/mibici-pronostico), que tiene el mismo
-enfoque: recolección propia, Actions y Pages.
+
+Proyecto de portfolio de Julián (GitHub: Julianmmz). Datos propios de buques (AIS) y de la
+altura del río Paraná en el Gran Rosario, con página web y análisis: qué buques esperan,
+cargan y se van, y cómo afecta el río a cuánto cargan. Diseño aprobado en `docs/diseno.md`.
+Hermano de Mi Bici Pronóstico (github.com/Julianmmz/mibici-pronostico): se copian sus
+convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
 
 ## Convenciones
+
 - Código, comentarios, commits y docs en español. Lógica nueva con tests.
 - Autor de commits: `Julian Muñoz <97453263+Julianmmz@users.noreply.github.com>`.
-- Cambios de interfaz de a un paso; probar como en producción.
-- Secretos: los carga Julián directo en GitHub Secrets. Nunca en el chat ni en el código.
+- Cambios de interfaz de a un paso; probar como en producción (compilado, varios tamaños,
+  escala de Windows al 125 %, celular).
+- Secretos: los carga Julián directo en GitHub o cron-job.org. Nunca en el chat ni en el código.
+- Desde el entorno de Claude solo se pueden crear repos privados: Julián los hace públicos.
 
-## Estado actual: fase de sondeo
-Antes de diseñar hay que comprobar qué datos existen de verdad.
-- `rio_rosario/ais.py`: lógica pura (suscripción, resumen de mensajes, categorías de buque). Tiene tests.
-- `scripts/sondeo_ais.py`: escucha aisstream N minutos y genera un resumen en JSON y Markdown.
-- `scripts/sondeo_fuentes.py`: prueba Prefectura (alturas) e INA y guarda el HTML.
-- Workflow `sondeo.yml`: manual (`workflow_dispatch`); necesita el secret `AISSTREAM_API_KEY`.
+## Repos
 
-## aisstream.io: descartado (12/2026)
-Al intentar crear la cuenta se vio que aisstream no acepta cuentas ni claves nuevas, y que
-anunció el cierre del servicio para el 31/12/2026 (UTC). No sirve como fuente. El código de
-sondeo queda hasta decidir la fuente alternativa: una antena AIS propia (RTL-SDR +
-AIS-catcher, con opción de aportar a AISHub) y/o los listados de buques de los puertos.
-Se borra o se adapta cuando se decida.
+- `Julianmmz/rio-rosario` (este, se hace público): código y datos publicables (`data/rio/`).
+- `Julianmmz/rio-rosario-datos` (**privado**): posiciones crudas de buques. Es privado por la
+  licencia de AISHub (ver más abajo). Lo escribe el workflow con el secret `DATOS_TOKEN`.
 
-### Lo que se había verificado de aisstream (documentación, 12/2026)
-- Stream: `wss://stream.aisstream.io/v0/stream`. La clave va en el JSON de suscripción
-  (`APIKey`), no en un header, así que el proxy del entorno de Claude no puede inyectarla.
-  Por eso el sondeo corre en GitHub Actions.
-- La suscripción tiene que llegar en menos de 3 s. Máximo 3 conexiones por cuenta y 3 por IP.
-  Como mucho una actualización de suscripción por segundo.
-- Con clave inválida, el servicio cierra la conexión sin mandar mensaje (probado):
-  el script corta tras 3 cierres seguidos sin datos.
-- Desde septiembre de 2026 hay límites de ancho de banda para conexiones sin compresión;
-  la librería `websockets` negocia permessage-deflate por defecto.
-- Caja usada: [[-32.55, -60.90], [-33.35, -60.20]] (Timbúes a Villa Constitución).
+## Arquitectura actual (v0.1: recolección)
 
-## Open Waters AIS: candidata principal (verificada el 14/12/2026)
-- https://openwaters.io/ais/ — red que junta feeds públicos (Noruega, Finlandia), AISHub,
-  receptores voluntarios y aisstream (hasta que cierre). Servidor open source (aiscast, AGPL).
-- Acceso **anónimo** sin cuenta: `wss://ais.openwaters.io/v1/stream` (suscripción
-  `{"type":"subscribe","bbox":[[minLat,minLon,maxLat,maxLon]]}`) y foto instantánea
-  `GET https://ais.openwaters.io/v1/vessels?bbox=minLat,minLon,maxLat,maxLon&max_age=30m` (GeoJSON).
-  Pide un User-Agent con nombre/versión de la app. Token personal gratis y sin vencimiento
-  para límites mayores. Uso personal/no comercial gratis.
-- Límites anónimos: 2 streams por IP, 20 msg/s por stream, área de 100 grados², 120 req/min en HTTP.
-- Prueba real (14/12, caja Timbúes–Villa Constitución): **52 buques en 30 min, 76 en 24 h**.
-  Campos: name, imo, flag, type, length, beam, draught, destination, eta, sog, cog, nav_status, source.
-  Fuentes: 32 por `aishub`, 20 por `aisstream`. Las de aisstream pueden desaparecer el 31/12:
-  hay que volver a medir en enero.
-- **Licencia (lo importante):** cada registro trae `source`. AISHub, desde el 1/1/2027,
-  permite mostrar con crédito y productos derivados (estadísticas, escalas en puerto), pero
-  **prohíbe pasar a terceros posiciones crudas o recorridos**, gratis o pagos. Diseño
-  consecuente: publicar estadísticas y eventos derivados, no archivos con posiciones crudas.
-  Un mapa en vivo tendría que mostrar (con crédito), no ofrecer descarga.
+- Python 3.12+, `uv`, `ruff` (format + check), `pytest`. Los recolectores usan **solo la
+  biblioteca estándar**: el workflow no instala nada.
+- `src/rio_rosario/red.py`: `get_json` con User-Agent (`RIO_USER_AGENT`, por defecto
+  `rio-rosario/0.1`) y reintentos ante 5xx o errores de red.
+- `src/rio_rosario/buques.py`: URL de Open Waters, zona, `parsear_buques` (campos planos,
+  textos AIS limpios, coordenadas con 5 decimales) y `categoria_buque`.
+- `src/rio_rosario/almacen_buques.py`: guarda en el repo privado.
+  - `buques/AAAA/MM/AAAA-MM-DD.csv` (día en hora argentina): la primera observación del día
+    guarda todos los buques; después solo filas `dato` cuando cambia la firma (posición
+    redondeada a ~10 m, velocidad, estado, calado, destino) y `sale` cuando un buque deja
+    de reportar (más de 30 min sin datos, por `max_age`).
+  - `capturas/…`: una fila por consulta exitosa (para distinguir "sin buques" de "sin datos").
+  - `registro.csv`: datos fijos por MMSI; un vacío no pisa un dato conocido.
+  - `estado.json`: última firma de cada buque.
+- `src/rio_rosario/ina.py` + `almacen_rio.py` + `recolectar_rio.py`: alturas y pronóstico.
+  La primera vez baja todo el historial (unos 40 s); después revisa los últimos 30 días,
+  porque el INA carga y corrige con atraso. Un valor nuevo pisa al anterior.
+  - `data/rio/rosario_diaria.csv` (fecha, altura_m): 46.211 días entre 1900 y 2026, con 3
+    huecos de más de 5 días (1910, 1926, 2024). Mínimo −1,39 m (10/09/1944), máximo
+    6,43 m (14/05/1998).
+  - `data/rio/rosario_horaria.csv` (momento, altura_m), desde 2023.
+  - `data/rio/pronostico.json`: última corrida.
+- Workflows:
+  - `ci.yml`: ruff y pytest; ignora commits de `data/`.
+  - `recolectar-buques.yml`: cada 10 min, solo si el repo es público. Hace checkout del
+    privado en `privado/` y commitea ahí.
+  - `recolectar-rio.yml`: diario, 14:17 UTC (11:17 ART). Commitea `data/rio/`.
+  - Los dos se disparan desde cron-job.org (`workflow_dispatch`); el cron de GitHub queda
+    de respaldo. Pasos en `docs/disparo-externo.md`.
 
-## Otras fuentes evaluadas
-- Servidor Nacional AIS de Prefectura (ais.prefecturanaval.gob.ar): visor web, sin API.
-  El registro completo es solo para personas vinculadas a la actividad marítima. No sirve.
-- INA: API REST de datos hidrológicos (alturas, caudales; JSON/CSV) en
-  `alerta.ina.gob.ar/pub/...`. Licencia CC BY 4.0 (según el sitio). Falta habilitar el host
-  y verificar la estación Rosario.
+## Tokens (anotar vencimientos)
 
-## Pendiente de verificar
-- Cobertura de Open Waters después del 31/12/2026, sin aisstream.
-- Prefectura (`contenidosweb.prefecturanaval.gob.ar/alturas/`): desde el entorno de Claude
-  corta la conexión (connection reset, sin bloqueo del proxy). Probar desde Actions.
-- INA: responde con una redirección; falta encontrar dónde publica las alturas.
+- `DATOS_TOKEN` (secret de `rio-rosario`, Contents read/write en `rio-rosario-datos`):
+  vence el **(pendiente)**.
+- Token de cron-job.org (Actions read/write en `rio-rosario`): vence el **(pendiente)**.
+
+## Fuentes: lo verificado
+
+### Open Waters AIS (buques), verificado el 14/12/2026
+- https://openwaters.io/ais/: junta feeds públicos (Noruega, Finlandia), AISHub, receptores
+  voluntarios y aisstream (hasta que cierre). Servidor open source (aiscast, AGPL).
+- Foto sin clave: `GET https://ais.openwaters.io/v1/vessels?bbox=minLat,minLon,maxLat,maxLon&max_age=30m`
+  (GeoJSON). Stream: `wss://ais.openwaters.io/v1/stream`. Pide un User-Agent con nombre y
+  versión de la app. Token personal gratis para límites mayores.
+- Límites anónimos: 2 streams por IP, 20 msg/s, área de 100 grados², 120 pedidos/min por HTTP.
+- Campos: name, imo, callsign, flag, type, length, beam, draught, destination, eta, sog,
+  cog, heading, nav_status (5 amarrado, 1 fondeado, 0 navegando), seen (UTC), source.
+- Zona: (-33.35, -60.90, -32.55, -60.20). Prueba del 14/12: 52–53 buques en 30 min
+  (32 por `aishub`, 20 por `aisstream`).
+- **Licencia:** cada registro trae `source`. AISHub, desde el 1/1/2027, permite mostrar con
+  crédito y publicar productos derivados (estadísticas, escalas), pero **prohíbe pasar a
+  terceros posiciones crudas o recorridos**. Por eso las fotos van al repo privado y se
+  publica solo lo derivado. aisstream no tiene términos de reuso publicados.
+
+### INA (altura del río), verificado el 14/12/2026
+- API: `https://alerta.ina.gob.ar/pub/datos/<recurso>&param=…&format=json` (sin clave).
+- Estación 34 (escala de Prefectura, Rosario): diaria desde 1900. Estación 5893 (RHN-SAT
+  Paraná - Rosario): horaria desde 2023. Hay otra mareográfica (1722) con pocos datos.
+- Niveles de referencia de la estación 34: alerta 5 m, evacuación 5,25 m, aguas bajas 1,64 m.
+- Máximo 20.000 registros por pedido: se baja por tramos.
+- "Sin resultados" llega como HTTP 200 con `mensaje`; otros mensajes se tratan como error.
+- Pronóstico: `seriesProno` → corridas (`corid`, `forecastdate`); `datosProno&corId=…`.
+  Trae 3 valores por fecha: **suponemos** mínimo, central y máximo. A verificar.
+- Las horas vienen sin zona horaria; probablemente sea hora argentina. No verificado.
+- Licencia CC BY 4.0 según el sitio del INA: se publica con crédito.
+
+### Descartadas
+- aisstream.io: no da claves nuevas y cierra el 31/12/2026.
+- Servidor Nacional AIS de Prefectura (ais.prefecturanaval.gob.ar): visor web sin API; el
+  acceso completo es solo para personas de la actividad marítima.
+- Prefectura, página de alturas: desde el entorno de Claude corta la conexión. El INA ya trae
+  esas mismas escalas.
+
+## Próximos pasos (en orden)
+
+1. Julián: hacer público el repo, crear los tokens y las tareas en cron-job.org
+   (`docs/disparo-externo.md`) y anotar los vencimientos arriba.
+2. Detección de escalas (llegada → fondeo → atraque → zarpada), con contornos de terminales.
+3. Página "El río".
+4. Páginas "Ahora" y "Buques".
+5. En enero: medir la cobertura sin aisstream y verificar el uso de tiles de Open Waters.
+6. Con meses de datos: análisis río/calado.
 
 ## Comandos
+
 ```bash
-pip install -e ".[dev]"
-ruff check . && pytest
-AISSTREAM_API_KEY=... python -m scripts.sondeo_ais --minutos 5 --salida salida
-python -m scripts.sondeo_fuentes --salida salida
+uv sync
+uv run ruff format --check . && uv run ruff check . && uv run pytest
+PYTHONPATH=src python -m rio_rosario.recolectar_rio --carpeta data/rio
+PYTHONPATH=src python -m rio_rosario.recolectar_buques --carpeta /tmp/buques
 ```
