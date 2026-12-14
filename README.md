@@ -8,8 +8,10 @@ costanera, cuánto esperan ni con cuánta carga salen. Este proyecto junta datos
 de los buques y de la altura del río para mostrarlo y analizarlo. Un ejemplo: cuánta
 carga se pierde cuando el río baja.
 
-> **Estado:** recolección en marcha. La página llega en los próximos pasos
-> (ver [el diseño](docs/diseno.md)).
+> **Estado:** recolección en marcha y primera página: **El río**
+> (https://julianmmz.github.io/rio-rosario/), con la altura de hoy comparada con lo
+> habitual para la fecha desde 1900 y el pronóstico del INA. Lo que sigue está en
+> [el diseño](docs/diseno.md).
 
 ## Datos
 
@@ -33,6 +35,13 @@ Recolectar a mano (sin dependencias externas):
 ```bash
 PYTHONPATH=src python -m rio_rosario.recolectar_rio --carpeta data/rio
 PYTHONPATH=src python -m rio_rosario.recolectar_buques --carpeta /tmp/buques
+```
+
+Página web (Vite + TypeScript, sin framework; en desarrollo lee `data/` local):
+
+```bash
+cd web && npm install && npm run dev
+cd web && npm run format && npm test && npm run build
 ```
 
 La puesta en marcha (tokens y disparo con cron-job.org) está en

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta
+      name="description"
+      content="Altura del río Paraná en Rosario: el dato de hoy, el pronóstico del INA y cómo se compara con lo habitual desde 1900."
+    />
+    <title>Río Rosario · Altura del Paraná</title>
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      // Tema antes del primer pintado, para que no haya un destello claro (la lógica completa está en theme.ts).
+      try {
+        const t = localStorage.getItem('tema')
+        document.documentElement.dataset.theme =
+          t === 'light' || t === 'dark'
+            ? t
+            : matchMedia('(prefers-color-scheme: dark)').matches
+              ? 'dark'
+              : 'light'
+      } catch {}
+    </script>
+  </head>
+  <body class="cargando">
+    <header class="barra">
+      <div class="marca">
+        <h1>Río Rosario</h1>
+        <p>El Paraná frente a Rosario</p>
+      </div>
+      <button id="tema" class="tema" aria-label="Cambiar tema"></button>
+    </header>
+
+    <main>
+      <section class="hoy" aria-labelledby="titulo-hoy">
+        <h2 id="titulo-hoy">Altura del río hoy</h2>
+        <p class="cifra" id="altura">—</p>
+        <p class="fecha" id="fecha">Cargando datos…</p>
+        <p class="contexto" id="contexto">&nbsp;</p>
+      </section>
+
+      <section class="datos" aria-label="Datos clave">
+        <div class="dato">
+          <h3>Pronóstico INA</h3>
+          <p class="valor" id="prono">—</p>
+          <p class="detalle" id="prono-detalle">&nbsp;</p>
+        </div>
+        <div class="dato">
+          <h3>Lo habitual para hoy</h3>
+          <p class="valor" id="habitual">—</p>
+          <p class="detalle">8 de cada 10 años desde 1900</p>
+        </div>
+        <div class="dato">
+          <h3>Hasta la alerta</h3>
+          <p class="valor" id="alerta">—</p>
+          <p class="detalle" id="alerta-detalle">&nbsp;</p>
+        </div>
+        <div class="dato">
+          <h3>Sobre aguas bajas</h3>
+          <p class="valor" id="bajas">—</p>
+          <p class="detalle" id="bajas-detalle">&nbsp;</p>
+        </div>
+      </section>
+
+      <section class="tarjeta" aria-labelledby="titulo-grafico">
+        <h2 id="titulo-grafico">El último año</h2>
+        <ul class="leyenda">
+          <li><span class="clave clave-serie"></span>Altura medida</li>
+          <li><span class="clave clave-banda"></span>Rango habitual para la fecha (1900–2025)</li>
+          <li><span class="clave clave-mediana"></span>Lo habitual (mediana)</li>
+          <li><span class="clave clave-prono"></span>Pronóstico INA y su rango</li>
+        </ul>
+        <div id="grafico" class="grafico"></div>
+
+        <details class="tabla">
+          <summary>Ver los últimos 30 días en una tabla</summary>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Fecha</th>
+                <th scope="col">Altura</th>
+                <th scope="col">Lo habitual</th>
+                <th scope="col">Diferencia</th>
+              </tr>
+            </thead>
+            <tbody id="tabla-cuerpo"></tbody>
+          </table>
+        </details>
+      </section>
+    </main>
+
+    <footer class="creditos">
+      Proyecto independiente ·
+      <a href="https://github.com/Julianmmz/rio-rosario">Código y datos</a> · Alturas y pronóstico:
+      <a href="https://www.argentina.gob.ar/ina">Instituto Nacional del Agua</a> (escala de Prefectura Naval
+      Argentina en Rosario). No usar para navegar.
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

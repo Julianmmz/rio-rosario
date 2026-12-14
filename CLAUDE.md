@@ -23,7 +23,7 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
 - `Julianmmz/rio-rosario-datos` (**privado**): posiciones crudas de buques. Es privado por la
   licencia de AISHub (ver más abajo). Lo escribe el workflow con el secret `DATOS_TOKEN`.
 
-## Arquitectura actual (v0.1: recolección)
+## Arquitectura actual (v0.2: recolección y página del río)
 
 - Python 3.12+, `uv`, `ruff` (format + check), `pytest`. Los recolectores usan **solo la
   biblioteca estándar**: el workflow no instala nada.
@@ -59,8 +59,30 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
   jurisdicción). `terminal_de(punto)` da la terminal a menos de 200 m. Correcciones a mano
   en `data/terminales_ajustes.json` (`renombrar`, `nombrar_muelles`, `excluir_muelles`),
   **solo con fuente verificable**: no inventar nombres de memoria.
+- Web (`web/`): mismo stack que Mi Bici (Vite + TypeScript sin framework, vitest, prettier
+  sin punto y coma, comillas simples, ancho 110; `theme.ts` copiado tal cual).
+  - `src/datos.ts`: en producción lee `data/` de `raw.githubusercontent.com` (permite CORS),
+    con `?t=` que cambia cada hora; en desarrollo un plugin de `vite.config.ts` sirve
+    `../data` (o `RIO_DATA_DIR`) en `/data/`. `VITE_DATA_BASE` lo pisa.
+  - `src/rio.ts` (lógica pura, con tests): "lo habitual" para cada día del año = percentiles
+    10, 50 y 90 de todos los años **anteriores** al actual en una ventana de ±7 días;
+    `rangoHistorico` (qué porcentaje de esos registros supera el dato de hoy, empates por
+    mitades) y su frase; pronóstico vigente (fechas posteriores al último dato).
+  - `src/grafico.ts`: gráfico SVG hecho a mano del último año: banda p10–p90, mediana,
+    altura medida (cortada en huecos), pronóstico con bigotes, niveles de alerta y aguas
+    bajas en gris punteado con el texto arriba a la izquierda (con halo, dibujado al final).
+    Tooltip con cruz que sigue al mouse, al toque (pointerdown) y al teclado (flechas,
+    RePág/AvPág, Escape). Meses del eje raleados según el ancho (`pasoDeMeses`).
+  - Página: dato del día grande, cuatro tarjetas (pronóstico, habitual, distancia a la
+    alerta y a aguas bajas), gráfico, tabla de los últimos 30 días en un `<details>`.
+    Alturas reservadas (`min-height`) para que nada se mueva al cargar: medido CLS 0 en
+    1366, 1536×864 al 125 %, 1024, iPhone 13 y Pixel 7, claro y oscuro.
 - Workflows:
-  - `ci.yml`: ruff y pytest; ignora commits de `data/`.
+  - `ci.yml`: job `python` (ruff y pytest) y job `web` (prettier, vitest, build); ignora
+    commits de `data/`.
+  - `pages.yml`: publica `web/` en https://julianmmz.github.io/rio-rosario/ cuando cambia
+    `web/`. Necesita Pages con fuente "GitHub Actions" (lo configura Julián en Settings →
+    Pages; la API no está permitida desde el entorno de Claude). Los datos no necesitan redeploy.
   - `recolectar-buques.yml`: cada 10 min, solo si el repo es público. Hace checkout del
     privado en `privado/` y commitea ahí.
   - `recolectar-rio.yml`: diario, 14:17 UTC (11:17 ART). Commitea `data/rio/`.
@@ -133,7 +155,8 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
    del token de cron-job.org y confirmar la primera corrida diaria del río.
 2. ~~Contornos de terminales~~ (hecho el 14/12/2026). Detección de escalas (llegada →
    fondeo → atraque → zarpada) con unos días de datos reales.
-3. Página "El río".
+3. Página "El río": paso 1 hecho el 14/12/2026 (a probar por Julián en su compu y el
+   celular). Paso 2: ranking de crecidas y bajantes desde 1900.
 4. Páginas "Ahora" y "Buques".
 5. En enero: medir la cobertura sin aisstream y verificar el uso de tiles de Open Waters.
 6. Con meses de datos: análisis río/calado.
@@ -145,4 +168,6 @@ uv sync
 uv run ruff format --check . && uv run ruff check . && uv run pytest
 PYTHONPATH=src python -m rio_rosario.recolectar_rio --carpeta data/rio
 PYTHONPATH=src python -m rio_rosario.recolectar_buques --carpeta /tmp/buques
+cd web && npm install && npm run dev        # página con los datos locales
+cd web && npm run format && npm test && npm run build
 ```
