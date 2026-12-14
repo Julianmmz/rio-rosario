@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T14:01:33Z",
+ "actualizado": "2026-12-14T14:11:00Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -429,17 +429,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701001264",
-   "nombre": "TRIUNFOS",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 27.0,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-14T13:10:53Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "412271000",
    "nombre": "YUAN HAI QING HAN",
    "bandera": "CN",
@@ -449,9 +438,20 @@
    "destino": "SAN LORENZO",
    "desde": "2026-12-14T13:31:17Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-14T13:40:55Z",
+   "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
