@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T02:50:50Z",
+ "actualizado": "2026-12-14T03:01:25Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -282,24 +282,6 @@
      "desde_antes": true
     }
    ]
-  },
-  {
-   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
-   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
-   "localidad": "Puerto Arroyo Seco",
-   "buques": [
-    {
-     "mmsi": "311001145",
-     "nombre": "UNITY LIGHT",
-     "bandera": "BS",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "calado": 6.2,
-     "destino": "ARROS",
-     "desde": "2026-12-14T01:40:49Z",
-     "desde_antes": false
-    }
-   ]
   }
  ],
  "fondeados": [
@@ -478,9 +460,42 @@
    "destino": "AR BUE",
    "desde": "2026-12-14T00:59:23Z",
    "desde_antes": true
+  },
+  {
+   "mmsi": "755042000",
+   "nombre": "RE ASUNCION",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 106.0,
+   "calado": 2.6,
+   "destino": "TRES FRONTERAS",
+   "desde": "2026-12-14T00:59:23Z",
+   "desde_antes": true
+  },
+  {
+   "mmsi": "701006245",
+   "nombre": "SAN JOSE V",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 139.0,
+   "calado": 2.5,
+   "destino": "KM 238",
+   "desde": "2026-12-14T02:31:06Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "755029000",
+   "nombre": "SAN MARTIN I",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 149.0,
+   "calado": 3.0,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-14T02:31:06Z",
+   "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 2,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
