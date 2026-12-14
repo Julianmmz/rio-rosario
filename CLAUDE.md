@@ -59,6 +59,23 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
   jurisdicción). `terminal_de(punto)` da la terminal a menos de 200 m. Correcciones a mano
   en `data/terminales_ajustes.json` (`renombrar`, `nombrar_muelles`, `excluir_muelles`),
   **solo con fuente verificable**: no inventar nombres de memoria.
+- `src/rio_rosario/escalas.py` (**en validación, no publica nada todavía**): arma las
+  escalas de buques de carga y tanqueros (`es_de_carga`: tipo AIS 70–89, o sin tipo y
+  ≥ 100 m) con los CSV del repo privado. Reglas en el docstring:
+  - Estado por posición y velocidad, no por `nav_status` (la tripulación lo carga mal):
+    `atracado` quieto (≤ 0,5 nudos) a ≤ 200 m de una terminal, `fondeado` quieto en otro
+    lado, `navegando` el resto. Sin velocidad, usa el `nav_status` (1 o 5 = quieto).
+  - Una escala termina cuando el buque deja de reportar y no vuelve en 6 h a menos de
+    10 km (si vuelve, tramo `sin datos`). Salida "confirmada" si desapareció navegando.
+  - Suavizado: se unen tramos iguales, los quietos de menos de 30 min pasan a navegación
+    y una navegación de menos de 30 min entre dos tramos iguales se absorbe. **Unir
+    primero**: cada fila dura lo que tarda en cambiar algo (a veces 10 min) y sin unir,
+    todo buque amarrado salía como "navegando" (error encontrado con datos reales).
+  - Resultado: tipo (`carga` si atracó, `espera` si solo fondeó, `transito`), terminales,
+    espera (tiempo fondeado antes del primer atraque), horas en muelle, calado al llegar y
+    al salir, destino.
+  - Con la primera hora de datos (14/12): 17 en carga, 16 en espera, 4 en tránsito, y los
+    que se movían eran los que figuran en tránsito.
 - Web (`web/`): mismo stack que Mi Bici (Vite + TypeScript sin framework, vitest, prettier
   sin punto y coma, comillas simples, ancho 110; `theme.ts` copiado tal cual).
   - `src/datos.ts`: en producción lee `data/` de `raw.githubusercontent.com` (permite CORS),
@@ -165,8 +182,12 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
 1. ~~Puesta en marcha~~: repo público, tokens y cron-job.org configurados el 14/12/2026.
    Primera recolección de buques exitosa ese día (48 buques). Falta anotar el vencimiento
    del token de cron-job.org y confirmar la primera corrida diaria del río.
-2. ~~Contornos de terminales~~ (hecho el 14/12/2026). Detección de escalas (llegada →
-   fondeo → atraque → zarpada) con unos días de datos reales.
+2. ~~Contornos de terminales~~ (hecho el 14/12/2026). Detección de escalas: lógica y
+   tests hechos el 14/12/2026. **Validar el 17–18/12** con 3–4 días de datos: revisar a
+   mano escalas completas (llegada, espera, atraque, zarpada), cuántas salidas quedan "sin
+   confirmar", si los umbrales (0,5 nudos, 30 min, 6 h, 10 km) andan y si el calado cambia
+   al cargar. Recién después: workflow diario que publique `data/escalas/` (derivado,
+   permitido por AISHub).
 3. Página "El río": paso 1 hecho el 14/12/2026 (a probar por Julián en su compu y el
    celular). Paso 2, ranking de crecidas y bajantes, hecho el 14/12/2026 (a probar).
 4. Páginas "Ahora" y "Buques".
@@ -180,6 +201,7 @@ uv sync
 uv run ruff format --check . && uv run ruff check . && uv run pytest
 PYTHONPATH=src python -m rio_rosario.recolectar_rio --carpeta data/rio
 PYTHONPATH=src python -m rio_rosario.recolectar_buques --carpeta /tmp/buques
+PYTHONPATH=src python -m rio_rosario.escalas --carpeta ../rio-rosario-datos  # revisar escalas
 cd web && npm install && npm run dev        # página con los datos locales
 cd web && npm run format && npm test && npm run build
 ```
