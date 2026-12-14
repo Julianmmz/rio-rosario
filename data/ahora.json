@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T10:50:56Z",
+ "actualizado": "2026-12-14T11:01:34Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -219,6 +219,24 @@
    ]
   },
   {
+   "id": "molinos-agro-fray-luis-beltran",
+   "nombre": "Molinos Agro",
+   "localidad": "Fray Luis Beltran",
+   "buques": [
+    {
+     "mmsi": "312845000",
+     "nombre": "MY LAMA",
+     "bandera": "BZ",
+     "tipo": "carga",
+     "eslora": 170.0,
+     "calado": 5.2,
+     "destino": "AR SLO",
+     "desde": "2026-12-14T10:31:15Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "cargill-argentina-alvear",
    "nombre": "Cargill Argentina",
    "localidad": "Alvear",
@@ -250,6 +268,24 @@
      "calado": 5.7,
      "destino": "ARROS",
      "desde": "2026-12-14T09:21:01Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
+   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
+   "localidad": "Puerto Arroyo Seco",
+   "buques": [
+    {
+     "mmsi": "311001145",
+     "nombre": "UNITY LIGHT",
+     "bandera": "BS",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "calado": 6.2,
+     "destino": "ARROS",
+     "desde": "2026-12-14T10:31:15Z",
      "desde_antes": false
     }
    ]
@@ -453,9 +489,20 @@
    "destino": "ASUNCION",
    "desde": "2026-12-14T10:20:55Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006245",
+   "nombre": "SAN JOSE V",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 139.0,
+   "calado": 2.5,
+   "destino": "KM 238",
+   "desde": "2026-12-14T10:31:15Z",
+   "desde_antes": false
   }
  ],
- "navegando": 12,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
