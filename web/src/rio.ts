@@ -131,7 +131,13 @@ export function pronosticoVigente(
 
 const NUM = new Intl.NumberFormat('es-AR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
 
-export const metros = (m: number) => `${NUM.format(m)} m`
+/** Con signo menos tipográfico (−), no guion: se lee mejor en columnas de números. */
+const numero = (m: number) => NUM.format(m).replace('-', '−')
+
+export const metros = (m: number) => `${numero(m)} m`
+
+/** "0,43 a 4,09 m": corto para que entre en una línea en las tarjetas del celular. */
+export const rangoMetros = (a: number, b: number) => `${numero(a)} a ${metros(b)}`
 
 export function fechaLarga(fecha: string): string {
   return new Date(`${fecha}T12:00:00Z`).toLocaleDateString('es-AR', {
@@ -184,4 +190,95 @@ export function puntosDelGrafico(
     })
   }
   return puntos
+}
+
+/**
+ * Crecidas y bajantes: un episodio son los días seguidos en alerta (crecida) o por debajo de
+ * aguas bajas (bajante), los dos niveles oficiales del INA. Los cortes de hasta UNION_DIAS
+ * cuentan como el mismo episodio, para que una bajante larga que repunta unos días (1944,
+ * 2021–22) no aparezca varias veces en el ranking. Cada episodio vale por su pico.
+ */
+export type TipoEpisodio = 'crecida' | 'bajante'
+
+export interface Episodio {
+  desde: string
+  hasta: string
+  pico: string // fecha del pico
+  altura: number // altura del pico
+  dias: number // de desde a hasta, con los cortes incluidos
+  enCurso: boolean // sigue al día del último dato
+}
+
+export const UNION_DIAS = 30
+
+const DIA_MS = 86_400_000
+const diasEntre = (a: string, b: string) => Math.round((Date.parse(b) - Date.parse(a)) / DIA_MS)
+
+export function cumpleNivel(tipo: TipoEpisodio, altura: number): boolean {
+  return tipo === 'crecida' ? altura >= NIVEL_ALERTA : altura < NIVEL_AGUAS_BAJAS
+}
+
+/** Episodios en orden cronológico. La serie tiene que venir ordenada por fecha. */
+export function episodios(serie: Medicion[], tipo: TipoEpisodio, union = UNION_DIAS): Episodio[] {
+  const lista: Episodio[] = []
+  const peor = (a: number, b: number) => (tipo === 'crecida' ? a > b : a < b)
+  for (const m of serie) {
+    if (!cumpleNivel(tipo, m.altura)) continue
+    const actual = lista[lista.length - 1]
+    if (actual && diasEntre(actual.hasta, m.fecha) <= union) {
+      actual.hasta = m.fecha
+      if (peor(m.altura, actual.altura)) {
+        actual.altura = m.altura
+        actual.pico = m.fecha
+      }
+    } else {
+      lista.push({ desde: m.fecha, hasta: m.fecha, pico: m.fecha, altura: m.altura, dias: 0, enCurso: false })
+    }
+  }
+  const ultimo = serie[serie.length - 1]?.fecha
+  for (const e of lista) {
+    e.dias = diasEntre(e.desde, e.hasta) + 1
+    e.enCurso = e.hasta === ultimo
+  }
+  return lista
+}
+
+export interface Ranking {
+  primeros: { puesto: number; episodio: Episodio }[]
+  /** El episodio en curso, si existe y no está entre los primeros. */
+  enCurso: { puesto: number; episodio: Episodio } | null
+  total: number
+  /** El episodio más reciente (cronológicamente), esté o no en el ranking. */
+  ultimo: Episodio | null
+}
+
+/** Ordena por pico (el más alto o el más bajo primero; en empate, el más antiguo). */
+export function ranking(lista: Episodio[], tipo: TipoEpisodio, n = 10): Ranking {
+  const signo = tipo === 'crecida' ? -1 : 1
+  const orden = [...lista].sort((a, b) => signo * (a.altura - b.altura) || a.pico.localeCompare(b.pico))
+  const puestos = orden.map((episodio, i) => ({ puesto: i + 1, episodio }))
+  const primeros = puestos.slice(0, n)
+  const actual = puestos.find((p) => p.episodio.enCurso)
+  return {
+    primeros,
+    enCurso: actual && actual.puesto > n ? actual : null,
+    total: lista.length,
+    ultimo: lista[lista.length - 1] ?? null,
+  }
+}
+
+export function duracion(dias: number): string {
+  if (dias === 1) return '1 día'
+  if (dias < 60) return `${dias} días`
+  return `${Math.round(dias / 30.44)} meses`
+}
+
+/** "14 may 1998" (toLocaleDateString con año da "14 de may de 1998"). */
+export function fechaConAnio(fecha: string): string {
+  return `${fechaCorta(fecha)} ${fecha.slice(0, 4)}`
+}
+
+/** "may 1998". */
+export function mesAnio(fecha: string): string {
+  return fechaConAnio(fecha).replace(/^\d+ /, '')
 }

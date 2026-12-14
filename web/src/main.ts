@@ -10,7 +10,16 @@ import {
   fechaLarga,
   habitual,
   metros,
+  duracion,
+  episodios,
+  fechaConAnio,
+  mesAnio,
   pronosticoVigente,
+  rangoMetros,
+  ranking,
+  type Medicion,
+  type Ranking,
+  type TipoEpisodio,
   puntosDelGrafico,
   rangoHistorico,
   type PuntoGrafico,
@@ -47,6 +56,62 @@ function tabla(puntos: PuntoGrafico[]) {
   cuerpo.replaceChildren(...filas)
 }
 
+const FILAS_RANKING = 10
+
+function filaRanking(celdas: string[], enCurso = false) {
+  const tr = document.createElement('tr')
+  if (enCurso) tr.className = 'en-curso'
+  for (const valor of celdas) {
+    const td = document.createElement('td')
+    td.textContent = valor
+    tr.append(td)
+  }
+  return tr
+}
+
+/** Filas vacías desde el arranque: la tarjeta ya tiene su alto final antes de que lleguen los datos. */
+function rankingVacio() {
+  for (const tipo of ['crecida', 'bajante']) {
+    const filas = Array.from({ length: FILAS_RANKING }, (_, i) => filaRanking([`${i + 1}`, '—', '—', '—']))
+    $(`ranking-${tipo}`).replaceChildren(...filas)
+  }
+}
+
+function frase(tipo: TipoEpisodio, r: Ranking): string {
+  const nombre = tipo === 'crecida' ? 'crecida' : 'bajante'
+  const actual = r.primeros.find((p) => p.episodio.enCurso) ?? r.enCurso
+  if (actual) {
+    const e = actual.episodio
+    return `Hay una ${nombre} en curso desde ${mesAnio(e.desde)}: por ahora ${metros(e.altura)}, puesto ${actual.puesto} de ${r.total}.`
+  }
+  if (!r.ultimo) return ''
+  const donde = tipo === 'crecida' ? 'en alerta' : 'debajo de aguas bajas'
+  return `Última vez ${donde}: ${mesAnio(r.ultimo.hasta)}.`
+}
+
+function historia(serie: Medicion[]) {
+  const resumen: string[] = []
+  const totales: string[] = []
+  for (const tipo of ['crecida', 'bajante'] as const) {
+    const r = ranking(episodios(serie, tipo), tipo, FILAS_RANKING)
+    const filas = r.primeros.map(({ puesto, episodio: e }) =>
+      filaRanking(
+        [
+          `${puesto}`,
+          fechaConAnio(e.pico) + (e.enCurso ? ' (en curso)' : ''),
+          metros(e.altura),
+          duracion(e.dias),
+        ],
+        e.enCurso,
+      ),
+    )
+    $(`ranking-${tipo}`).replaceChildren(...filas)
+    resumen.push(frase(tipo, r))
+    totales.push(`${r.total} ${tipo === 'crecida' ? 'crecidas' : 'bajantes'}`)
+  }
+  texto('historia-resumen', `En total, ${totales.join(' y ')}. ${resumen.filter(Boolean).join(' ')}`)
+}
+
 function botonTema() {
   const oscuro = currentTheme() === 'dark'
   const boton = $('tema')
@@ -60,6 +125,7 @@ async function iniciar() {
   const tema = initTheme(botonTema)
   botonTema()
   $('tema').addEventListener('click', () => tema.toggle())
+  rankingVacio()
 
   try {
     const [serie, prono] = await Promise.all([cargarAlturaDiaria(), cargarPronostico()])
@@ -71,13 +137,13 @@ async function iniciar() {
     texto('altura', metros(ultimo.altura))
     texto('fecha', `Escala de Rosario, ${fechaLarga(ultimo.fecha)}`)
     texto('contexto', describirRango(rangoHistorico(porDia, ultimo.fecha, ultimo.altura)))
-    texto('habitual', `${metros(h.p10)} a ${metros(h.p90)}`)
+    texto('habitual', rangoMetros(h.p10, h.p90))
 
     const alerta = NIVEL_ALERTA - ultimo.altura
     texto('alerta', alerta > 0 ? `faltan ${metros(alerta)}` : `superado por ${metros(-alerta)}`)
     texto('alerta-detalle', `Nivel de alerta: ${metros(NIVEL_ALERTA)}`)
     const bajas = ultimo.altura - NIVEL_AGUAS_BAJAS
-    texto('bajas', bajas > 0 ? `${metros(bajas)} por encima` : `${metros(-bajas)} por debajo`)
+    texto('bajas', bajas > 0 ? `${metros(bajas)} arriba` : `${metros(-bajas)} abajo`)
     texto('bajas-detalle', `Aguas bajas: ${metros(NIVEL_AGUAS_BAJAS)}`)
 
     const proximo = prono ? pronosticoVigente(prono, ultimo.fecha)[0] : undefined
@@ -104,6 +170,7 @@ async function iniciar() {
       dibujarGrafico(grafico, puntos, alto())
     }).observe(grafico)
     tabla(puntos)
+    historia(serie)
     document.body.classList.remove('cargando')
   } catch (error) {
     console.error(error)

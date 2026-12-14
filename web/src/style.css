@@ -383,7 +383,77 @@ a {
   color: inherit;
 }
 
+.nota {
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.rankings {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 28px;
+  margin: 14px 0 10px;
+}
+
+.ranking h3 {
+  margin: 0 0 6px;
+  font-size: 14px;
+}
+
+.ranking table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.ranking th {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.ranking th,
+.ranking td {
+  padding: 4px 0 4px 10px;
+  text-align: right;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--line);
+}
+
+.ranking th:first-child,
+.ranking td:first-child {
+  width: 2.5em;
+  padding-left: 0;
+  text-align: left;
+  color: var(--muted);
+}
+
+.ranking th:nth-child(2),
+.ranking td:nth-child(2) {
+  text-align: left;
+}
+
+.ranking abbr {
+  text-decoration: none;
+}
+
+.ranking .en-curso td {
+  font-weight: 600;
+}
+
+/* El resumen llega con los datos: alto reservado para dos líneas. */
+#historia-resumen {
+  min-height: 2.8em;
+}
+
 @media (max-width: 760px) {
+  .rankings {
+    grid-template-columns: 1fr;
+  }
+
   .datos {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -394,6 +464,10 @@ a {
 
   .dato .valor {
     font-size: 18px;
+  }
+
+  #historia-resumen {
+    min-height: 4.2em;
   }
 
   .contexto {

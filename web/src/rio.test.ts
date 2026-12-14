@@ -2,6 +2,11 @@ import { describe, expect, it } from 'vitest'
 import {
   agruparPorDia,
   describirRango,
+  duracion,
+  episodios,
+  fechaConAnio,
+  mesAnio,
+  rangoMetros,
   diaDelCalendario,
   habitual,
   leerSerie,
@@ -10,6 +15,7 @@ import {
   pronosticoVigente,
   puntosDelGrafico,
   rangoHistorico,
+  ranking,
   ultimosDias,
   ventana,
 } from './rio'
@@ -139,5 +145,103 @@ describe('puntosDelGrafico', () => {
   it('sin pronóstico termina en el último dato', () => {
     expect(puntosDelGrafico(serie, porDia, null, 2).map((p) => p.fecha)).toEqual(['2026-12-12', '2026-12-13'])
     expect(puntosDelGrafico([], porDia, null)).toEqual([])
+  })
+})
+
+const serieDe = (pares: [string, number][]) => pares.map(([fecha, altura]) => ({ fecha, altura }))
+
+describe('episodios', () => {
+  it('junta días seguidos en alerta y se queda con el pico', () => {
+    const serie = serieDe([
+      ['2000-01-01', 4.9],
+      ['2000-01-02', 5.0],
+      ['2000-01-03', 5.4],
+      ['2000-01-04', 5.1],
+      ['2000-01-05', 4.8],
+    ])
+    expect(episodios(serie, 'crecida')).toEqual([
+      { desde: '2000-01-02', hasta: '2000-01-04', pico: '2000-01-03', altura: 5.4, dias: 3, enCurso: false },
+    ])
+  })
+
+  it('une cortes de hasta 30 días y separa los más largos', () => {
+    const serie = serieDe([
+      ['2000-01-01', 1.0],
+      ['2000-01-20', 1.5], // corte de 19 días por encima: mismo episodio
+      ['2000-01-31', 0.5],
+      ['2000-02-15', 3.0],
+      ['2000-03-15', 1.2], // 44 días después del último bajo: otro episodio
+    ])
+    const lista = episodios(serie, 'bajante')
+    expect(lista.map((e) => [e.desde, e.hasta, e.pico, e.dias])).toEqual([
+      ['2000-01-01', '2000-01-31', '2000-01-31', 31],
+      ['2000-03-15', '2000-03-15', '2000-03-15', 1],
+    ])
+    expect(lista[1].enCurso).toBe(true)
+  })
+
+  it('aguas bajas es estricto (1,64 no cuenta) y alerta incluye los 5 m', () => {
+    const serie = serieDe([
+      ['2000-01-01', 1.64],
+      ['2001-01-01', 5],
+    ])
+    expect(episodios(serie, 'bajante')).toEqual([])
+    expect(episodios(serie, 'crecida')).toHaveLength(1)
+  })
+})
+
+describe('ranking', () => {
+  const ep = (pico: string, altura: number, enCurso = false) => ({
+    desde: pico,
+    hasta: pico,
+    pico,
+    altura,
+    dias: 1,
+    enCurso,
+  })
+  const lista = [
+    ep('1905-06-21', 6.24),
+    ep('1966-04-01', 6.06),
+    ep('1998-05-14', 6.43),
+    ep('2026-12-13', 5.1, true),
+  ]
+
+  it('ordena las crecidas de mayor a menor y avisa del episodio en curso fuera del ranking', () => {
+    const r = ranking(lista, 'crecida', 2)
+    expect(r.primeros.map((p) => [p.puesto, p.episodio.pico])).toEqual([
+      [1, '1998-05-14'],
+      [2, '1905-06-21'],
+    ])
+    expect(r.enCurso?.puesto).toBe(4)
+    expect(r.total).toBe(4)
+    expect(r.ultimo?.pico).toBe('2026-12-13')
+  })
+
+  it('no repite el episodio en curso si ya está entre los primeros', () => {
+    expect(ranking(lista, 'crecida', 10).enCurso).toBeNull()
+  })
+
+  it('ordena las bajantes de menor a mayor y desempata por la más antigua', () => {
+    const r = ranking([ep('1969-09-24', -0.82), ep('1924-11-02', -0.82), ep('1944-09-10', -1.39)], 'bajante')
+    expect(r.primeros.map((p) => p.episodio.pico)).toEqual(['1944-09-10', '1924-11-02', '1969-09-24'])
+  })
+
+  it('con la lista vacía no hay último', () => {
+    expect(ranking([], 'bajante')).toEqual({ primeros: [], enCurso: null, total: 0, ultimo: null })
+  })
+})
+
+describe('formato de episodios', () => {
+  it('duración en días o meses', () => {
+    expect(duracion(1)).toBe('1 día')
+    expect(duracion(59)).toBe('59 días')
+    expect(duracion(298)).toBe('10 meses')
+  })
+
+  it('fecha con año', () => {
+    expect(fechaConAnio('1998-05-14')).toBe('14 may 1998')
+    expect(mesAnio('1944-09-10')).toBe('sept 1944')
+    expect(rangoMetros(0.43, 4.09)).toBe('0,43 a 4,09 m')
+    expect(metros(-1.39)).toBe('−1,39 m')
   })
 })

@@ -88,6 +88,45 @@
           </table>
         </details>
       </section>
+
+      <section class="tarjeta" aria-labelledby="titulo-historia">
+        <h2 id="titulo-historia">Crecidas y bajantes desde 1900</h2>
+        <p class="nota" id="historia-resumen">&nbsp;</p>
+        <div class="rankings">
+          <div class="ranking">
+            <h3 id="titulo-crecida">Las 10 mayores crecidas (en alerta, 5,00 m o más)</h3>
+            <table aria-labelledby="titulo-crecida">
+              <thead>
+                <tr>
+                  <th scope="col"><abbr title="Puesto">N.º</abbr></th>
+                  <th scope="col">Pico</th>
+                  <th scope="col">Altura</th>
+                  <th scope="col">Duró</th>
+                </tr>
+              </thead>
+              <tbody id="ranking-crecida"></tbody>
+            </table>
+          </div>
+          <div class="ranking">
+            <h3 id="titulo-bajante">Las 10 peores bajantes (debajo de aguas bajas, 1,64 m)</h3>
+            <table aria-labelledby="titulo-bajante">
+              <thead>
+                <tr>
+                  <th scope="col"><abbr title="Puesto">N.º</abbr></th>
+                  <th scope="col">Pico</th>
+                  <th scope="col">Altura</th>
+                  <th scope="col">Duró</th>
+                </tr>
+              </thead>
+              <tbody id="ranking-bajante"></tbody>
+            </table>
+          </div>
+        </div>
+        <p class="nota">
+          Cada episodio son los días seguidos en ese nivel, y cuenta una sola vez por su pico. Si el río sale
+          del nivel menos de 30 días, se toma como el mismo episodio. El registro tiene algunos huecos.
+        </p>
+      </section>
     </main>
 
     <footer class="creditos">

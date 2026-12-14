@@ -68,13 +68,25 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
     10, 50 y 90 de todos los años **anteriores** al actual en una ventana de ±7 días;
     `rangoHistorico` (qué porcentaje de esos registros supera el dato de hoy, empates por
     mitades) y su frase; pronóstico vigente (fechas posteriores al último dato).
+    Crecidas y bajantes (`episodios`, `ranking`): un episodio son los días seguidos en
+    alerta (≥ 5 m) o debajo de aguas bajas (< 1,64 m), los niveles oficiales del INA;
+    cortes de hasta 30 días cuentan como el mismo episodio y cada uno vale por su pico.
+    Se probó antes separar picos por 6 meses, pero partía en dos la bajante de 2021–22.
+    Al 14/12/2026: 21 crecidas (1.º 6,43 m, may 1998) y 119 bajantes (1.º −1,39 m,
+    sept 1944; la de 2021–22 es la 12.ª con −0,43 m). Coincide con la prensa: −1,39 m el
+    10/9/1944 y −0,17 m en julio de 2021 "lo más bajo en 50 años" (La Capital).
   - `src/grafico.ts`: gráfico SVG hecho a mano del último año: banda p10–p90, mediana,
     altura medida (cortada en huecos), pronóstico con bigotes, niveles de alerta y aguas
     bajas en gris punteado con el texto arriba a la izquierda (con halo, dibujado al final).
     Tooltip con cruz que sigue al mouse, al toque (pointerdown) y al teclado (flechas,
     RePág/AvPág, Escape). Meses del eje raleados según el ancho (`pasoDeMeses`).
   - Página: dato del día grande, cuatro tarjetas (pronóstico, habitual, distancia a la
-    alerta y a aguas bajas), gráfico, tabla de los últimos 30 días en un `<details>`.
+    alerta y a aguas bajas), gráfico, tabla de los últimos 30 días en un `<details>` y
+    los 10 primeros de cada ranking (con una frase de cuándo fue la última vez o el
+    episodio en curso y su puesto). Los textos de las tarjetas son cortos ("0,43 a 4,09 m",
+    "3,23 m arriba") porque en un celular de 360–390 px partidos en dos líneas movían la
+    página. Las filas del ranking se dibujan vacías al arrancar. Para medir que nada se
+    mueve, probar con los datos **demorados** (si llegan al instante, el salto no se ve).
     Alturas reservadas (`min-height`) para que nada se mueva al cargar: medido CLS 0 en
     1366, 1536×864 al 125 %, 1024, iPhone 13 y Pixel 7, claro y oscuro.
 - Workflows:
@@ -156,7 +168,7 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
 2. ~~Contornos de terminales~~ (hecho el 14/12/2026). Detección de escalas (llegada →
    fondeo → atraque → zarpada) con unos días de datos reales.
 3. Página "El río": paso 1 hecho el 14/12/2026 (a probar por Julián en su compu y el
-   celular). Paso 2: ranking de crecidas y bajantes desde 1900.
+   celular). Paso 2, ranking de crecidas y bajantes, hecho el 14/12/2026 (a probar).
 4. Páginas "Ahora" y "Buques".
 5. En enero: medir la cobertura sin aisstream y verificar el uso de tiles de Open Waters.
 6. Con meses de datos: análisis río/calado.
