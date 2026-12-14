@@ -47,12 +47,25 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
     6,43 m (14/05/1998).
   - `data/rio/rosario_horaria.csv` (momento, altura_m), desde 2023.
   - `data/rio/pronostico.json`: última corrida.
+- `src/rio_rosario/geo.py`: distancias en metros con geometría plana (factores fijos de
+  grados a metros a 33° S, los mismos que Mi Bici; error < 0,5 % a escala de km).
+- `src/rio_rosario/osm.py`: baja de Overpass muelles, puertos, plantas industriales con
+  nombre y localidades a `data/osm/puertos_crudo.geojson`. Reintenta y prueba un espejo
+  (el principal da 502 seguido). Solo corre en Actions.
+- `src/rio_rosario/terminales.py`: arma `data/terminales.geojson` (47 terminales al
+  14/12/2026), de norte a sur, con id estable (`nombre-localidad`). Reglas en el docstring:
+  muelles de 60 m o más sin clubes; nombre de la planta o el puerto a menos de 400 m;
+  agrupados por nombre y a menos de 1,5 km; localidad = ciudad o pueblo más cercano (no la
+  jurisdicción). `terminal_de(punto)` da la terminal a menos de 200 m. Correcciones a mano
+  en `data/terminales_ajustes.json` (`renombrar`, `nombrar_muelles`, `excluir_muelles`),
+  **solo con fuente verificable**: no inventar nombres de memoria.
 - Workflows:
   - `ci.yml`: ruff y pytest; ignora commits de `data/`.
   - `recolectar-buques.yml`: cada 10 min, solo si el repo es público. Hace checkout del
     privado en `privado/` y commitea ahí.
   - `recolectar-rio.yml`: diario, 14:17 UTC (11:17 ART). Commitea `data/rio/`.
-  - Los dos se disparan desde cron-job.org (`workflow_dispatch`); el cron de GitHub queda
+  - `osm.yml`: manual; baja OSM y rearma las terminales.
+  - Los de recolección se disparan desde cron-job.org (`workflow_dispatch`); el cron de GitHub queda
     de respaldo. Pasos en `docs/disparo-externo.md`.
 
 ## Tokens (anotar vencimientos)
@@ -92,6 +105,20 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
 - Las horas vienen sin zona horaria; probablemente sea hora argentina. No verificado.
 - Licencia CC BY 4.0 según el sitio del INA: se publica con crédito.
 
+### Terminales (validadas el 14/12/2026 con buques en vivo)
+- Con radio de 200 m: 17 de 20 buques amarrados (`nav_status` 5) caen en una terminal y
+  ninguno de 17 fondeados (el fondeado más cercano a un muelle estaba a 540 m). Los
+  amarrados estaban a 11–176 m del muelle de OSM.
+- Sin terminal: NORSE ZEALAND (378 m, zona Terminal 6), SAN MARTIN I (770 m, tanquero,
+  zona Cargill Quebracho) y CAVALIER X (remolcador con barcazas). Puede faltar el muelle
+  en OSM o ser amarre a otro buque. Revisar con más días de datos.
+- A verificar: CRISTALLINA (tanquero) cae en el muelle que OSM asocia a "Minera Alumbrera
+  Ltda." en Timbúes; el nombre puede no corresponder al operador actual.
+- Muchos muelles de la costa de Rosario quedan "sin identificar": OSM no tiene a quién
+  pertenecen.
+- OSM es ODbL: `data/terminales.geojson` es base derivada y se publica con esa licencia y
+  crédito.
+
 ### Descartadas
 - aisstream.io: no da claves nuevas y cierra el 31/12/2026.
 - Servidor Nacional AIS de Prefectura (ais.prefecturanaval.gob.ar): visor web sin API; el
@@ -104,7 +131,8 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
 1. ~~Puesta en marcha~~: repo público, tokens y cron-job.org configurados el 14/12/2026.
    Primera recolección de buques exitosa ese día (48 buques). Falta anotar el vencimiento
    del token de cron-job.org y confirmar la primera corrida diaria del río.
-2. Detección de escalas (llegada → fondeo → atraque → zarpada), con contornos de terminales.
+2. ~~Contornos de terminales~~ (hecho el 14/12/2026). Detección de escalas (llegada →
+   fondeo → atraque → zarpada) con unos días de datos reales.
 3. Página "El río".
 4. Páginas "Ahora" y "Buques".
 5. En enero: medir la cobertura sin aisstream y verificar el uso de tiles de Open Waters.

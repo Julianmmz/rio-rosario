@@ -42,5 +42,8 @@ La puesta en marcha (tokens y disparo con cron-job.org) está en
 
 - Altura del río y pronóstico: [Instituto Nacional del Agua](https://www.argentina.gob.ar/ina),
   sistema de alerta hidrológico (escalas de Prefectura Naval Argentina y red hidrológica nacional).
+- Terminales: muelles, plantas y localidades de
+  [OpenStreetMap](https://www.openstreetmap.org/copyright) (© colaboradores de OpenStreetMap,
+  ODbL). `data/terminales.geojson` es una base derivada bajo la misma licencia.
 - Buques: [Open Waters AIS](https://openwaters.io/ais/), con datos de
   [AISHub](https://www.aishub.net) y otras redes, según la fuente de cada registro.

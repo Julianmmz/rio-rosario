@@ -1,7 +1,7 @@
 """Terminales del Gran Rosario a partir de lo bajado de OpenStreetMap (`data/osm/`).
 
-Reglas, verificadas contra buques amarrados reales el 14/12/2026 (14 de 18 a menos de 40 m
-de un muelle de OSM):
+Reglas, verificadas contra buques reales el 14/12/2026: 17 de 20 amarrados caen en una
+terminal y ninguno de 17 fondeados (ver CLAUDE.md):
 
 1. Muelle = `man_made=pier|quay|jetty` o `seamark:type=berth|mooring`, de 60 m o más (los
    más cortos son amarres de lanchas). Se descartan los de clubes, guarderías y balnearios.
@@ -11,7 +11,8 @@ de un muelle de OSM):
    "Muelle sin identificar".
 3. Muelles con el mismo nombre (normalizado) se agrupan si están a menos de 1,5 km entre sí:
    la misma empresa puede tener terminales en distintas localidades.
-4. Cada terminal lleva la localidad de OSM más cercana.
+4. Cada terminal lleva la ciudad o pueblo de OSM más cercano (no necesariamente la
+   jurisdicción: Renova queda "en Oliveros").
 5. `data/terminales_ajustes.json` permite corregir a mano: renombrar, excluir muelles o
    nombrar uno sin identificar. Solo con fuente verificable.
 
@@ -36,8 +37,12 @@ from . import geo
 LARGO_MINIMO = 60  # metros
 DISTANCIA_NOMBRE = 400  # metros del muelle a la planta que le da nombre
 DISTANCIA_GRUPO = 1_500  # metros entre muelles de una misma terminal
-RADIO_AMARRE = 150  # metros de un buque amarrado a su muelle
+# Metros de un buque amarrado a su muelle. Con datos del 14/12/2026: los amarrados estaban a
+# 11–176 m del muelle (el AIS va en el puente, no en el costado) y el fondeado más cercano a
+# un muelle, a 540 m. 200 m separa bien los dos casos.
+RADIO_AMARRE = 200
 SIN_IDENTIFICAR = "Muelle sin identificar"
+LUGARES = ("city", "town", "village")
 
 NAUTICO = re.compile(
     r"club|n[aá]utic|guarder[ií]a|balneario|c[ií]rculo|remeros|yacht|velas|marina|camping",
@@ -112,7 +117,12 @@ def armar_terminales(osm: dict[str, Any], ajustes: dict[str, Any] | None = None)
     ajustes = ajustes or {}
     features = osm["features"]
     nombrados = _con_nombre(features, ("planta", "puerto"))
-    localidades = _con_nombre(features, ("localidad",))
+    # Solo ciudades y pueblos: los barrios ("Centro", "Esther") no ubican a nadie.
+    localidades = [
+        f
+        for f in _con_nombre(features, ("localidad",))
+        if f["properties"]["tags"].get("place") in LUGARES
+    ]
     renombrar = {normalizar(k): v for k, v in ajustes.get("renombrar", {}).items()}
 
     nombrados_muelles = []

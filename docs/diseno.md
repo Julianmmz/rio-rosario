@@ -35,7 +35,7 @@ por el proyecto.
 ## Orden
 
 1. Recolectores (hecho).
-2. Detección de escalas.
+2. Terminales desde OpenStreetMap (hecho) y detección de escalas.
 3. Página "El río".
 4. Páginas "Ahora" y "Buques".
 5. En enero: medir la cobertura sin aisstream y verificar el mapa en vivo.

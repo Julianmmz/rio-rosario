@@ -26,8 +26,10 @@ def planta(id_, lat, nombre, lon=-60.703):
     return feat(id_, "planta", [lon, lat], nombre, tipo="Point")
 
 
-def localidad(nombre, lat, lon=-60.75):
-    return feat(f"node/{nombre}", "localidad", [lon, lat], nombre, tipo="Point")
+def localidad(nombre, lat, lon=-60.75, place="town"):
+    f = feat(f"node/{nombre}", "localidad", [lon, lat], nombre, tipo="Point")
+    f["properties"]["tags"] = {"place": place}
+    return f
 
 
 def armar(*features, ajustes=None):
@@ -51,6 +53,15 @@ def test_muelle_toma_el_nombre_de_la_planta_cercana_y_la_localidad():
     assert list(t) == ["aceitera-x-san-lorenzo"]
     assert t["aceitera-x-san-lorenzo"]["muelles"] == ["way/1"]
     assert t["aceitera-x-san-lorenzo"]["largo_m"] == 222
+
+
+def test_localidad_ignora_barrios():
+    t = armar(
+        muelle("way/1", -32.70),
+        localidad("Centro", -32.70, place="suburb"),
+        localidad("San Lorenzo", -32.75),
+    )
+    assert [p["localidad"] for p in t.values()] == ["San Lorenzo"]
 
 
 def test_planta_lejana_deja_el_muelle_sin_identificar():
@@ -124,4 +135,5 @@ def test_ajustes_manuales():
 def test_terminal_de_un_buque():
     t = armar_terminales({"features": [muelle("way/1", -32.70), planta("node/p", -32.701, "X")]})
     assert terminal_de((-60.7012, -32.701), t) == "x"  # ~110 m al oeste
+    assert terminal_de((-60.7020, -32.701), t) == "x"  # ~190 m: amarrado lejos del muelle
     assert terminal_de((-60.6970, -32.701), t) is None  # ~280 m al este
