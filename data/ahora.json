@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T18:10:53Z",
+ "actualizado": "2026-12-14T18:20:51Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -382,6 +382,17 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701001264",
+   "nombre": "TRIUNFOS",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 27.0,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-14T13:10:53Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "412271000",
    "nombre": "YUAN HAI QING HAN",
    "bandera": "CN",
@@ -415,7 +426,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
