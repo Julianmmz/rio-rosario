@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T23:31:14Z",
+ "actualizado": "2026-12-14T23:40:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -81,6 +81,24 @@
      "calado": 7.0,
      "destino": "SAN LORENZO",
      "desde": "2026-12-14T08:01:26Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "oil-combustibles-puerto-general-san-martin",
+   "nombre": "Oil Combustibles",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "701138000",
+     "nombre": "POLARIS",
+     "bandera": "AR",
+     "tipo": "tanquero",
+     "eslora": 128.0,
+     "calado": 5.7,
+     "destino": "PGSM . PAMPA ENERGIA",
+     "desde": "2026-12-14T23:01:35Z",
      "desde_antes": false
     }
    ]
@@ -176,24 +194,6 @@
    ]
   },
   {
-   "id": "aceitera-vicentin-fray-luis-beltran",
-   "nombre": "Aceitera Vicentín",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "229623000",
-     "nombre": "ANDREAS PETRAKIS",
-     "bandera": "MT",
-     "tipo": "carga",
-     "eslora": 225.0,
-     "calado": 6.8,
-     "destino": "AR SLO",
-     "desde": "2026-12-14T00:59:23Z",
-     "desde_antes": true
-    }
-   ]
-  },
-  {
    "id": "cargill-argentina-alvear",
    "nombre": "Cargill Argentina",
    "localidad": "Alvear",
@@ -207,6 +207,24 @@
      "calado": 7.1,
      "destino": "AE FJR>AR ROS",
      "desde": "2026-12-14T13:31:17Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
+   "nombre": "Punta Alvear - Cargill Argentina S.A.",
+   "localidad": "Pueblo Esther",
+   "buques": [
+    {
+     "mmsi": "355174000",
+     "nombre": "APOGEE SPIRIT",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 171.0,
+     "calado": 5.7,
+     "destino": "ARROS",
+     "desde": "2026-12-14T23:01:35Z",
      "desde_antes": false
     }
    ]
@@ -474,7 +492,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
