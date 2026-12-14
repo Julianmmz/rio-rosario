@@ -44,12 +44,15 @@ def consulta(zona: tuple[float, float, float, float] = ZONA) -> str:
   way["landuse"="industrial"]["name"];
   relation["landuse"="industrial"]["name"];
   way["man_made"="works"]["name"];
+  node["place"~"^(city|town|village|suburb)$"]["name"];
 );
 out geom tags;"""
 
 
 def rol(tags: dict[str, str]) -> str:
     """Para qué sirve el elemento en el proyecto."""
+    if "place" in tags:
+        return "localidad"  # para ubicar cada terminal (p. ej. Cofco Timbúes vs. Cofco PGSM)
     seamark = tags.get("seamark:type", "")
     if seamark in ("anchorage", "anchor_berth"):
         return "fondeo"

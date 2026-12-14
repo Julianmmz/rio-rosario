@@ -15,6 +15,7 @@ def test_rol():
     assert rol({"seamark:type": "harbour"}) == "puerto"
     assert rol({"landuse": "industrial", "name": "Planta X"}) == "planta"
     assert rol({"man_made": "works", "name": "Planta Y"}) == "planta"
+    assert rol({"place": "town", "name": "Timbúes"}) == "localidad"
 
 
 def _way(id_, puntos, **tags):
