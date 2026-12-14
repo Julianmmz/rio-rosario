@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T03:10:50Z",
+ "actualizado": "2026-12-14T03:20:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,6 +17,17 @@
      "destino": "AR SLO",
      "desde": "2026-12-14T00:59:23Z",
      "desde_antes": true
+    },
+    {
+     "mmsi": "352002453",
+     "nombre": "MINIMATA",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "calado": 7.2,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-14T02:40:56Z",
+     "desde_antes": false
     }
    ]
   },
@@ -471,20 +482,9 @@
    "destino": "TRES FRONTERAS",
    "desde": "2026-12-14T00:59:23Z",
    "desde_antes": true
-  },
-  {
-   "mmsi": "701006245",
-   "nombre": "SAN JOSE V",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 139.0,
-   "calado": 2.5,
-   "destino": "KM 238",
-   "desde": "2026-12-14T02:31:06Z",
-   "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 3,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
