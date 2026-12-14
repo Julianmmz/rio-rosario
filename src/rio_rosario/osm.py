@@ -1,4 +1,4 @@
-"""Muelles, puertos y zonas de fondeo del Gran Rosario desde OpenStreetMap (Overpass).
+"""Muelles, puertos, plantas y zonas de fondeo del Gran Rosario desde OpenStreetMap (Overpass).
 
 Overpass falla desde el entorno de Claude y anda desde GitHub Actions (como en Mi Bici):
 por eso esto corre en el workflow manual `osm.yml`, que guarda el resultado crudo en
@@ -41,6 +41,9 @@ def consulta(zona: tuple[float, float, float, float] = ZONA) -> str:
   way["landuse"="port"];
   way["industrial"="port"];
   relation["landuse"="port"];
+  way["landuse"="industrial"]["name"];
+  relation["landuse"="industrial"]["name"];
+  way["man_made"="works"]["name"];
 );
 out geom tags;"""
 
@@ -52,7 +55,9 @@ def rol(tags: dict[str, str]) -> str:
         return "fondeo"
     if tags.get("man_made") in MUELLES.split("|") or seamark in ("berth", "mooring"):
         return "muelle"
-    return "puerto"
+    if tags.get("landuse") == "port" or tags.get("industrial") == "port" or seamark == "harbour":
+        return "puerto"
+    return "planta"  # planta industrial con nombre: sirve para nombrar los muelles vecinos
 
 
 def _anillo(puntos: list[dict[str, float]]) -> list[list[float]]:
