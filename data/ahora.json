@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T07:10:57Z",
+ "actualizado": "2026-12-14T07:20:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -248,24 +248,6 @@
    ]
   },
   {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "312845000",
-     "nombre": "MY LAMA",
-     "bandera": "BZ",
-     "tipo": "carga",
-     "eslora": 170.0,
-     "calado": 5.2,
-     "destino": "AR SLO",
-     "desde": "2026-12-14T03:40:55Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "cargill-argentina-alvear",
    "nombre": "Cargill Argentina",
    "localidad": "Alvear",
@@ -392,17 +374,6 @@
    "desde_antes": true
   },
   {
-   "mmsi": "563040600",
-   "nombre": "SOTKA",
-   "bandera": "SG",
-   "tipo": "carga",
-   "eslora": 200.0,
-   "calado": 6.9,
-   "destino": "ARSLO",
-   "desde": "2026-12-14T00:59:23Z",
-   "desde_antes": true
-  },
-  {
    "mmsi": "563210700",
    "nombre": "VALIANT TOPAZ",
    "bandera": "SG",
@@ -469,7 +440,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
