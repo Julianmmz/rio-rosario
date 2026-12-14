@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T21:10:53Z",
+ "actualizado": "2026-12-14T21:20:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,24 +17,6 @@
      "destino": "ARSLO",
      "desde": "2026-12-14T13:01:36Z",
      "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "louis-dreyfus-commodities-oliveros",
-   "nombre": "Louis Dreyfus Commodities",
-   "localidad": "Oliveros",
-   "buques": [
-    {
-     "mmsi": "352004705",
-     "nombre": "MERCURY ISLAND",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 200.0,
-     "calado": 10.4,
-     "destino": "ZONA COMUN",
-     "desde": "2026-12-14T00:59:23Z",
-     "desde_antes": true
     }
    ]
   },
@@ -67,7 +49,7 @@
      "bandera": "CY",
      "tipo": "carga",
      "eslora": 229.0,
-     "calado": 6.8,
+     "calado": 10.5,
      "destino": "AR SLO",
      "desde": "2026-12-14T08:10:51Z",
      "desde_antes": false
@@ -397,17 +379,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755042000",
-   "nombre": "RE ASUNCION",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 106.0,
-   "calado": 2.6,
-   "destino": "TRES FRONTERAS",
-   "desde": "2026-12-14T18:10:53Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "352006376",
    "nombre": "AGATTI ISLAND",
    "bandera": "PA",
@@ -416,17 +387,6 @@
    "calado": 7.0,
    "destino": "ARSLO",
    "desde": "2026-12-14T18:20:51Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701006297",
-   "nombre": "ANTONIO MARIA FERRO",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 45.0,
-   "calado": 3.3,
-   "destino": "KM 376",
-   "desde": "2026-12-14T19:20:51Z",
    "desde_antes": false
   },
   {
@@ -439,9 +399,20 @@
    "destino": "AR SLO",
    "desde": "2026-12-14T19:31:14Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701001504",
+   "nombre": "FAVORITA M",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 34.0,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-14T20:50:48Z",
+   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
