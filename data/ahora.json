@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T08:31:13Z",
+ "actualizado": "2026-12-14T08:40:54Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -71,6 +71,42 @@
      "destino": "AR SLO",
      "desde": "2026-12-14T00:59:23Z",
      "desde_antes": true
+    }
+   ]
+  },
+  {
+   "id": "terminal-6-s-a-timbues",
+   "nombre": "Terminal 6 S.A",
+   "localidad": "Timbúes",
+   "buques": [
+    {
+     "mmsi": "212921000",
+     "nombre": "PANAMAX CHRISTINA",
+     "bandera": "CY",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "calado": 6.8,
+     "destino": "AR SLO",
+     "desde": "2026-12-14T08:10:51Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin",
+   "nombre": "CARGILL Argentina S.A. - Terminal Quebracho",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "563340200",
+     "nombre": "CL YELLOWSTONE",
+     "bandera": "SG",
+     "tipo": "carga",
+     "eslora": 199.0,
+     "calado": 7.0,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-14T08:01:26Z",
+     "desde_antes": false
     }
    ]
   },
@@ -333,9 +369,20 @@
    "destino": "SAN LORENZO",
    "desde": "2026-12-14T02:31:06Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "209485000",
+   "nombre": "MEGALOHARI",
+   "bandera": "CY",
+   "tipo": "carga",
+   "eslora": 225.0,
+   "calado": 7.0,
+   "destino": "AR ROS",
+   "desde": "2026-12-14T08:10:51Z",
+   "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
