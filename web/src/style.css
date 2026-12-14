@@ -64,8 +64,32 @@ body {
   color: var(--muted);
 }
 
-.tema {
+/* Menú de páginas. En el celular pasa a una segunda fila (es HTML fijo: no mueve nada). */
+.paginas {
+  display: flex;
+  gap: 4px;
   margin-left: auto;
+}
+
+.paginas a {
+  padding: 6px 10px;
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.paginas a:hover {
+  color: var(--text);
+}
+
+.paginas a[aria-current='page'] {
+  background: var(--bg);
+  color: var(--text);
+  font-weight: 600;
+}
+
+.tema {
   width: 36px;
   padding: 7px 0;
   border: 1px solid var(--line);
@@ -449,7 +473,74 @@ a {
   min-height: 2.8em;
 }
 
+/* Página "Ahora". */
+.datos-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* Lo que llega con los datos queda oculto hasta que llega: no se ve moverse nada. */
+.cargando .despues {
+  visibility: hidden;
+}
+
+.terminal + .terminal {
+  margin-top: 14px;
+}
+
+.terminal h3 {
+  margin: 12px 0 2px;
+  font-size: 15px;
+}
+
+.terminal .localidad {
+  margin-left: 8px;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.buques {
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.buque {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.buque-datos {
+  min-width: 0;
+}
+
+.buque-nombre {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.buque-detalle {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.buque-desde {
+  flex: none;
+  font-size: 13px;
+  color: var(--muted);
+  text-align: right;
+}
+
 @media (max-width: 760px) {
+  .datos-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
   .rankings {
     grid-template-columns: 1fr;
   }
@@ -473,5 +564,38 @@ a {
   .contexto {
     min-height: 2.6em;
     line-height: 1.3;
+  }
+}
+
+@media (max-width: 600px) {
+  .barra {
+    flex-wrap: wrap;
+  }
+
+  .paginas {
+    order: 3;
+    width: 100%;
+    margin: 0 -10px;
+  }
+
+  .tema {
+    margin-left: auto;
+  }
+
+  .datos-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .datos-3 .dato:last-child {
+    grid-column: span 2;
+  }
+
+  .buque {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .buque-desde {
+    text-align: left;
   }
 }

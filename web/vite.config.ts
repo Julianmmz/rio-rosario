@@ -24,4 +24,12 @@ function datosLocales(): Plugin {
 export default defineConfig({
   base: './',
   plugins: [datosLocales()],
+  build: {
+    rollupOptions: {
+      input: {
+        rio: resolve(__dirname, 'index.html'),
+        ahora: resolve(__dirname, 'ahora.html'),
+      },
+    },
+  },
 })

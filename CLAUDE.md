@@ -23,7 +23,7 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
 - `Julianmmz/rio-rosario-datos` (**privado**): posiciones crudas de buques. Es privado por la
   licencia de AISHub (ver más abajo). Lo escribe el workflow con el secret `DATOS_TOKEN`.
 
-## Arquitectura actual (v0.2: recolección y página del río)
+## Arquitectura actual (v0.3: recolección, páginas "El río" y "Ahora")
 
 - Python 3.12+, `uv`, `ruff` (format + check), `pytest`. Los recolectores usan **solo la
   biblioteca estándar**: el workflow no instala nada.
@@ -76,6 +76,15 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
     al salir, destino.
   - Con la primera hora de datos (14/12): 17 en carga, 16 en espera, 4 en tránsito, y los
     que se movían eran los que figuran en tránsito.
+- `src/rio_rosario/ahora.py`: `data/ahora.json` (repo público, ~10 KB) con el estado
+  actual: buques de carga atracados por terminal (de norte a sur), fondeados, cuántos
+  navegan, la última altura del río y `actualizado`. Por buque: nombre, bandera, tipo,
+  eslora, calado, destino y desde cuándo (`desde_antes` si ya estaba al empezar la ventana
+  de 21 días). **Nunca coordenadas** (licencia de AISHub; hay un test que lo verifica).
+  No muestra a los que dejaron de reportar hace poco. Lo calcula `recolectar-buques.yml`
+  después de cada observación y lo commitea si cambió (`continue-on-error`: si falla, la
+  observación ya quedó guardada). El "desde cuándo" depende de escalas, que está en
+  validación.
 - Web (`web/`): mismo stack que Mi Bici (Vite + TypeScript sin framework, vitest, prettier
   sin punto y coma, comillas simples, ancho 110; `theme.ts` copiado tal cual).
   - `src/datos.ts`: en producción lee `data/` de `raw.githubusercontent.com` (permite CORS),
@@ -97,7 +106,15 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
     bajas en gris punteado con el texto arriba a la izquierda (con halo, dibujado al final).
     Tooltip con cruz que sigue al mouse, al toque (pointerdown) y al teclado (flechas,
     RePág/AvPág, Escape). Meses del eje raleados según el ancho (`pasoDeMeses`).
-  - Página: dato del día grande, cuatro tarjetas (pronóstico, habitual, distancia a la
+  - Dos páginas (Vite multipágina, `build.rollupOptions.input`): `index.html` (El río) y
+    `ahora.html` (Ahora), con un menú en la barra que en el celular pasa a una segunda fila.
+  - `src/puerto.ts` (lógica pura, con tests) y `src/ahora.ts`: página "Ahora" con la cifra
+    de atracados, "Actualizado hace…" (aviso si los datos tienen más de 1 h), tarjetas de
+    fondeados, navegando y río, lista por terminal, lista de fondeados (los que esperan
+    hace más, primero) y "Cómo se arma". Banderas con `Intl.DisplayNames`. `ahora.json` se
+    pide con una marca que cambia cada 5 min. Las secciones que dependen de los datos
+    (`.despues`) quedan con `visibility: hidden` mientras carga: así no se ve moverse nada.
+  - Página "El río": dato del día grande, cuatro tarjetas (pronóstico, habitual, distancia a la
     alerta y a aguas bajas), gráfico, tabla de los últimos 30 días en un `<details>` y
     los 10 primeros de cada ranking (con una frase de cuándo fue la última vez o el
     episodio en curso y su puesto). Los textos de las tarjetas son cortos ("0,43 a 4,09 m",
@@ -113,7 +130,8 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
     `web/`. Necesita Pages con fuente "GitHub Actions" (lo configura Julián en Settings →
     Pages; la API no está permitida desde el entorno de Claude). Los datos no necesitan redeploy.
   - `recolectar-buques.yml`: cada 10 min, solo si el repo es público. Hace checkout del
-    privado en `privado/` y commitea ahí.
+    privado en `privado/` y commitea ahí; después calcula `data/ahora.json` y lo commitea
+    en este repo (por eso tiene `contents: write`).
   - `recolectar-rio.yml`: diario, 14:17 UTC (11:17 ART). Commitea `data/rio/`.
   - `osm.yml`: manual; baja OSM y rearma las terminales.
   - Los de recolección se disparan desde cron-job.org (`workflow_dispatch`); el cron de GitHub queda
@@ -190,7 +208,9 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
    permitido por AISHub).
 3. ~~Página "El río"~~: estado actual, gráfico del año y ranking de crecidas y bajantes,
    hecho y probado por Julián en su compu y el celular el 14/12/2026.
-4. Páginas "Ahora" y "Buques".
+4. Página "Ahora": paso 1 (sin mapa) hecho el 14/12/2026, a probar por Julián. Posible
+   paso 2: mapa con las terminales y cuántos buques hay en cada una (sin posiciones).
+   Después, página "Buques" (con las escalas validadas).
 5. En enero: medir la cobertura sin aisstream y verificar el uso de tiles de Open Waters.
 6. Con meses de datos: análisis río/calado.
 

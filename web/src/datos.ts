@@ -2,15 +2,17 @@
  * Carga de datos. La web lee los archivos que el recolector commitea en el repo, servidos por
  * raw.githubusercontent.com (que permite CORS). En desarrollo, Vite sirve ../data en /data/.
  */
+import type { Ahora } from './puerto'
 import { leerSerie, type Medicion, type Pronostico } from './rio'
 
 const RAW_BASE = 'https://raw.githubusercontent.com/Julianmmz/rio-rosario/main/data/'
 
 export const DATA_BASE: string = import.meta.env.VITE_DATA_BASE ?? (import.meta.env.DEV ? '/data/' : RAW_BASE)
 
-async function bajar(ruta: string): Promise<Response> {
-  // El parámetro cambia cada hora: evita copias viejas sin pedir el archivo a cada rato.
-  const res = await fetch(`${DATA_BASE}${ruta}?t=${Math.floor(Date.now() / 3_600_000)}`)
+async function bajar(ruta: string, cadaMs = 3_600_000): Promise<Response> {
+  // El parámetro cambia cada hora (o cada `cadaMs`): evita copias viejas sin pedir el
+  // archivo a cada rato.
+  const res = await fetch(`${DATA_BASE}${ruta}?t=${Math.floor(Date.now() / cadaMs)}`)
   if (!res.ok) throw new Error(`${ruta}: HTTP ${res.status}`)
   return res
 }
@@ -26,4 +28,9 @@ export async function cargarPronostico(): Promise<Pronostico | null> {
   } catch {
     return null
   }
+}
+
+/** Estado actual del puerto: cambia cada 10 min, así que se pide con otra marca cada 5. */
+export async function cargarAhora(): Promise<Ahora> {
+  return (await (await bajar('ahora.json', 300_000)).json()) as Ahora
 }

@@ -8,10 +8,10 @@ costanera, cuánto esperan ni con cuánta carga salen. Este proyecto junta datos
 de los buques y de la altura del río para mostrarlo y analizarlo. Un ejemplo: cuánta
 carga se pierde cuando el río baja.
 
-> **Estado:** recolección en marcha y primera página: **El río**
-> (https://julianmmz.github.io/rio-rosario/), con la altura de hoy comparada con lo
-> habitual para la fecha desde 1900 y el pronóstico del INA. Lo que sigue está en
-> [el diseño](docs/diseno.md).
+> **Estado:** recolección en marcha y dos páginas en https://julianmmz.github.io/rio-rosario/:
+> **Ahora** (qué buques están cargando, esperando y navegando) y **El río** (la altura de hoy
+> comparada con lo habitual desde 1900, el pronóstico del INA y las mayores crecidas y
+> bajantes). Lo que sigue está en [el diseño](docs/diseno.md).
 
 ## Datos
 
@@ -21,7 +21,8 @@ carga se pierde cuando el río baja.
 - **Buques:** una foto cada 10 minutos de los buques en la zona, con posición, estado,
   calado y destino. Las posiciones crudas se guardan en un repo privado, porque la
   licencia de la fuente no permite republicarlas. El proyecto publica lo que se deriva de
-  ellas: escalas, tiempos de espera y estadísticas.
+  ellas: escalas, tiempos de espera y estadísticas. `data/ahora.json` tiene el estado
+  actual (en qué terminal está cada buque, sin coordenadas).
 
 ## Desarrollo
 
