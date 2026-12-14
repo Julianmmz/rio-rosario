@@ -58,7 +58,8 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
 ## Tokens (anotar vencimientos)
 
 - `DATOS_TOKEN` (secret de `rio-rosario`, Contents read/write en `rio-rosario-datos`):
-  vence el **(pendiente)**.
+  vence el **13/03/2027**. Ojo: al crearlo quedó apuntando a `rio-rosario` y el checkout
+  del privado daba "Not Found"; se corrigió editando el token (no hizo falta regenerarlo).
 - Token de cron-job.org (Actions read/write en `rio-rosario`): vence el **(pendiente)**.
 
 ## Fuentes: lo verificado
@@ -100,8 +101,9 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
 
 ## Próximos pasos (en orden)
 
-1. Julián: hacer público el repo, crear los tokens y las tareas en cron-job.org
-   (`docs/disparo-externo.md`) y anotar los vencimientos arriba.
+1. ~~Puesta en marcha~~: repo público, tokens y cron-job.org configurados el 14/12/2026.
+   Primera recolección de buques exitosa ese día (48 buques). Falta anotar el vencimiento
+   del token de cron-job.org y confirmar la primera corrida diaria del río.
 2. Detección de escalas (llegada → fondeo → atraque → zarpada), con contornos de terminales.
 3. Página "El río".
 4. Páginas "Ahora" y "Buques".
