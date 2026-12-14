@@ -5,13 +5,15 @@ name: Recolectar buques
 # rio-rosario-datos con el secret DATOS_TOKEN. Lo dispara cron-job.org (docs/disparo-externo.md);
 # el cron de GitHub queda de respaldo. Solo corre con el repo público: en privados los minutos
 # de Actions no alcanzan (~4.300 ejecuciones por mes).
+# Después calcula data/ahora.json (estado actual sin coordenadas, para la página "Ahora") y lo
+# commitea en este repo si cambió.
 on:
   schedule:
     - cron: '*/10 * * * *'
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: recolectar-buques
@@ -48,6 +50,29 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -q -m "buques: $(date -u +%FT%H:%MZ)"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase -q
+          done
+          exit 1
+
+      # Si falla el estado actual, la observación ya quedó guardada en el privado.
+      - name: Calcular el estado actual
+        id: ahora
+        continue-on-error: true
+        run: PYTHONPATH=src python -m rio_rosario.ahora --carpeta privado --salida data/ahora.json
+
+      - name: Commitear el estado actual
+        if: steps.ahora.outcome == 'success'
+        run: |
+          git add data/ahora.json
+          if git diff --cached --quiet; then
+            echo "Sin cambios en el estado actual"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q -m "ahora: $(date -u +%FT%H:%MZ)"
           for i in 1 2 3; do
             git push && exit 0
             git pull --rebase -q

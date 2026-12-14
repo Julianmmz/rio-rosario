@@ -273,9 +273,15 @@ def _momento(texto: str) -> datetime:
     return datetime.fromisoformat(texto.replace("Z", "+00:00"))
 
 
-def leer_eventos(carpeta: Path) -> Iterator[Evento]:
-    """Todos los eventos de `buques/`, en orden cronológico (los archivos ya lo están)."""
-    for archivo in sorted((carpeta / "buques").glob("*/*/*.csv")):
+def _archivos(carpeta: Path, desde: str | None) -> list[Path]:
+    """Archivos diarios en orden; con `desde` (AAAA-MM-DD), solo de ese día en adelante."""
+    archivos = sorted(carpeta.glob("*/*/*.csv"))
+    return [a for a in archivos if desde is None or a.stem >= desde]
+
+
+def leer_eventos(carpeta: Path, desde: str | None = None) -> Iterator[Evento]:
+    """Eventos de `buques/`, en orden cronológico (los archivos ya lo están)."""
+    for archivo in _archivos(carpeta / "buques", desde):
         with archivo.open(newline="", encoding="utf-8") as f:
             for fila in csv.DictReader(f):
                 ts = _momento(fila["ts"])
@@ -294,9 +300,9 @@ def leer_eventos(carpeta: Path) -> Iterator[Evento]:
                 yield Evento(ts, fila["evento"], fila["mmsi"], obs)
 
 
-def leer_capturas(carpeta: Path) -> list[datetime]:
+def leer_capturas(carpeta: Path, desde: str | None = None) -> list[datetime]:
     momentos = []
-    for archivo in sorted((carpeta / "capturas").glob("*/*/*.csv")):
+    for archivo in _archivos(carpeta / "capturas", desde):
         with archivo.open(newline="", encoding="utf-8") as f:
             momentos.extend(_momento(fila["ts"]) for fila in csv.DictReader(f))
     return momentos

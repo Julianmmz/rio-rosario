@@ -22,7 +22,7 @@ TERMINALES = {
         {
             "type": "Feature",
             "id": "muelle-prueba",
-            "properties": {},
+            "properties": {"nombre": "Prueba", "localidad": "Rosario"},
             "geometry": {"type": "LineString", "coordinates": [[-60.70, -32.70], [-60.70, -32.71]]},
         }
     ],
