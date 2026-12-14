@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T22:31:15Z",
+ "actualizado": "2026-12-14T22:41:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -196,6 +196,24 @@
      "calado": 7.1,
      "destino": "AE FJR>AR ROS",
      "desde": "2026-12-14T13:31:17Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
+   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
+   "localidad": "Puerto Arroyo Seco",
+   "buques": [
+    {
+     "mmsi": "311001145",
+     "nombre": "UNITY LIGHT",
+     "bandera": "BS",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "calado": 6.2,
+     "destino": "ARROS",
+     "desde": "2026-12-14T22:10:53Z",
      "desde_antes": false
     }
    ]
@@ -420,6 +438,17 @@
    "calado": 2.7,
    "destino": "SAN LORENZO",
    "desde": "2026-12-14T21:10:53Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701001504",
+   "nombre": "FAVORITA M",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 34.0,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-14T22:10:53Z",
    "desde_antes": false
   }
  ],
