@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T22:50:50Z",
+ "actualizado": "2026-12-14T23:01:35Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -16,6 +16,17 @@
      "calado": 6.9,
      "destino": "ARSLO",
      "desde": "2026-12-14T13:01:36Z",
+     "desde_antes": false
+    },
+    {
+     "mmsi": "352002453",
+     "nombre": "MINIMATA",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "calado": 7.2,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-14T22:31:15Z",
      "desde_antes": false
     }
    ]
@@ -428,9 +439,20 @@
    "destino": "SAN LORENZO",
    "desde": "2026-12-14T21:10:53Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "209485000",
+   "nombre": "MEGALOHARI",
+   "bandera": "CY",
+   "tipo": "carga",
+   "eslora": 225.0,
+   "calado": 7.0,
+   "destino": "AR ROS",
+   "desde": "2026-12-14T22:31:15Z",
+   "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
