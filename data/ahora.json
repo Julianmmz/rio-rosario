@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T07:20:52Z",
+ "actualizado": "2026-12-14T07:31:11Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,17 +17,6 @@
      "destino": "AR SLO",
      "desde": "2026-12-14T00:59:23Z",
      "desde_antes": true
-    },
-    {
-     "mmsi": "352002453",
-     "nombre": "MINIMATA",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "calado": 7.2,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-14T04:50:54Z",
-     "desde_antes": false
     }
    ]
   },
@@ -264,24 +253,6 @@
      "desde_antes": true
     }
    ]
-  },
-  {
-   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
-   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
-   "localidad": "Puerto Arroyo Seco",
-   "buques": [
-    {
-     "mmsi": "311001145",
-     "nombre": "UNITY LIGHT",
-     "bandera": "BS",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "calado": 6.2,
-     "destino": "ARROS",
-     "desde": "2026-12-14T06:40:52Z",
-     "desde_antes": false
-    }
-   ]
   }
  ],
  "fondeados": [
@@ -336,17 +307,6 @@
    "tipo": "tanquero",
    "eslora": 147.0,
    "calado": 6.0,
-   "destino": "ARSLO",
-   "desde": "2026-12-14T00:59:23Z",
-   "desde_antes": true
-  },
-  {
-   "mmsi": "538007660",
-   "nombre": "ADVENTURER",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "calado": 5.6,
    "destino": "ARSLO",
    "desde": "2026-12-14T00:59:23Z",
    "desde_antes": true
@@ -440,7 +400,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
