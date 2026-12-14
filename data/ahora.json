@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T04:40:52Z",
+ "actualizado": "2026-12-14T04:50:54Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -304,6 +304,17 @@
    "desde_antes": true
   },
   {
+   "mmsi": "314162000",
+   "nombre": "AMARA",
+   "bandera": "BB",
+   "tipo": "carga",
+   "eslora": 185.0,
+   "calado": 6.7,
+   "destino": "AR SLO",
+   "desde": "2026-12-14T00:59:23Z",
+   "desde_antes": true
+  },
+  {
    "mmsi": "351916000",
    "nombre": "TREASURE STAR",
    "bandera": "PA",
@@ -458,7 +469,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
