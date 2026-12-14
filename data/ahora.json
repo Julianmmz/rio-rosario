@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T07:50:50Z",
+ "actualizado": "2026-12-14T08:01:26Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -298,6 +298,17 @@
    "desde_antes": true
   },
   {
+   "mmsi": "563040600",
+   "nombre": "SOTKA",
+   "bandera": "SG",
+   "tipo": "carga",
+   "eslora": 200.0,
+   "calado": 6.9,
+   "destino": "ARSLO",
+   "desde": "2026-12-14T00:59:23Z",
+   "desde_antes": true
+  },
+  {
    "mmsi": "563210700",
    "nombre": "VALIANT TOPAZ",
    "bandera": "SG",
@@ -342,7 +353,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
