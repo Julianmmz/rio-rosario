@@ -9,6 +9,8 @@ from __future__ import annotations
 
 import argparse
 import json
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -17,7 +19,11 @@ from typing import Any
 from .buques import ZONA
 from .red import USER_AGENT
 
-URL_OVERPASS = "https://overpass-api.de/api/interpreter"
+# El servidor principal se satura seguido (502/504): se reintenta y se prueba un espejo.
+SERVIDORES_OVERPASS = [
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.private.coffee/api/interpreter",
+]
 
 MUELLES = "pier|quay|jetty"
 SEAMARKS = "berth|harbour|mooring|anchorage|anchor_berth"
@@ -103,11 +109,20 @@ def a_geojson(respuesta: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def bajar(zona: tuple[float, float, float, float] = ZONA) -> dict[str, Any]:
+def bajar(zona: tuple[float, float, float, float] = ZONA, vueltas: int = 3) -> dict[str, Any]:
     cuerpo = urllib.parse.urlencode({"data": consulta(zona)}).encode()
-    pedido = urllib.request.Request(URL_OVERPASS, data=cuerpo, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(pedido, timeout=240) as respuesta:
-        return json.load(respuesta)
+    errores = []
+    for vuelta in range(vueltas):
+        for url in SERVIDORES_OVERPASS:
+            pedido = urllib.request.Request(url, data=cuerpo, headers={"User-Agent": USER_AGENT})
+            try:
+                with urllib.request.urlopen(pedido, timeout=240) as respuesta:
+                    return json.load(respuesta)
+            except (urllib.error.URLError, TimeoutError) as exc:
+                errores.append(f"{url}: {exc}")
+                print(f"Falló {url} ({exc}); sigo probando")
+        time.sleep(30 * (vuelta + 1))
+    raise RuntimeError("Overpass no respondió:\n" + "\n".join(errores))
 
 
 def main() -> None:

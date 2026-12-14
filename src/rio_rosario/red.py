@@ -9,8 +9,11 @@ import urllib.error
 import urllib.request
 from typing import Any
 
-# Open Waters pide un User-Agent que identifique la app. Se puede cambiar sin tocar código.
-USER_AGENT = os.environ.get("RIO_USER_AGENT", "rio-rosario/0.1")
+# Open Waters y Overpass piden un User-Agent con el nombre de la app y una URL de contacto
+# (el mismo criterio que Mi Bici). Se puede cambiar sin tocar código.
+USER_AGENT = os.environ.get(
+    "RIO_USER_AGENT", "rio-rosario/0.1 (+https://github.com/Julianmmz/rio-rosario)"
+)
 
 
 def get_json(url: str, timeout: float = 30, intentos: int = 3, espera: float = 5) -> Any:
