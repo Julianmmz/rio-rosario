@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T03:31:09Z",
+ "actualizado": "2026-12-14T03:40:55Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -53,17 +53,6 @@
      "destino": "ARSOL",
      "desde": "2026-12-14T00:59:23Z",
      "desde_antes": true
-    },
-    {
-     "mmsi": "563054100",
-     "nombre": "MTM BIG APPLE",
-     "bandera": "SG",
-     "tipo": "tanquero",
-     "eslora": 180.0,
-     "calado": 7.7,
-     "destino": "ARSLO",
-     "desde": "2026-12-14T02:09:00Z",
-     "desde_antes": false
     }
    ]
   },
@@ -248,24 +237,6 @@
    ]
   },
   {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "312845000",
-     "nombre": "MY LAMA",
-     "bandera": "BZ",
-     "tipo": "carga",
-     "eslora": 170.0,
-     "calado": 5.2,
-     "destino": "AR SLO",
-     "desde": "2026-12-14T00:59:23Z",
-     "desde_antes": true
-    }
-   ]
-  },
-  {
    "id": "cargill-argentina-alvear",
    "nombre": "Cargill Argentina",
    "localidad": "Alvear",
@@ -282,20 +253,27 @@
      "desde_antes": true
     }
    ]
+  },
+  {
+   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
+   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
+   "localidad": "Puerto Arroyo Seco",
+   "buques": [
+    {
+     "mmsi": "311001145",
+     "nombre": "UNITY LIGHT",
+     "bandera": "BS",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "calado": 6.2,
+     "destino": "ARROS",
+     "desde": "2026-12-14T03:01:25Z",
+     "desde_antes": false
+    }
+   ]
   }
  ],
  "fondeados": [
-  {
-   "mmsi": "209485000",
-   "nombre": "MEGALOHARI",
-   "bandera": "CY",
-   "tipo": "carga",
-   "eslora": 225.0,
-   "calado": 7.0,
-   "destino": "AR ROS",
-   "desde": "2026-12-14T00:59:23Z",
-   "desde_antes": true
-  },
   {
    "mmsi": "249827000",
    "nombre": "SEAJOURNEY",
