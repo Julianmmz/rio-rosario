@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T20:10:53Z",
+ "actualizado": "2026-12-14T20:20:51Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -404,17 +404,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755024000",
-   "nombre": "CAVALIER XII",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 209.0,
-   "calado": 2.7,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-14T13:40:55Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636024349",
    "nombre": "ZY YULONG",
    "bandera": "LR",
@@ -459,7 +448,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
