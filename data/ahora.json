@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T08:10:51Z",
+ "actualizado": "2026-12-14T08:20:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -159,24 +159,6 @@
      "eslora": 180.0,
      "calado": 7.4,
      "destino": "AR SLO",
-     "desde": "2026-12-14T00:59:23Z",
-     "desde_antes": true
-    }
-   ]
-  },
-  {
-   "id": "nouryon-argentina-fray-luis-beltran",
-   "nombre": "Nouryon Argentina",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "636022952",
-     "nombre": "AQUA ECO",
-     "bandera": "LR",
-     "tipo": "tanquero",
-     "eslora": 150.0,
-     "calado": 9.8,
-     "destino": "CALBUCO",
      "desde": "2026-12-14T00:59:23Z",
      "desde_antes": true
     }
@@ -353,7 +335,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
