@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T13:10:53Z",
+ "actualizado": "2026-12-14T13:20:55Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -199,6 +199,24 @@
      "desde_antes": true
     }
    ]
+  },
+  {
+   "id": "molinos-agro-fray-luis-beltran",
+   "nombre": "Molinos Agro",
+   "localidad": "Fray Luis Beltran",
+   "buques": [
+    {
+     "mmsi": "312845000",
+     "nombre": "MY LAMA",
+     "bandera": "BZ",
+     "tipo": "carga",
+     "eslora": 170.0,
+     "calado": 5.2,
+     "destino": "AR SLO",
+     "desde": "2026-12-14T12:40:54Z",
+     "desde_antes": false
+    }
+   ]
   }
  ],
  "fondeados": [
@@ -324,28 +342,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755024000",
-   "nombre": "CAVALIER XII",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 209.0,
-   "calado": 2.7,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-14T10:01:30Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "209485000",
-   "nombre": "MEGALOHARI",
-   "bandera": "CY",
-   "tipo": "carga",
-   "eslora": 225.0,
-   "calado": 7.0,
-   "destino": "AR ROS",
-   "desde": "2026-12-14T11:31:17Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538012147",
    "nombre": "OCEAN JEWEL",
    "bandera": "MH",
@@ -355,9 +351,53 @@
    "destino": "SAN LORENZO",
    "desde": "2026-12-14T11:50:53Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701001024",
+   "nombre": "ALBERTO CACHIARELLI",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": null,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-14T12:40:54Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701001504",
+   "nombre": "FAVORITA M",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 34.0,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-14T12:40:54Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "255916113",
+   "nombre": "CARNELIAN CONFIDENCE",
+   "bandera": "PT",
+   "tipo": "carga",
+   "eslora": 179.0,
+   "calado": 6.7,
+   "destino": "AR SLO",
+   "desde": "2026-12-14T12:50:52Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "563284800",
+   "nombre": "CHICAGO HARMONY",
+   "bandera": "SG",
+   "tipo": "carga",
+   "eslora": 183.0,
+   "calado": 6.2,
+   "destino": "AR SLO",
+   "desde": "2026-12-14T12:50:52Z",
+   "desde_antes": false
   }
  ],
- "navegando": 15,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
