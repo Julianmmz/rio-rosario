@@ -188,8 +188,8 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
    confirmar", si los umbrales (0,5 nudos, 30 min, 6 h, 10 km) andan y si el calado cambia
    al cargar. Recién después: workflow diario que publique `data/escalas/` (derivado,
    permitido por AISHub).
-3. Página "El río": paso 1 hecho el 14/12/2026 (a probar por Julián en su compu y el
-   celular). Paso 2, ranking de crecidas y bajantes, hecho el 14/12/2026 (a probar).
+3. ~~Página "El río"~~: estado actual, gráfico del año y ranking de crecidas y bajantes,
+   hecho y probado por Julián en su compu y el celular el 14/12/2026.
 4. Páginas "Ahora" y "Buques".
 5. En enero: medir la cobertura sin aisstream y verificar el uso de tiles de Open Waters.
 6. Con meses de datos: análisis río/calado.
