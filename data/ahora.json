@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T13:50:51Z",
+ "actualizado": "2026-12-14T14:01:33Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -106,6 +106,24 @@
      "calado": 7.0,
      "destino": "SAN LORENZO",
      "desde": "2026-12-14T08:01:26Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "oil-combustibles-puerto-general-san-martin",
+   "nombre": "Oil Combustibles",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "701138000",
+     "nombre": "POLARIS",
+     "bandera": "AR",
+     "tipo": "tanquero",
+     "eslora": 128.0,
+     "calado": 5.7,
+     "destino": "PGSM . PAMPA ENERGIA",
+     "desde": "2026-12-14T13:20:55Z",
      "desde_antes": false
     }
    ]
@@ -232,6 +250,24 @@
      "calado": 5.2,
      "destino": "AR SLO",
      "desde": "2026-12-14T12:40:54Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "cargill-argentina-alvear",
+   "nombre": "Cargill Argentina",
+   "localidad": "Alvear",
+   "buques": [
+    {
+     "mmsi": "636025556",
+     "nombre": "CELERINA",
+     "bandera": "LR",
+     "tipo": "carga",
+     "eslora": 199.0,
+     "calado": 7.1,
+     "destino": "AE FJR>AR ROS",
+     "desde": "2026-12-14T13:31:17Z",
      "desde_antes": false
     }
    ]
@@ -371,17 +407,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701001024",
-   "nombre": "ALBERTO CACHIARELLI",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": null,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-14T12:40:54Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "255916113",
    "nombre": "CARNELIAN CONFIDENCE",
    "bandera": "PT",
@@ -413,9 +438,20 @@
    "destino": "",
    "desde": "2026-12-14T13:10:53Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "412271000",
+   "nombre": "YUAN HAI QING HAN",
+   "bandera": "CN",
+   "tipo": "carga",
+   "eslora": 200.0,
+   "calado": 7.2,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-14T13:31:17Z",
+   "desde_antes": false
   }
  ],
- "navegando": 12,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
