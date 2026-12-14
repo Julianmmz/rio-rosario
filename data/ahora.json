@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T16:20:52Z",
+ "actualizado": "2026-12-14T16:31:16Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -106,24 +106,6 @@
      "calado": 7.0,
      "destino": "SAN LORENZO",
      "desde": "2026-12-14T08:01:26Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "oil-combustibles-puerto-general-san-martin",
-   "nombre": "Oil Combustibles",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "701138000",
-     "nombre": "POLARIS",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 128.0,
-     "calado": 5.7,
-     "destino": "PGSM . PAMPA ENERGIA",
-     "desde": "2026-12-14T15:50:52Z",
      "desde_antes": false
     }
    ]
@@ -374,17 +356,6 @@
    "desde_antes": true
   },
   {
-   "mmsi": "755029000",
-   "nombre": "SAN MARTIN I",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 149.0,
-   "calado": 3.0,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-14T02:31:06Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538007660",
    "nombre": "ADVENTURER",
    "bandera": "MH",
@@ -471,20 +442,9 @@
    "destino": "TRES FRONTERAS",
    "desde": "2026-12-14T15:01:43Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "538012324",
-   "nombre": "LILA SHANGHAI",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "calado": 7.0,
-   "destino": "AR SLO",
-   "desde": "2026-12-14T15:50:52Z",
-   "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
