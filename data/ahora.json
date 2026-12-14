@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T12:50:52Z",
+ "actualizado": "2026-12-14T13:01:36Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -199,24 +199,6 @@
      "desde_antes": true
     }
    ]
-  },
-  {
-   "id": "cargill-argentina-alvear",
-   "nombre": "Cargill Argentina",
-   "localidad": "Alvear",
-   "buques": [
-    {
-     "mmsi": "636025556",
-     "nombre": "CELERINA",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 199.0,
-     "calado": 7.1,
-     "destino": "AE FJR>AR ROS",
-     "desde": "2026-12-14T00:59:23Z",
-     "desde_antes": true
-    }
-   ]
   }
  ],
  "fondeados": [
@@ -384,9 +366,20 @@
    "destino": "SAN LORENZO",
    "desde": "2026-12-14T11:50:53Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "249827000",
+   "nombre": "SEAJOURNEY",
+   "bandera": "MT",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "calado": 6.9,
+   "destino": "ARSLO",
+   "desde": "2026-12-14T12:31:19Z",
+   "desde_antes": false
   }
  ],
- "navegando": 15,
+ "navegando": 13,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
