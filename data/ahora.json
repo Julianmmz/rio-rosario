@@ -1,0 +1,470 @@
+{
+ "actualizado": "2026-12-14T02:09:00Z",
+ "ventana_desde": "2026-12-14T00:59:23Z",
+ "terminales": [
+  {
+   "id": "renova-oliveros",
+   "nombre": "Renova",
+   "localidad": "Oliveros",
+   "buques": [
+    {
+     "mmsi": "538010081",
+     "nombre": "PORT FUKUOKA",
+     "bandera": "MH",
+     "tipo": "carga",
+     "eslora": 200.0,
+     "calado": 6.9,
+     "destino": "AR SLO",
+     "desde": "2026-12-14T00:59:23Z",
+     "desde_antes": true
+    }
+   ]
+  },
+  {
+   "id": "louis-dreyfus-commodities-oliveros",
+   "nombre": "Louis Dreyfus Commodities",
+   "localidad": "Oliveros",
+   "buques": [
+    {
+     "mmsi": "352004705",
+     "nombre": "MERCURY ISLAND",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 200.0,
+     "calado": 7.0,
+     "destino": "AR SLO",
+     "desde": "2026-12-14T00:59:23Z",
+     "desde_antes": true
+    }
+   ]
+  },
+  {
+   "id": "cofco-international-argentina-s-a-timbues",
+   "nombre": "Cofco International Argentina S.A",
+   "localidad": "Timbúes",
+   "buques": [
+    {
+     "mmsi": "538007847",
+     "nombre": "EKATERINI",
+     "bandera": "MH",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "calado": 7.0,
+     "destino": "ARSOL",
+     "desde": "2026-12-14T00:59:23Z",
+     "desde_antes": true
+    }
+   ]
+  },
+  {
+   "id": "minera-alumbrera-ltda-timbues",
+   "nombre": "Minera Alumbrera Ltda.",
+   "localidad": "Timbúes",
+   "buques": [
+    {
+     "mmsi": "352005859",
+     "nombre": "CRISTALLINA",
+     "bandera": "PA",
+     "tipo": "tanquero",
+     "eslora": 183.0,
+     "calado": 8.5,
+     "destino": "AR SLO",
+     "desde": "2026-12-14T00:59:23Z",
+     "desde_antes": true
+    }
+   ]
+  },
+  {
+   "id": "terminal-6-s-a-timbues",
+   "nombre": "Terminal 6 S.A",
+   "localidad": "Timbúes",
+   "buques": [
+    {
+     "mmsi": "212921000",
+     "nombre": "PANAMAX CHRISTINA",
+     "bandera": "CY",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "calado": 6.8,
+     "destino": "AR SLO",
+     "desde": "2026-12-14T00:59:23Z",
+     "desde_antes": true
+    }
+   ]
+  },
+  {
+   "id": "cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin",
+   "nombre": "CARGILL Argentina S.A. - Terminal Quebracho",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "312107000",
+     "nombre": "QUEEN LILA",
+     "bandera": "BZ",
+     "tipo": "carga",
+     "eslora": 177.0,
+     "calado": 6.4,
+     "destino": "AR_SLO",
+     "desde": "2026-12-14T00:59:23Z",
+     "desde_antes": true
+    }
+   ]
+  },
+  {
+   "id": "cofco-international-argentina-s-a-puerto-general-san-martin",
+   "nombre": "Cofco International Argentina S.A.",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "667001522",
+     "nombre": "PRINCESS LAYLA",
+     "bandera": "SL",
+     "tipo": "carga",
+     "eslora": 181.0,
+     "calado": 6.9,
+     "destino": "ARSLO",
+     "desde": "2026-12-14T00:59:23Z",
+     "desde_antes": true
+    }
+   ]
+  },
+  {
+   "id": "bunge-argentina-s-a-terminal-muelle-pampa-puerto-general-san-martin",
+   "nombre": "Bunge Argentina S.A. - Terminal Muelle Pampa",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "205420000",
+     "nombre": "GOLDEN FORTUNE",
+     "bandera": "BE",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "calado": 6.9,
+     "destino": "RECALADA PSTN",
+     "desde": "2026-12-14T00:59:23Z",
+     "desde_antes": true
+    }
+   ]
+  },
+  {
+   "id": "bunge-argentina-s-a-terminal-muelle-dempa-puerto-general-san-martin",
+   "nombre": "Bunge Argentina S.A. - Terminal Muelle Dempa",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "538010087",
+     "nombre": "V BROS",
+     "bandera": "MH",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "calado": 6.5,
+     "destino": "ARSLO",
+     "desde": "2026-12-14T00:59:23Z",
+     "desde_antes": true
+    }
+   ]
+  },
+  {
+   "id": "terminal-chacabuco-ypf-argentina-puerto-general-san-martin",
+   "nombre": "Terminal Chacabuco - YPF Argentina",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "701098000",
+     "nombre": "PUNTA MEDANOS",
+     "bandera": "AR",
+     "tipo": "tanquero",
+     "eslora": 144.0,
+     "calado": 8.2,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-14T00:59:23Z",
+     "desde_antes": true
+    }
+   ]
+  },
+  {
+   "id": "a-c-a-san-lorenzo-san-lorenzo",
+   "nombre": "A.C.A. San Lorenzo",
+   "localidad": "San Lorenzo",
+   "buques": [
+    {
+     "mmsi": "246894000",
+     "nombre": "HANZE GDANSK",
+     "bandera": "NL",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "calado": 7.4,
+     "destino": "AR SLO",
+     "desde": "2026-12-14T00:59:23Z",
+     "desde_antes": true
+    }
+   ]
+  },
+  {
+   "id": "nouryon-argentina-fray-luis-beltran",
+   "nombre": "Nouryon Argentina",
+   "localidad": "Fray Luis Beltran",
+   "buques": [
+    {
+     "mmsi": "636022952",
+     "nombre": "AQUA ECO",
+     "bandera": "LR",
+     "tipo": "tanquero",
+     "eslora": 150.0,
+     "calado": 8.3,
+     "destino": "ARSLO",
+     "desde": "2026-12-14T00:59:23Z",
+     "desde_antes": true
+    }
+   ]
+  },
+  {
+   "id": "aceitera-vicentin-fray-luis-beltran",
+   "nombre": "Aceitera Vicentín",
+   "localidad": "Fray Luis Beltran",
+   "buques": [
+    {
+     "mmsi": "229623000",
+     "nombre": "ANDREAS PETRAKIS",
+     "bandera": "MT",
+     "tipo": "carga",
+     "eslora": 225.0,
+     "calado": 6.8,
+     "destino": "AR SLO",
+     "desde": "2026-12-14T00:59:23Z",
+     "desde_antes": true
+    }
+   ]
+  },
+  {
+   "id": "molinos-agro-fray-luis-beltran",
+   "nombre": "Molinos Agro",
+   "localidad": "Fray Luis Beltran",
+   "buques": [
+    {
+     "mmsi": "312845000",
+     "nombre": "MY LAMA",
+     "bandera": "BZ",
+     "tipo": "carga",
+     "eslora": 170.0,
+     "calado": 5.2,
+     "destino": "AR SLO",
+     "desde": "2026-12-14T00:59:23Z",
+     "desde_antes": true
+    }
+   ]
+  },
+  {
+   "id": "cargill-argentina-alvear",
+   "nombre": "Cargill Argentina",
+   "localidad": "Alvear",
+   "buques": [
+    {
+     "mmsi": "636025556",
+     "nombre": "CELERINA",
+     "bandera": "LR",
+     "tipo": "carga",
+     "eslora": 199.0,
+     "calado": 7.1,
+     "destino": "AE FJR>AR ROS",
+     "desde": "2026-12-14T00:59:23Z",
+     "desde_antes": true
+    }
+   ]
+  }
+ ],
+ "fondeados": [
+  {
+   "mmsi": "209485000",
+   "nombre": "MEGALOHARI",
+   "bandera": "CY",
+   "tipo": "carga",
+   "eslora": 225.0,
+   "calado": 7.0,
+   "destino": "AR ROS",
+   "desde": "2026-12-14T00:59:23Z",
+   "desde_antes": true
+  },
+  {
+   "mmsi": "249827000",
+   "nombre": "SEAJOURNEY",
+   "bandera": "MT",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "calado": 6.9,
+   "destino": "ARSLO",
+   "desde": "2026-12-14T00:59:23Z",
+   "desde_antes": true
+  },
+  {
+   "mmsi": "314162000",
+   "nombre": "AMARA",
+   "bandera": "BB",
+   "tipo": "carga",
+   "eslora": 185.0,
+   "calado": 6.7,
+   "destino": "AR SLO",
+   "desde": "2026-12-14T00:59:23Z",
+   "desde_antes": true
+  },
+  {
+   "mmsi": "351916000",
+   "nombre": "TREASURE STAR",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "calado": 9.6,
+   "destino": "ARSLO",
+   "desde": "2026-12-14T00:59:23Z",
+   "desde_antes": true
+  },
+  {
+   "mmsi": "352005738",
+   "nombre": "NORSE ZEALAND",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 180.0,
+   "calado": 6.4,
+   "destino": "AR SLO",
+   "desde": "2026-12-14T00:59:23Z",
+   "desde_antes": true
+  },
+  {
+   "mmsi": "355174000",
+   "nombre": "APOGEE SPIRIT",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 171.0,
+   "calado": 5.7,
+   "destino": "ARROS",
+   "desde": "2026-12-14T00:59:23Z",
+   "desde_antes": true
+  },
+  {
+   "mmsi": "538007134",
+   "nombre": "KATANA GALAXY",
+   "bandera": "MH",
+   "tipo": "tanquero",
+   "eslora": 147.0,
+   "calado": 6.0,
+   "destino": "ARSLO",
+   "desde": "2026-12-14T00:59:23Z",
+   "desde_antes": true
+  },
+  {
+   "mmsi": "538007660",
+   "nombre": "ADVENTURER",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 180.0,
+   "calado": 5.6,
+   "destino": "ARSLO",
+   "desde": "2026-12-14T00:59:23Z",
+   "desde_antes": true
+  },
+  {
+   "mmsi": "538010532",
+   "nombre": "DEANA",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 180.0,
+   "calado": 6.2,
+   "destino": "AR SLO",
+   "desde": "2026-12-14T00:59:23Z",
+   "desde_antes": true
+  },
+  {
+   "mmsi": "538011546",
+   "nombre": "ORIONIS",
+   "bandera": "MH",
+   "tipo": "tanquero",
+   "eslora": 141.0,
+   "calado": 6.2,
+   "destino": "AR SLO",
+   "desde": "2026-12-14T00:59:23Z",
+   "desde_antes": true
+  },
+  {
+   "mmsi": "538012324",
+   "nombre": "LILA SHANGHAI",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "calado": 7.0,
+   "destino": "AR SLO",
+   "desde": "2026-12-14T00:59:23Z",
+   "desde_antes": true
+  },
+  {
+   "mmsi": "563040600",
+   "nombre": "SOTKA",
+   "bandera": "SG",
+   "tipo": "carga",
+   "eslora": 200.0,
+   "calado": 6.9,
+   "destino": "ARSLO",
+   "desde": "2026-12-14T00:59:23Z",
+   "desde_antes": true
+  },
+  {
+   "mmsi": "563210700",
+   "nombre": "VALIANT TOPAZ",
+   "bandera": "SG",
+   "tipo": "carga",
+   "eslora": 199.0,
+   "calado": 7.0,
+   "destino": "AR SLO",
+   "desde": "2026-12-14T00:59:23Z",
+   "desde_antes": true
+  },
+  {
+   "mmsi": "563340200",
+   "nombre": "CL YELLOWSTONE",
+   "bandera": "SG",
+   "tipo": "carga",
+   "eslora": 199.0,
+   "calado": 7.0,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-14T00:59:23Z",
+   "desde_antes": true
+  },
+  {
+   "mmsi": "636013854",
+   "nombre": "MARCO",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 225.0,
+   "calado": 7.1,
+   "destino": "ARDGU",
+   "desde": "2026-12-14T00:59:23Z",
+   "desde_antes": true
+  },
+  {
+   "mmsi": "636016534",
+   "nombre": "STELLAR ONTARIO",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 169.0,
+   "calado": 6.1,
+   "destino": "AR BUE",
+   "desde": "2026-12-14T00:59:23Z",
+   "desde_antes": true
+  },
+  {
+   "mmsi": "755042000",
+   "nombre": "RE ASUNCION",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 106.0,
+   "calado": 2.6,
+   "destino": "TRES FRONTERAS",
+   "desde": "2026-12-14T00:59:23Z",
+   "desde_antes": true
+  }
+ ],
+ "navegando": 4,
+ "rio": {
+  "fecha": "2026-12-13",
+  "altura": 4.87
+ }
+}
