@@ -19,7 +19,14 @@ Antes de diseñar hay que comprobar qué datos existen de verdad.
 - `scripts/sondeo_fuentes.py`: prueba Prefectura (alturas) e INA y guarda el HTML.
 - Workflow `sondeo.yml`: manual (`workflow_dispatch`); necesita el secret `AISSTREAM_API_KEY`.
 
-## Datos verificados de aisstream (documentación, 12/2026)
+## aisstream.io: descartado (12/2026)
+Al intentar crear la cuenta se vio que aisstream no acepta cuentas ni claves nuevas, y que
+anunció el cierre del servicio para el 31/12/2026 (UTC). No sirve como fuente. El código de
+sondeo queda hasta decidir la fuente alternativa: una antena AIS propia (RTL-SDR +
+AIS-catcher, con opción de aportar a AISHub) y/o los listados de buques de los puertos.
+Se borra o se adapta cuando se decida.
+
+### Lo que se había verificado de aisstream (documentación, 12/2026)
 - Stream: `wss://stream.aisstream.io/v0/stream`. La clave va en el JSON de suscripción
   (`APIKey`), no en un header, así que el proxy del entorno de Claude no puede inyectarla.
   Por eso el sondeo corre en GitHub Actions.
@@ -32,7 +39,7 @@ Antes de diseñar hay que comprobar qué datos existen de verdad.
 - Caja usada: [[-32.55, -60.90], [-33.35, -60.20]] (Timbúes a Villa Constitución).
 
 ## Pendiente de verificar
-- Cobertura AIS real en el Paraná (si no hay receptores cerca, no hay datos).
+- Fuente de datos de buques que reemplace a aisstream (ver arriba).
 - Prefectura (`contenidosweb.prefecturanaval.gob.ar/alturas/`): desde el entorno de Claude
   corta la conexión (connection reset, sin bloqueo del proxy). Probar desde Actions.
 - INA: responde con una redirección; falta encontrar dónde publica las alturas.
