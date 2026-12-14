@@ -1,0 +1,31 @@
+name: Sondeo de fuentes
+
+# Se lanza a mano: es una prueba para ver qué datos hay antes de diseñar el proyecto.
+on:
+  workflow_dispatch:
+    inputs:
+      minutos:
+        description: "Minutos escuchando buques"
+        default: "15"
+
+jobs:
+  sondeo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - name: Fuentes de altura del río
+        run: python -m scripts.sondeo_fuentes --salida salida
+      - name: Buques (aisstream)
+        env:
+          AISSTREAM_API_KEY: ${{ secrets.AISSTREAM_API_KEY }}
+        run: python -m scripts.sondeo_ais --minutos "${{ inputs.minutos }}" --salida salida
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sondeo
+          path: salida/

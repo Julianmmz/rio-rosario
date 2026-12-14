@@ -1,0 +1,18 @@
+[project]
+name = "rio-rosario"
+version = "0.1.0"
+description = "Buques y altura del río Paraná frente a Rosario"
+requires-python = ">=3.12"
+dependencies = ["websockets>=13", "requests>=2.32"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.setuptools]
+packages = ["rio_rosario"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
