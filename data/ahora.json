@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T07:31:11Z",
+ "actualizado": "2026-12-14T07:40:51Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -87,24 +87,6 @@
      "eslora": 229.0,
      "calado": 6.8,
      "destino": "AR SLO",
-     "desde": "2026-12-14T00:59:23Z",
-     "desde_antes": true
-    }
-   ]
-  },
-  {
-   "id": "cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin",
-   "nombre": "CARGILL Argentina S.A. - Terminal Quebracho",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "312107000",
-     "nombre": "QUEEN LILA",
-     "bandera": "BZ",
-     "tipo": "carga",
-     "eslora": 177.0,
-     "calado": 6.4,
-     "destino": "AR_SLO",
      "desde": "2026-12-14T00:59:23Z",
      "desde_antes": true
     }
@@ -345,17 +327,6 @@
    "desde_antes": true
   },
   {
-   "mmsi": "563340200",
-   "nombre": "CL YELLOWSTONE",
-   "bandera": "SG",
-   "tipo": "carga",
-   "eslora": 199.0,
-   "calado": 7.0,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-14T00:59:23Z",
-   "desde_antes": true
-  },
-  {
    "mmsi": "636016534",
    "nombre": "STELLAR ONTARIO",
    "bandera": "LR",
@@ -387,20 +358,9 @@
    "destino": "SAN LORENZO",
    "desde": "2026-12-14T02:31:06Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "209485000",
-   "nombre": "MEGALOHARI",
-   "bandera": "CY",
-   "tipo": "carga",
-   "eslora": 225.0,
-   "calado": 7.0,
-   "destino": "AR ROS",
-   "desde": "2026-12-14T04:31:12Z",
-   "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
