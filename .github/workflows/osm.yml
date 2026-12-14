@@ -1,0 +1,36 @@
+name: Bajar puertos de OpenStreetMap
+
+# Manual: baja muelles, puertos y zonas de fondeo del Gran Rosario. Corre en Actions porque
+# Overpass falla desde el entorno de Claude. El resultado crudo se cura a mano en
+# data/terminales.geojson.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  osm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: PYTHONPATH=src python -m rio_rosario.osm --salida data/osm/puertos_crudo.geojson
+      - name: Commitear
+        run: |
+          git add data/osm
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q -m "osm: puertos del Gran Rosario $(date -u +%F)"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase -q
+          done
+          exit 1
