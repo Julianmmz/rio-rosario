@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T16:40:51Z",
+ "actualizado": "2026-12-14T16:50:53Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -431,9 +431,20 @@
    "destino": "TRES FRONTERAS",
    "desde": "2026-12-14T15:01:43Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006297",
+   "nombre": "ANTONIO MARIA FERRO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 45.0,
+   "calado": 3.3,
+   "destino": "KM 376",
+   "desde": "2026-12-14T16:10:52Z",
+   "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
