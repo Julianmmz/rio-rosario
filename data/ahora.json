@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T04:20:52Z",
+ "actualizado": "2026-12-14T04:31:12Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -455,17 +455,6 @@
    "calado": 3.0,
    "destino": "SAN LORENZO",
    "desde": "2026-12-14T02:31:06Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "755056000",
-   "nombre": "RE KYRIOS",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 397.0,
-   "calado": 2.9,
-   "destino": "ASUNCION",
-   "desde": "2026-12-14T03:40:55Z",
    "desde_antes": false
   }
  ],
