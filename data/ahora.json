@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T10:31:15Z",
+ "actualizado": "2026-12-14T10:40:55Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -419,6 +419,28 @@
    "calado": 7.0,
    "destino": "AR SLO",
    "desde": "2026-12-14T08:40:54Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-14T10:01:30Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701006297",
+   "nombre": "ANTONIO MARIA FERRO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 45.0,
+   "calado": 3.3,
+   "destino": "KM 376",
+   "desde": "2026-12-14T10:10:54Z",
    "desde_antes": false
   }
  ],
