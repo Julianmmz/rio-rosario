@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T18:31:15Z",
+ "actualizado": "2026-12-14T18:40:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -159,24 +159,6 @@
      "eslora": 144.0,
      "calado": 8.2,
      "destino": "SAN LORENZO",
-     "desde": "2026-12-14T00:59:23Z",
-     "desde_antes": true
-    }
-   ]
-  },
-  {
-   "id": "a-c-a-san-lorenzo-san-lorenzo",
-   "nombre": "A.C.A. San Lorenzo",
-   "localidad": "San Lorenzo",
-   "buques": [
-    {
-     "mmsi": "246894000",
-     "nombre": "HANZE GDANSK",
-     "bandera": "NL",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "calado": 6.8,
-     "destino": "AR SLO",
      "desde": "2026-12-14T00:59:23Z",
      "desde_antes": true
     }
@@ -423,6 +405,17 @@
    "calado": 7.0,
    "destino": "GHTKD>ARSLO",
    "desde": "2026-12-14T16:50:53Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701001056",
+   "nombre": "ENRICO H",
+   "bandera": "AR",
+   "tipo": "tanquero",
+   "eslora": 218.0,
+   "calado": 2.4,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-14T18:01:27Z",
    "desde_antes": false
   }
  ],
