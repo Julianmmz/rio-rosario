@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T00:50:56Z",
+ "actualizado": "2026-12-15T01:01:29Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -24,8 +24,8 @@
      "bandera": "PA",
      "tipo": "carga",
      "eslora": 229.0,
-     "calado": 7.2,
-     "destino": "SAN LORENZO",
+     "calado": 10.5,
+     "destino": "ZONA COMUN",
      "desde": "2026-12-14T22:31:15Z",
      "desde_antes": false
     }
@@ -258,7 +258,7 @@
      "bandera": "BS",
      "tipo": "carga",
      "eslora": 180.0,
-     "calado": 10.1,
+     "calado": 10.7,
      "destino": "DZBJA",
      "desde": "2026-12-14T22:10:53Z",
      "desde_antes": false
@@ -517,17 +517,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006245",
-   "nombre": "SAN JOSE V",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 139.0,
-   "calado": 2.5,
-   "destino": "KM 238",
-   "desde": "2026-12-14T23:50:51Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701001264",
    "nombre": "TRIUNFOS",
    "bandera": "AR",
@@ -547,6 +536,17 @@
    "calado": 6.0,
    "destino": "ARSLO",
    "desde": "2026-12-15T00:10:49Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "755056000",
+   "nombre": "RE KYRIOS",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 397.0,
+   "calado": 2.9,
+   "destino": "ASUNCION",
+   "desde": "2026-12-15T00:31:19Z",
    "desde_antes": false
   }
  ],
