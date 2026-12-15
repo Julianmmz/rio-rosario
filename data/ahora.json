@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T05:50:50Z",
+ "actualizado": "2026-12-15T06:01:34Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -86,24 +86,6 @@
    ]
   },
   {
-   "id": "oil-combustibles-puerto-general-san-martin",
-   "nombre": "Oil Combustibles",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "701138000",
-     "nombre": "POLARIS",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 128.0,
-     "calado": 5.7,
-     "destino": "PGSM . PAMPA ENERGIA",
-     "desde": "2026-12-14T23:01:35Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "cofco-international-argentina-s-a-puerto-general-san-martin",
    "nombre": "Cofco International Argentina S.A.",
    "localidad": "Puerto General San Martín",
@@ -171,24 +153,6 @@
      "calado": 6.8,
      "destino": "AR SLO",
      "desde": "2026-12-15T04:31:10Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "312845000",
-     "nombre": "MY LAMA",
-     "bandera": "BZ",
-     "tipo": "carga",
-     "eslora": 170.0,
-     "calado": 5.2,
-     "destino": "AR SLO",
-     "desde": "2026-12-15T00:40:52Z",
      "desde_antes": false
     }
    ]
@@ -358,28 +322,6 @@
    "calado": 6.8,
    "destino": "AR SLO",
    "desde": "2026-12-14T19:31:14Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "209485000",
-   "nombre": "MEGALOHARI",
-   "bandera": "CY",
-   "tipo": "carga",
-   "eslora": 225.0,
-   "calado": 7.0,
-   "destino": "AR ROS",
-   "desde": "2026-12-14T22:31:15Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "538010252",
-   "nombre": "SARUSCRANE",
-   "bandera": "MH",
-   "tipo": "tanquero",
-   "eslora": 146.0,
-   "calado": 6.0,
-   "destino": "ARSLO",
-   "desde": "2026-12-15T00:10:49Z",
    "desde_antes": false
   }
  ],
