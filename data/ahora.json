@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T04:31:10Z",
+ "actualizado": "2026-12-15T04:40:55Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -207,24 +207,6 @@
      "calado": 10.5,
      "destino": "AR ROS>AE FJR",
      "desde": "2026-12-14T13:31:17Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
-   "buques": [
-    {
-     "mmsi": "355174000",
-     "nombre": "APOGEE SPIRIT",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 171.0,
-     "calado": 5.7,
-     "destino": "ARROS",
-     "desde": "2026-12-14T23:01:35Z",
      "desde_antes": false
     }
    ]
@@ -452,17 +434,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755056000",
-   "nombre": "RE KYRIOS",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 397.0,
-   "calado": 2.9,
-   "destino": "ASUNCION",
-   "desde": "2026-12-15T00:31:19Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "755024000",
    "nombre": "CAVALIER XII",
    "bandera": "PY",
@@ -472,9 +443,20 @@
    "destino": "SAN LORENZO",
    "desde": "2026-12-15T01:50:52Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006245",
+   "nombre": "SAN JOSE V",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 139.0,
+   "calado": 2.5,
+   "destino": "KM 238",
+   "desde": "2026-12-15T04:10:51Z",
+   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
