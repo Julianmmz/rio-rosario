@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T13:10:51Z",
+ "actualizado": "2026-12-15T13:20:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -16,17 +16,6 @@
      "calado": 6.9,
      "destino": "ARSLO",
      "desde": "2026-12-14T13:01:36Z",
-     "desde_antes": false
-    },
-    {
-     "mmsi": "538007134",
-     "nombre": "KATANA GALAXY",
-     "bandera": "MH",
-     "tipo": "tanquero",
-     "eslora": 147.0,
-     "calado": 6.0,
-     "destino": "ARSLO",
-     "desde": "2026-12-15T07:31:09Z",
      "desde_antes": false
     }
    ]
@@ -399,9 +388,20 @@
    "destino": "TRES FRONTERAS",
    "desde": "2026-12-15T11:50:54Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701001264",
+   "nombre": "TRIUNFOS",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 27.0,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-15T12:50:51Z",
+   "desde_antes": false
   }
  ],
- "navegando": 13,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
