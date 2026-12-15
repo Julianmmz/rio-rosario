@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T21:50:50Z",
+ "actualizado": "2026-12-15T22:01:26Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -222,17 +222,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "563284800",
-   "nombre": "CHICAGO HARMONY",
-   "bandera": "SG",
-   "tipo": "carga",
-   "eslora": 183.0,
-   "calado": 6.1,
-   "destino": "AR SLO",
-   "desde": "2026-12-14T12:50:52Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "412271000",
    "nombre": "YUAN HAI QING HAN",
    "bandera": "CN",
@@ -321,6 +310,17 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-15T19:41:02Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "701001264",
    "nombre": "TRIUNFOS",
    "bandera": "AR",
@@ -343,7 +343,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 14,
+ "navegando": 15,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
