@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T08:40:52Z",
+ "actualizado": "2026-12-15T08:50:50Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -172,6 +172,24 @@
      "destino": "SAN LORENZO",
      "desde": "2026-12-14T00:59:23Z",
      "desde_antes": true
+    }
+   ]
+  },
+  {
+   "id": "aceitera-vicentin-fray-luis-beltran",
+   "nombre": "Aceitera Vicentín",
+   "localidad": "Fray Luis Beltran",
+   "buques": [
+    {
+     "mmsi": "229623000",
+     "nombre": "ANDREAS PETRAKIS",
+     "bandera": "MT",
+     "tipo": "carga",
+     "eslora": 225.0,
+     "calado": 6.8,
+     "destino": "AR SLO",
+     "desde": "2026-12-15T04:31:10Z",
+     "desde_antes": false
     }
    ]
   },
@@ -428,9 +446,20 @@
    "destino": "ASUNCION",
    "desde": "2026-12-15T07:10:50Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701001264",
+   "nombre": "TRIUNFOS",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 27.0,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-15T08:20:49Z",
+   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
