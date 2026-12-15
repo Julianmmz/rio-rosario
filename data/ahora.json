@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T03:10:51Z",
+ "actualizado": "2026-12-15T03:20:56Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -16,6 +16,17 @@
      "calado": 6.9,
      "destino": "ARSLO",
      "desde": "2026-12-14T13:01:36Z",
+     "desde_antes": false
+    },
+    {
+     "mmsi": "538007134",
+     "nombre": "KATANA GALAXY",
+     "bandera": "MH",
+     "tipo": "tanquero",
+     "eslora": 147.0,
+     "calado": 6.0,
+     "destino": "ARSLO",
+     "desde": "2026-12-15T02:40:56Z",
      "desde_antes": false
     }
    ]
@@ -161,24 +172,6 @@
      "destino": "SAN LORENZO",
      "desde": "2026-12-15T00:01:33Z",
      "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "aceitera-vicentin-fray-luis-beltran",
-   "nombre": "Aceitera Vicentín",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "229623000",
-     "nombre": "ANDREAS PETRAKIS",
-     "bandera": "MT",
-     "tipo": "carga",
-     "eslora": 225.0,
-     "calado": 6.8,
-     "destino": "AR SLO",
-     "desde": "2026-12-14T00:59:23Z",
-     "desde_antes": true
     }
    ]
   },
@@ -488,6 +481,17 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-15T01:50:52Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "256654000",
    "nombre": "SANTA VENERA",
    "bandera": "MT",
@@ -499,7 +503,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
