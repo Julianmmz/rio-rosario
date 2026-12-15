@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T21:01:28Z",
+ "actualizado": "2026-12-15T21:10:53Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,24 +17,6 @@
      "destino": "ARSLO",
      "desde": "2026-12-14T13:01:36Z",
      "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cofco-international-argentina-s-a-timbues",
-   "nombre": "Cofco International Argentina S.A",
-   "localidad": "Timbúes",
-   "buques": [
-    {
-     "mmsi": "538007847",
-     "nombre": "EKATERINI",
-     "bandera": "MH",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "calado": 10.3,
-     "destino": "AR BHI",
-     "desde": "2026-12-14T00:59:23Z",
-     "desde_antes": true
     }
    ]
   },
@@ -372,7 +354,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
