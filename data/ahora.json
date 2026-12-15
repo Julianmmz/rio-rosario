@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T12:01:33Z",
+ "actualizado": "2026-12-15T12:10:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -409,17 +409,6 @@
    "calado": null,
    "destino": "",
    "desde": "2026-12-15T08:20:49Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "256654000",
-   "nombre": "SANTA VENERA",
-   "bandera": "MT",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "calado": 6.4,
-   "destino": "ARROS",
-   "desde": "2026-12-15T08:40:52Z",
    "desde_antes": false
   },
   {
