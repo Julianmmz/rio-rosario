@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T07:01:32Z",
+ "actualizado": "2026-12-15T07:10:50Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -35,6 +35,24 @@
      "destino": "ARSOL",
      "desde": "2026-12-14T00:59:23Z",
      "desde_antes": true
+    }
+   ]
+  },
+  {
+   "id": "minera-alumbrera-ltda-timbues",
+   "nombre": "Minera Alumbrera Ltda.",
+   "localidad": "Timbúes",
+   "buques": [
+    {
+     "mmsi": "538010252",
+     "nombre": "SARUSCRANE",
+     "bandera": "MH",
+     "tipo": "tanquero",
+     "eslora": 146.0,
+     "calado": 6.0,
+     "destino": "ARSLO",
+     "desde": "2026-12-15T06:40:50Z",
+     "desde_antes": false
     }
    ]
   },
@@ -160,6 +178,24 @@
      "calado": 7.0,
      "destino": "AR SLO",
      "desde": "2026-12-15T05:40:59Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
+   "nombre": "Punta Alvear - Cargill Argentina S.A.",
+   "localidad": "Pueblo Esther",
+   "buques": [
+    {
+     "mmsi": "355174000",
+     "nombre": "APOGEE SPIRIT",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 171.0,
+     "calado": 9.5,
+     "destino": "BRRIG",
+     "desde": "2026-12-15T06:40:50Z",
      "desde_antes": false
     }
    ]
@@ -361,7 +397,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
