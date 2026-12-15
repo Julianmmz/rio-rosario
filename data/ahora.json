@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T05:20:52Z",
+ "actualizado": "2026-12-15T05:31:18Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -189,24 +189,6 @@
      "calado": 5.2,
      "destino": "AR SLO",
      "desde": "2026-12-15T00:40:52Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
-   "buques": [
-    {
-     "mmsi": "355174000",
-     "nombre": "APOGEE SPIRIT",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 171.0,
-     "calado": 5.7,
-     "destino": "ARROS",
-     "desde": "2026-12-15T04:50:51Z",
      "desde_antes": false
     }
    ]
