@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T16:20:57Z",
+ "actualizado": "2026-12-15T16:31:19Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -16,17 +16,6 @@
      "calado": 6.9,
      "destino": "ARSLO",
      "desde": "2026-12-14T13:01:36Z",
-     "desde_antes": false
-    },
-    {
-     "mmsi": "538007134",
-     "nombre": "KATANA GALAXY",
-     "bandera": "MH",
-     "tipo": "tanquero",
-     "eslora": 147.0,
-     "calado": 6.0,
-     "destino": "ARSLO",
-     "desde": "2026-12-15T13:20:57Z",
      "desde_antes": false
     }
    ]
@@ -423,7 +412,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
