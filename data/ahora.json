@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T15:01:33Z",
+ "actualizado": "2026-12-15T15:10:53Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -172,24 +172,6 @@
      "destino": "SAN LORENZO",
      "desde": "2026-12-14T00:59:23Z",
      "desde_antes": true
-    }
-   ]
-  },
-  {
-   "id": "aceitera-vicentin-fray-luis-beltran",
-   "nombre": "Aceitera Vicentín",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "229623000",
-     "nombre": "ANDREAS PETRAKIS",
-     "bandera": "MT",
-     "tipo": "carga",
-     "eslora": 225.0,
-     "calado": 6.8,
-     "destino": "AR SLO",
-     "desde": "2026-12-15T10:31:17Z",
-     "desde_antes": false
     }
    ]
   },
@@ -379,17 +361,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701001504",
-   "nombre": "FAVORITA M",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 34.0,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-15T14:10:56Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "755024000",
    "nombre": "CAVALIER XII",
    "bandera": "PY",
@@ -410,9 +381,20 @@
    "destino": "AR ROS",
    "desde": "2026-12-15T14:20:53Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "312845000",
+   "nombre": "MY LAMA",
+   "bandera": "BZ",
+   "tipo": "carga",
+   "eslora": 170.0,
+   "calado": 5.2,
+   "destino": "AR SLO",
+   "desde": "2026-12-15T14:40:51Z",
+   "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
