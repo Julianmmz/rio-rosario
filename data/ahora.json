@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T08:20:49Z",
+ "actualizado": "2026-12-15T08:31:11Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -439,9 +439,20 @@
    "destino": "ASUNCION",
    "desde": "2026-12-15T07:10:50Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "256654000",
+   "nombre": "SANTA VENERA",
+   "bandera": "MT",
+   "tipo": "carga",
+   "eslora": 180.0,
+   "calado": 6.4,
+   "destino": "ARROS",
+   "desde": "2026-12-15T07:50:51Z",
+   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
