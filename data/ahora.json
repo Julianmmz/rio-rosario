@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T00:10:49Z",
+ "actualizado": "2026-12-15T00:20:51Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -176,6 +176,24 @@
    ]
   },
   {
+   "id": "aceitera-vicentin-fray-luis-beltran",
+   "nombre": "Aceitera Vicentín",
+   "localidad": "Fray Luis Beltran",
+   "buques": [
+    {
+     "mmsi": "229623000",
+     "nombre": "ANDREAS PETRAKIS",
+     "bandera": "MT",
+     "tipo": "carga",
+     "eslora": 225.0,
+     "calado": 6.8,
+     "destino": "AR SLO",
+     "desde": "2026-12-14T00:59:23Z",
+     "desde_antes": true
+    }
+   ]
+  },
+  {
    "id": "cargill-argentina-alvear",
    "nombre": "Cargill Argentina",
    "localidad": "Alvear",
@@ -222,7 +240,7 @@
      "bandera": "BS",
      "tipo": "carga",
      "eslora": 180.0,
-     "calado": 10.0,
+     "calado": 10.1,
      "destino": "DZBJA",
      "desde": "2026-12-14T22:10:53Z",
      "desde_antes": false
@@ -472,9 +490,20 @@
    "destino": "AR SLO",
    "desde": "2026-12-14T23:20:56Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006245",
+   "nombre": "SAN JOSE V",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 139.0,
+   "calado": 2.5,
+   "destino": "KM 238",
+   "desde": "2026-12-14T23:50:51Z",
+   "desde_antes": false
   }
  ],
- "navegando": 12,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
