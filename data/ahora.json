@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T05:10:54Z",
+ "actualizado": "2026-12-15T05:20:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -192,6 +192,24 @@
      "desde_antes": false
     }
    ]
+  },
+  {
+   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
+   "nombre": "Punta Alvear - Cargill Argentina S.A.",
+   "localidad": "Pueblo Esther",
+   "buques": [
+    {
+     "mmsi": "355174000",
+     "nombre": "APOGEE SPIRIT",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 171.0,
+     "calado": 5.7,
+     "destino": "ARROS",
+     "desde": "2026-12-15T04:50:51Z",
+     "desde_antes": false
+    }
+   ]
   }
  ],
  "fondeados": [
@@ -235,17 +253,6 @@
    "tipo": "carga",
    "eslora": 180.0,
    "calado": 6.2,
-   "destino": "AR SLO",
-   "desde": "2026-12-14T00:59:23Z",
-   "desde_antes": true
-  },
-  {
-   "mmsi": "538011546",
-   "nombre": "ORIONIS",
-   "bandera": "MH",
-   "tipo": "tanquero",
-   "eslora": 141.0,
-   "calado": 8.2,
    "destino": "AR SLO",
    "desde": "2026-12-14T00:59:23Z",
    "desde_antes": true
@@ -405,7 +412,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
