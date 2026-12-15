@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T22:40:57Z",
+ "actualizado": "2026-12-15T22:50:55Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -325,8 +325,8 @@
    "bandera": "BZ",
    "tipo": "carga",
    "eslora": 170.0,
-   "calado": 5.2,
-   "destino": "AR SLO",
+   "calado": 9.7,
+   "destino": "CI ABJ",
    "desde": "2026-12-15T14:40:51Z",
    "desde_antes": false
   },
@@ -364,6 +364,17 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701001264",
+   "nombre": "TRIUNFOS",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 27.0,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-15T21:10:53Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "209485000",
    "nombre": "MEGALOHARI",
    "bandera": "CY",
@@ -373,31 +384,9 @@
    "destino": "AR ROS",
    "desde": "2026-12-15T21:10:53Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "701006926",
-   "nombre": "FAVORITO SAN ANTONIO",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 34.0,
-   "calado": 2.8,
-   "destino": "",
-   "desde": "2026-12-15T22:01:26Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "636025361",
-   "nombre": "MSC RUTH F",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 159.0,
-   "calado": 8.3,
-   "destino": "ARROS",
-   "desde": "2026-12-15T22:01:26Z",
-   "desde_antes": false
   }
  ],
- "navegando": 17,
+ "navegando": 14,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
