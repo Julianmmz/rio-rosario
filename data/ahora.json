@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T00:31:19Z",
+ "actualizado": "2026-12-15T00:40:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -176,6 +176,24 @@
    ]
   },
   {
+   "id": "ypf-fluvial-san-lorenzo",
+   "nombre": "YPF Fluvial",
+   "localidad": "San Lorenzo",
+   "buques": [
+    {
+     "mmsi": "701001056",
+     "nombre": "ENRICO H",
+     "bandera": "AR",
+     "tipo": "tanquero",
+     "eslora": 218.0,
+     "calado": 2.4,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-15T00:01:33Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "aceitera-vicentin-fray-luis-beltran",
    "nombre": "Aceitera Vicentín",
    "localidad": "Fray Luis Beltran",
@@ -243,6 +261,24 @@
      "calado": 10.1,
      "destino": "DZBJA",
      "desde": "2026-12-14T22:10:53Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "puerto-de-villa-constitucion-unidad-ii-villa-constitucion",
+   "nombre": "Puerto de Villa Constitución - Unidad II",
+   "localidad": "Villa Constitución",
+   "buques": [
+    {
+     "mmsi": "477151900",
+     "nombre": "GREAT INTELLIGENCE",
+     "bandera": "HK",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "calado": 6.7,
+     "destino": "AR VCN",
+     "desde": "2026-12-15T00:01:33Z",
      "desde_antes": false
     }
    ]
@@ -501,9 +537,31 @@
    "destino": "KM 238",
    "desde": "2026-12-14T23:50:51Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701001264",
+   "nombre": "TRIUNFOS",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 27.0,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-15T00:01:33Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "538010252",
+   "nombre": "SARUSCRANE",
+   "bandera": "MH",
+   "tipo": "tanquero",
+   "eslora": 146.0,
+   "calado": 6.0,
+   "destino": "ARSLO",
+   "desde": "2026-12-15T00:10:49Z",
+   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
