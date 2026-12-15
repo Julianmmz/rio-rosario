@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T12:50:51Z",
+ "actualizado": "2026-12-15T13:01:32Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -390,17 +390,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755056000",
-   "nombre": "RE KYRIOS",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 397.0,
-   "calado": 2.9,
-   "destino": "ASUNCION",
-   "desde": "2026-12-15T07:10:50Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701006297",
    "nombre": "ANTONIO MARIA FERRO",
    "bandera": "AR",
@@ -409,17 +398,6 @@
    "calado": 3.3,
    "destino": "KM 376",
    "desde": "2026-12-15T09:50:58Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "755024000",
-   "nombre": "CAVALIER XII",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 209.0,
-   "calado": 2.7,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-15T10:50:50Z",
    "desde_antes": false
   },
   {
@@ -434,7 +412,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
