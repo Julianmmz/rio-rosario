@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T22:10:58Z",
+ "actualizado": "2026-12-15T22:21:00Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -16,6 +16,35 @@
      "calado": 6.9,
      "destino": "ARSLO",
      "desde": "2026-12-14T13:01:36Z",
+     "desde_antes": false
+    },
+    {
+     "mmsi": "538007134",
+     "nombre": "KATANA GALAXY",
+     "bandera": "MH",
+     "tipo": "tanquero",
+     "eslora": 147.0,
+     "calado": 6.0,
+     "destino": "ARSLO",
+     "desde": "2026-12-15T21:50:50Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "cofco-international-argentina-s-a-timbues",
+   "nombre": "Cofco International Argentina S.A",
+   "localidad": "Timbúes",
+   "buques": [
+    {
+     "mmsi": "538010532",
+     "nombre": "DEANA",
+     "bandera": "MH",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "calado": 6.2,
+     "destino": "AR SLO",
+     "desde": "2026-12-15T21:50:50Z",
      "desde_antes": false
     }
    ]
@@ -328,17 +357,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755024000",
-   "nombre": "CAVALIER XII",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 209.0,
-   "calado": 2.7,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-15T19:41:02Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "209485000",
    "nombre": "MEGALOHARI",
    "bandera": "CY",
@@ -350,7 +368,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 19,
+ "navegando": 20,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
