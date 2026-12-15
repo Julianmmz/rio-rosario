@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T22:50:55Z",
+ "actualizado": "2026-12-15T23:01:39Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -154,6 +154,24 @@
      "destino": "RECALADA PSTN",
      "desde": "2026-12-14T00:59:23Z",
      "desde_antes": true
+    }
+   ]
+  },
+  {
+   "id": "bunge-argentina-s-a-terminal-muelle-dempa-puerto-general-san-martin",
+   "nombre": "Bunge Argentina S.A. - Terminal Muelle Dempa",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "352006376",
+     "nombre": "AGATTI ISLAND",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 199.0,
+     "calado": 7.0,
+     "destino": "ARSLO",
+     "desde": "2026-12-15T22:21:00Z",
+     "desde_antes": false
     }
    ]
   },
@@ -384,9 +402,42 @@
    "destino": "AR ROS",
    "desde": "2026-12-15T21:10:53Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006245",
+   "nombre": "SAN JOSE V",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 139.0,
+   "calado": 2.5,
+   "destino": "KM 238",
+   "desde": "2026-12-15T22:21:00Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "563284800",
+   "nombre": "CHICAGO HARMONY",
+   "bandera": "SG",
+   "tipo": "carga",
+   "eslora": 183.0,
+   "calado": 6.1,
+   "destino": "AR SLO",
+   "desde": "2026-12-15T22:31:06Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701001056",
+   "nombre": "ENRICO H",
+   "bandera": "AR",
+   "tipo": "tanquero",
+   "eslora": 218.0,
+   "calado": 2.4,
+   "destino": "BG SAN LORENZO",
+   "desde": "2026-12-15T22:31:06Z",
+   "desde_antes": false
   }
  ],
- "navegando": 14,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
