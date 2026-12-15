@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T14:40:51Z",
+ "actualizado": "2026-12-15T14:50:53Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -388,9 +388,53 @@
    "destino": "",
    "desde": "2026-12-15T13:50:52Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701001504",
+   "nombre": "FAVORITA M",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 34.0,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-15T14:10:56Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-15T14:20:53Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "209485000",
+   "nombre": "MEGALOHARI",
+   "bandera": "CY",
+   "tipo": "carga",
+   "eslora": 225.0,
+   "calado": 7.0,
+   "destino": "AR ROS",
+   "desde": "2026-12-15T14:20:53Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "477230500",
+   "nombre": "CSSC YUAN JING",
+   "bandera": "HK",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "calado": 7.0,
+   "destino": "AR ROS",
+   "desde": "2026-12-15T14:20:53Z",
+   "desde_antes": false
   }
  ],
- "navegando": 16,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
