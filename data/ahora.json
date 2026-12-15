@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T20:10:54Z",
+ "actualizado": "2026-12-15T20:21:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -370,9 +370,31 @@
    "destino": "ARSLO",
    "desde": "2026-12-15T18:40:51Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-15T19:41:02Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "209485000",
+   "nombre": "MEGALOHARI",
+   "bandera": "CY",
+   "tipo": "carga",
+   "eslora": 225.0,
+   "calado": 7.0,
+   "destino": "AR ROS",
+   "desde": "2026-12-15T19:50:51Z",
+   "desde_antes": false
   }
  ],
- "navegando": 13,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
