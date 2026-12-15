@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T13:50:52Z",
+ "actualizado": "2026-12-15T14:01:31Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -16,6 +16,17 @@
      "calado": 6.9,
      "destino": "ARSLO",
      "desde": "2026-12-14T13:01:36Z",
+     "desde_antes": false
+    },
+    {
+     "mmsi": "538007134",
+     "nombre": "KATANA GALAXY",
+     "bandera": "MH",
+     "tipo": "tanquero",
+     "eslora": 147.0,
+     "calado": 6.0,
+     "destino": "ARSLO",
+     "desde": "2026-12-15T13:20:57Z",
      "desde_antes": false
     }
    ]
@@ -88,24 +99,6 @@
      "calado": 7.0,
      "destino": "SAN LORENZO",
      "desde": "2026-12-14T08:01:26Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "oil-combustibles-puerto-general-san-martin",
-   "nombre": "Oil Combustibles",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "701138000",
-     "nombre": "POLARIS",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 128.0,
-     "calado": 5.7,
-     "destino": "PGSM . PAMPA ENERGIA",
-     "desde": "2026-12-15T07:31:09Z",
      "desde_antes": false
     }
    ]
@@ -370,9 +363,20 @@
    "destino": "PTO SAN LORENZO",
    "desde": "2026-12-15T13:01:32Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "755004738",
+   "nombre": "DON PACHECO",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 35.0,
+   "calado": 2.3,
+   "destino": "ASUCION PY",
+   "desde": "2026-12-15T13:20:57Z",
+   "desde_antes": false
   }
  ],
- "navegando": 14,
+ "navegando": 13,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
