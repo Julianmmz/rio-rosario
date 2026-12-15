@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T10:11:01Z",
+ "actualizado": "2026-12-15T10:21:00Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -459,17 +459,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701001504",
-   "nombre": "FAVORITA M",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 34.0,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-15T08:40:52Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701006926",
    "nombre": "FAVORITO SAN ANTONIO",
    "bandera": "AR",
@@ -479,9 +468,20 @@
    "destino": "",
    "desde": "2026-12-15T09:22:14Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006297",
+   "nombre": "ANTONIO MARIA FERRO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 45.0,
+   "calado": 3.3,
+   "destino": "KM 376",
+   "desde": "2026-12-15T09:50:58Z",
+   "desde_antes": false
   }
  ],
- "navegando": 12,
+ "navegando": 13,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
