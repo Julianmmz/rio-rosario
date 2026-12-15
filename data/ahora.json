@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T17:11:07Z",
+ "actualizado": "2026-12-15T17:20:56Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -439,9 +439,20 @@
    "destino": "AR SLO",
    "desde": "2026-12-15T16:01:33Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006297",
+   "nombre": "ANTONIO MARIA FERRO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 45.0,
+   "calado": 3.3,
+   "destino": "KM 376",
+   "desde": "2026-12-15T16:50:54Z",
+   "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
