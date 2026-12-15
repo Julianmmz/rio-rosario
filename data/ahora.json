@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T22:01:26Z",
+ "actualizado": "2026-12-15T22:10:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -163,6 +163,24 @@
      "desde_antes": false
     }
    ]
+  },
+  {
+   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
+   "nombre": "Punta Alvear - Cargill Argentina S.A.",
+   "localidad": "Pueblo Esther",
+   "buques": [
+    {
+     "mmsi": "477230500",
+     "nombre": "CSSC YUAN JING",
+     "bandera": "HK",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "calado": 7.0,
+     "destino": "AR ROS",
+     "desde": "2026-12-15T21:40:52Z",
+     "desde_antes": false
+    }
+   ]
   }
  ],
  "fondeados": [
@@ -321,17 +339,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701001264",
-   "nombre": "TRIUNFOS",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 27.0,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-15T21:10:53Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "209485000",
    "nombre": "MEGALOHARI",
    "bandera": "CY",
@@ -343,7 +350,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 15,
+ "navegando": 19,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
