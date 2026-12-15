@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T21:10:53Z",
+ "actualizado": "2026-12-15T21:20:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -216,7 +216,7 @@
    "bandera": "MH",
    "tipo": "carga",
    "eslora": 180.0,
-   "calado": 5.6,
+   "calado": 10.5,
    "destino": "BRIBB",
    "desde": "2026-12-14T08:20:52Z",
    "desde_antes": false
@@ -238,7 +238,7 @@
    "bandera": "SG",
    "tipo": "carga",
    "eslora": 183.0,
-   "calado": 6.2,
+   "calado": 6.1,
    "destino": "AR SLO",
    "desde": "2026-12-14T12:50:52Z",
    "desde_antes": false
@@ -352,9 +352,20 @@
    "destino": "ARSLO",
    "desde": "2026-12-15T18:40:51Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-15T19:41:02Z",
+   "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 12,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
