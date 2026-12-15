@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T20:31:18Z",
+ "actualizado": "2026-12-15T20:40:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -88,6 +88,24 @@
      "calado": 7.0,
      "destino": "SAN LORENZO",
      "desde": "2026-12-14T08:01:26Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "oil-combustibles-puerto-general-san-martin",
+   "nombre": "Oil Combustibles",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "701138000",
+     "nombre": "POLARIS",
+     "bandera": "AR",
+     "tipo": "tanquero",
+     "eslora": 128.0,
+     "calado": 5.7,
+     "destino": "PGSM . PAMPA ENERGIA",
+     "desde": "2026-12-15T20:01:29Z",
      "desde_antes": false
     }
    ]
@@ -370,20 +388,9 @@
    "destino": "ARSLO",
    "desde": "2026-12-15T18:40:51Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "755024000",
-   "nombre": "CAVALIER XII",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 209.0,
-   "calado": 2.7,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-15T19:41:02Z",
-   "desde_antes": false
   }
  ],
- "navegando": 12,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
