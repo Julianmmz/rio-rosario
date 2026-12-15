@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T18:01:28Z",
+ "actualizado": "2026-12-15T18:10:51Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -328,28 +328,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755042000",
-   "nombre": "RE ASUNCION",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 106.0,
-   "calado": 2.6,
-   "destino": "TRES FRONTERAS",
-   "desde": "2026-12-15T11:50:54Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "755024000",
-   "nombre": "CAVALIER XII",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 209.0,
-   "calado": 2.7,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-15T14:20:53Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "477230500",
    "nombre": "CSSC YUAN JING",
    "bandera": "HK",
@@ -416,7 +394,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
