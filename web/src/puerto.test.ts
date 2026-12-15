@@ -1,9 +1,12 @@
 import { describe, expect, it } from 'vitest'
 import {
   atracados,
+  cartelBuque,
+  categoriaAIS,
   datosViejos,
   desdeCuando,
   detalleBuque,
+  etiquetasTerminales,
   fechaHora,
   hace,
   pais,
@@ -11,6 +14,7 @@ import {
   porEspera,
   type Ahora,
   type Buque,
+  type TerminalGeo,
 } from './puerto'
 
 const buque = (cambios: Partial<Buque> = {}): Buque => ({
@@ -92,5 +96,48 @@ describe('buques', () => {
       buque({ mmsi: 'antes', desde: '2026-12-14T00:59:23Z', desde_antes: true }),
     ]
     expect(porEspera(lista).map((b) => b.mmsi)).toEqual(['antes', 'viejo', 'nuevo'])
+  })
+})
+
+describe('mapa', () => {
+  const terminal = (id: string, nombre: string): TerminalGeo => ({
+    id,
+    properties: { nombre, localidad: 'X', centro: [-60.7, -32.7] },
+  })
+
+  it('etiquetas solo para las terminales ocupadas, con la cantidad', () => {
+    const fc = etiquetasTerminales(
+      [terminal('a', 'Renova'), terminal('c', 'Vacía'), terminal('b', 'Bunge')],
+      AHORA,
+    )
+    expect(fc.features.map((f) => [f.id, f.properties.texto])).toEqual([
+      ['a', 'Renova · 2'],
+      ['b', 'Bunge · 1'],
+    ])
+    expect(etiquetasTerminales([terminal('a', 'Renova')], null).features).toEqual([])
+  })
+
+  it('categoría por tipo AIS', () => {
+    expect(categoriaAIS(70)).toBe('carga')
+    expect(categoriaAIS(84)).toBe('tanquero')
+    expect(categoriaAIS(52)).toBe('remolcador / empujador')
+    expect(categoriaAIS(undefined)).toBe('sin dato')
+  })
+
+  it('cartel de un buque navegando', () => {
+    expect(
+      cartelBuque({ name: 'ANDREAS PETRAKIS', type: 70, flag: 'MT', length: 225, sog: 13.9, age_s: 300 }),
+    ).toEqual({
+      titulo: 'ANDREAS PETRAKIS',
+      lineas: ['Malta · carga · 225 m', 'Navegando a 13,9 nudos', 'Último reporte: hace 5 min'],
+    })
+  })
+
+  it('cartel de un buque quieto y sin datos', () => {
+    expect(cartelBuque({ mmsi: 123, sog: 0.1, nav_status: 1 })).toEqual({
+      titulo: 'MMSI 123',
+      lineas: ['Fondeado'],
+    })
+    expect(cartelBuque({ age_s: 3 * 3600 }).lineas).toEqual(['Quieto', 'Último reporte: hace 3 h'])
   })
 })

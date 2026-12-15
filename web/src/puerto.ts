@@ -35,7 +35,7 @@ export interface Ahora {
 /** Si los datos tienen más que esto, la página avisa que la recolección puede estar parada. */
 export const VIEJO_MS = 60 * 60_000
 
-const ZONA = 'America/Argentina/Buenos_Aires'
+const HUSO = 'America/Argentina/Buenos_Aires'
 const MIN = 60_000
 
 export function atracados(a: Ahora): number {
@@ -59,12 +59,12 @@ export function hace(iso: string, ahora: number): string {
 /** "14 dic, 23:09" en hora argentina. */
 export function fechaHora(iso: string): string {
   const d = new Date(iso)
-  const fecha = d.toLocaleDateString('es-AR', { day: 'numeric', month: 'short', timeZone: ZONA })
+  const fecha = d.toLocaleDateString('es-AR', { day: 'numeric', month: 'short', timeZone: HUSO })
   const hora = d.toLocaleTimeString('es-AR', {
     hour: '2-digit',
     minute: '2-digit',
     hour12: false,
-    timeZone: ZONA,
+    timeZone: HUSO,
   })
   return `${fecha}, ${hora}`
 }
@@ -75,7 +75,7 @@ export function desdeCuando(b: Buque, a: Ahora, ahora: number): string {
     const fecha = new Date(a.ventana_desde).toLocaleDateString('es-AR', {
       day: 'numeric',
       month: 'short',
-      timeZone: ZONA,
+      timeZone: HUSO,
     })
     return `desde antes del ${fecha}`
   }
@@ -115,3 +115,91 @@ export function porEspera(buques: Buque[]): Buque[] {
 }
 
 export const plural = (n: number, uno: string, varios: string) => `${n} ${n === 1 ? uno : varios}`
+
+// --- Mapa en vivo ---
+
+/** Rectángulo de la zona (el mismo que usa el recolector): Timbúes a Villa Constitución. */
+export const ZONA: [[number, number], [number, number]] = [
+  [-60.9, -33.35],
+  [-60.2, -32.55],
+]
+
+/** Por debajo de esto (nudos) un buque se dibuja quieto, como en la lógica de escalas. */
+export const VEL_QUIETO = 0.5
+
+export interface TerminalGeo {
+  id: string
+  properties: { nombre: string; localidad: string; centro: [number, number] }
+}
+
+export function conteos(a: Ahora): Map<string, number> {
+  return new Map(a.terminales.map((t) => [t.id, t.buques.length]))
+}
+
+/** Un punto por terminal ocupada, con el texto de la etiqueta ("Renova · 2"). */
+export function etiquetasTerminales(terminales: TerminalGeo[], a: Ahora | null) {
+  const n = a ? conteos(a) : new Map<string, number>()
+  return {
+    type: 'FeatureCollection' as const,
+    features: terminales
+      .filter((t) => (n.get(t.id) ?? 0) > 0)
+      .map((t) => ({
+        type: 'Feature' as const,
+        id: t.id,
+        geometry: { type: 'Point' as const, coordinates: t.properties.centro },
+        properties: { texto: `${t.properties.nombre} · ${n.get(t.id)}` },
+      })),
+  }
+}
+
+/** Categoría por el código de tipo AIS (ITU-R M.1371), como `categoria_buque` en Python. */
+export function categoriaAIS(tipo: number | undefined): string {
+  if (tipo === undefined) return 'sin dato'
+  if (tipo >= 70 && tipo <= 79) return 'carga'
+  if (tipo >= 80 && tipo <= 89) return 'tanquero'
+  if (tipo >= 60 && tipo <= 69) return 'pasajeros'
+  if (tipo === 31 || tipo === 32 || tipo === 52) return 'remolcador / empujador'
+  if (tipo === 50) return 'práctico'
+  if (tipo === 30) return 'pesquero'
+  if (tipo === 36 || tipo === 37) return 'recreativo'
+  return 'otro'
+}
+
+const ESTADOS: Record<number, string> = { 1: 'Fondeado', 5: 'Amarrado' }
+
+export interface PropsTile {
+  mmsi?: number
+  name?: string
+  type?: number
+  flag?: string
+  sog?: number
+  nav_status?: number
+  length?: number
+  age_s?: number
+}
+
+/** Texto del cartel al tocar un buque del mapa (se arma con textContent: los nombres AIS no son HTML). */
+export function cartelBuque(p: PropsTile): { titulo: string; lineas: string[] } {
+  const titulo = p.name || (p.mmsi ? `MMSI ${p.mmsi}` : 'Buque sin nombre')
+  const tipo = categoriaAIS(p.type)
+  const detalle = [
+    pais(p.flag ?? ''),
+    tipo === 'sin dato' ? '' : tipo,
+    p.length ? `${Math.round(p.length)} m` : '',
+  ]
+    .filter(Boolean)
+    .join(' · ')
+  let estado: string
+  if (p.sog !== undefined && p.sog >= VEL_QUIETO) estado = `Navegando a ${UN_DECIMAL.format(p.sog)} nudos`
+  else estado = (p.nav_status !== undefined && ESTADOS[p.nav_status]) || 'Quieto'
+  const lineas = [detalle, estado]
+  if (p.age_s !== undefined) {
+    const min = Math.round(p.age_s / 60)
+    lineas.push(
+      min < 1
+        ? 'Último reporte: recién'
+        : `Último reporte: hace ${min < 120 ? `${min} min` : `${Math.round(min / 60)} h`}`,
+    )
+  }
+  return { titulo, lineas: lineas.filter(Boolean) }
+}

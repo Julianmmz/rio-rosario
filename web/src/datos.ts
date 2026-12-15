@@ -30,6 +30,14 @@ export async function cargarPronostico(): Promise<Pronostico | null> {
   }
 }
 
+/** Muelles de las terminales (OpenStreetMap). Cambian muy poco: se piden con la marca de la hora. */
+export async function cargarTerminales(): Promise<{ type: 'FeatureCollection'; features: unknown[] }> {
+  return (await (await bajar('terminales.geojson')).json()) as {
+    type: 'FeatureCollection'
+    features: unknown[]
+  }
+}
+
 /** Estado actual del puerto: cambia cada 10 min, así que se pide con otra marca cada 5. */
 export async function cargarAhora(): Promise<Ahora> {
   return (await (await bajar('ahora.json', 300_000)).json()) as Ahora

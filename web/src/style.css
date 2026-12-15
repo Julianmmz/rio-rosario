@@ -91,6 +91,8 @@ body {
 
 .tema {
   width: 36px;
+  /* Alto fijo: el ícono se pone por JavaScript y no tiene que cambiar el alto de la barra. */
+  height: 34px;
   padding: 7px 0;
   border: 1px solid var(--line);
   border-radius: 999px;
@@ -474,6 +476,92 @@ a {
 }
 
 /* Página "Ahora". */
+/* Alto fijo: el mapa no mueve la página al cargar. */
+.mapa {
+  height: 460px;
+  margin-top: 8px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.clave-flecha {
+  width: 12px;
+  height: 12px;
+  background: var(--text);
+  clip-path: polygon(50% 0, 100% 100%, 50% 75%, 0 100%);
+}
+
+.clave-punto {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--text);
+}
+
+.clave-carga,
+.clave-otro {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  background: var(--series);
+}
+
+.clave-otro {
+  background: var(--muted);
+}
+
+.clave-muelle {
+  height: 3px;
+  background: var(--text);
+  opacity: 0.55;
+}
+
+.cartel strong {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 14px;
+}
+
+.cartel p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* Los carteles de MapLibre con los colores del tema. Van con `.mapa` delante porque la hoja de
+   MapLibre se carga después de esta y, a igual especificidad, ganaría. */
+.mapa .maplibregl-popup-content {
+  background: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  border: 1px solid var(--line);
+}
+
+/* La punta del cartel: el borde pintado depende de hacia dónde abre. */
+.mapa .maplibregl-popup-anchor-top .maplibregl-popup-tip,
+.mapa .maplibregl-popup-anchor-top-left .maplibregl-popup-tip,
+.mapa .maplibregl-popup-anchor-top-right .maplibregl-popup-tip {
+  border-bottom-color: var(--surface);
+}
+
+.mapa .maplibregl-popup-anchor-bottom .maplibregl-popup-tip,
+.mapa .maplibregl-popup-anchor-bottom-left .maplibregl-popup-tip,
+.mapa .maplibregl-popup-anchor-bottom-right .maplibregl-popup-tip {
+  border-top-color: var(--surface);
+}
+
+.mapa .maplibregl-popup-anchor-left .maplibregl-popup-tip {
+  border-right-color: var(--surface);
+}
+
+.mapa .maplibregl-popup-anchor-right .maplibregl-popup-tip {
+  border-left-color: var(--surface);
+}
+
+.mapa .maplibregl-popup-close-button {
+  color: var(--muted);
+}
+
 .datos-3 {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
@@ -568,6 +656,10 @@ a {
 }
 
 @media (max-width: 600px) {
+  .mapa {
+    height: 400px;
+  }
+
   .barra {
     flex-wrap: wrap;
   }

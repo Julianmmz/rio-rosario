@@ -1,5 +1,6 @@
 import './style.css'
-import { cargarAhora } from './datos'
+import { cargarAhora, cargarTerminales } from './datos'
+import { cambiarTema, iniciarMapa, mostrarTerminales } from './mapa'
 import {
   atracados,
   datosViejos,
@@ -94,12 +95,24 @@ function mostrar(a: Ahora, ahora: number) {
 }
 
 async function iniciar() {
-  const tema = initTheme(botonTema)
+  const tema = initTheme((t) => {
+    botonTema()
+    cambiarTema(t)
+  })
   botonTema()
   $('tema').addEventListener('click', () => tema.toggle())
+  // El mapa no depende de nuestros datos: los buques los pide directo a Open Waters.
+  iniciarMapa($('mapa'), currentTheme())
+  const terminales = cargarTerminales().catch((error) => {
+    console.error(error)
+    return null
+  })
   try {
-    mostrar(await cargarAhora(), Date.now())
+    const ahora = await cargarAhora()
+    mostrar(ahora, Date.now())
     document.body.classList.remove('cargando')
+    const t = await terminales
+    if (t) mostrarTerminales(t, ahora)
   } catch (error) {
     console.error(error)
     texto('atracados-detalle', '')

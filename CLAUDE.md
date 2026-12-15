@@ -108,6 +108,20 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
     RePág/AvPág, Escape). Meses del eje raleados según el ancho (`pasoDeMeses`).
   - Dos páginas (Vite multipágina, `build.rollupOptions.input`): `index.html` (El río) y
     `ahora.html` (Ahora), con un menú en la barra que en el celular pasa a una segunda fila.
+  - `src/mapa.ts`: mapa en vivo de "Ahora" (MapLibre v6 + OpenFreeMap positron/dark, como Mi
+    Bici). Los buques son los **tiles de Open Waters** (`ais.openwaters.io/v1/vessels/tiles.json`,
+    CORS abierto, 600 tiles/min por visitante): los pide el navegador de cada visitante, así que
+    las posiciones no pasan por nuestro repo. Open Waters y AISHub permiten mostrarlas con
+    crédito (en el mapa y debajo, completo). Flecha rotada por `hdg` si navega (≥ 0,5 nudos),
+    punto si está quieto; azul carga y tanqueros (tipo 70–89), gris el resto. Encima, los muelles
+    de las terminales y etiquetas "Terminal · n" de `ahora.json` (desde zoom 10,5). Se refresca
+    con `map.refreshTiles` cada 60 s si la pestaña está visible (los tiles tienen caché de 10 s;
+    parámetros desconocidos en la URL de los tiles dan 400). `cooperativeGestures` para no
+    trabar el desplazamiento de la página. Cartel al tocar un buque armado con `textContent`.
+    Lecciones: los estilos del cartel van con `.mapa` delante (la hoja de MapLibre se carga
+    después); el zoom va arriba (abajo lo empujaba el crédito); en el celular el crédito se
+    pliega en el primer `idle` (en `load` MapLibre lo vuelve a desplegar). `window.__mapa` queda
+    expuesto para las pruebas de Playwright (lanzar Chromium con `--use-angle=swiftshader`).
   - `src/puerto.ts` (lógica pura, con tests) y `src/ahora.ts`: página "Ahora" con la cifra
     de atracados, "Actualizado hace…" (aviso si los datos tienen más de 1 h), tarjetas de
     fondeados, navegando y río, lista por terminal, lista de fondeados (los que esperan
@@ -188,6 +202,17 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
 - OSM es ODbL: `data/terminales.geojson` es base derivada y se publica con esa licencia y
   crédito.
 
+### Open Waters: mapa, fichas y recorridos (verificado el 15/12/2026)
+- `GET /v1/vessels/tiles.json`: tiles vectoriales (capa `vessels`, con `hdg`, `sog`, `type`,
+  `age_s`…), CORS `*`, caché 10 s. Refrescar con `map.refreshTiles`.
+- `GET /v1/vessels/{mmsi}`: último estado y `particulars` (Wikidata, CC0: astillero, año,
+  porte, tonelaje) con `sources` y la URL de Wikidata.
+- `GET /v1/vessels/{mmsi}/track?from=&to=`: recorrido de hasta 366 días (GeoJSON o GPX) con
+  `times`, `sog`, `nav_status`, `breaks` y `attribution` por fuente.
+- Página de licencias: https://openwaters.io/ais/faq/license/ (crédito en el control de
+  atribución del mapa o justo debajo).
+- `https://ais.openwaters.io/openapi.json` tiene la especificación completa.
+
 ### Descartadas
 - aisstream.io: no da claves nuevas y cierra el 31/12/2026.
 - Servidor Nacional AIS de Prefectura (ais.prefecturanaval.gob.ar): visor web sin API; el
@@ -208,9 +233,14 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
    permitido por AISHub).
 3. ~~Página "El río"~~: estado actual, gráfico del año y ranking de crecidas y bajantes,
    hecho y probado por Julián en su compu y el celular el 14/12/2026.
-4. Página "Ahora": paso 1 (sin mapa) hecho el 14/12/2026, a probar por Julián. Posible
-   paso 2: mapa con las terminales y cuántos buques hay en cada una (sin posiciones).
-   Después, página "Buques" (con las escalas validadas).
+4. Página "Ahora": paso 1 (listas) probado por Julián; paso 2, mapa en vivo con los tiles de
+   Open Waters, hecho el 15/12/2026 (a probar). Paso 3: ficha del buque al tocarlo, con datos
+   de Wikidata vía `/v1/vessels/{mmsi}` (16 de 29 buques los tienen) y su recorrido de los
+   últimos 60 días con `/v1/vessels/{mmsi}/track` (hasta 366 días, CORS abierto; el del
+   ANDREAS PETRAKIS muestra Durban → Rosario → zarpada con calado 6,8 → 10,5 m), más enlaces
+   a MarineTraffic/VesselFinder para fotos. Paso 4 (opcional): fotos de Wikimedia Commons
+   (P18 de Wikidata) si hay en una parte razonable; medirlo pide habilitar www.wikidata.org.
+   Los recorridos también sirven para validar las escalas sin esperar más días.
 5. En enero: medir la cobertura sin aisstream y verificar el uso de tiles de Open Waters.
 6. Con meses de datos: análisis río/calado.
 

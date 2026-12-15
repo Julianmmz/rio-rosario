@@ -62,6 +62,33 @@
         </div>
       </section>
 
+      <section class="tarjeta" aria-labelledby="titulo-mapa">
+        <h2 id="titulo-mapa">Mapa en vivo</h2>
+        <ul class="leyenda">
+          <li><span class="clave clave-flecha" aria-hidden="true"></span>Navegando</li>
+          <li><span class="clave clave-punto" aria-hidden="true"></span>Quieto</li>
+          <li><span class="clave clave-carga" aria-hidden="true"></span>Carga y tanqueros</li>
+          <li><span class="clave clave-otro" aria-hidden="true"></span>Otros (remolcadores, barcazas…)</li>
+          <li><span class="clave clave-muelle" aria-hidden="true"></span>Muelles</li>
+        </ul>
+        <div
+          id="mapa"
+          class="mapa"
+          role="region"
+          aria-label="Mapa con los buques en vivo. La misma información está en las listas de abajo."
+        ></div>
+        <p class="nota">
+          Se actualiza solo cada minuto. Tocá un buque para ver qué es. Para mover el mapa en el celular usá
+          dos dedos; en la compu, Ctrl + rueda para el zoom.
+        </p>
+        <p class="nota">
+          Buques en vivo: <a href="https://openwaters.io/ais/#license">Open Waters AIS</a>, con datos de
+          <a href="https://www.aishub.net">AISHub</a> y aisstream.io. Mapa:
+          <a href="https://openfreemap.org">OpenFreeMap</a>, ©
+          <a href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</a>.
+        </p>
+      </section>
+
       <section class="tarjeta despues" aria-labelledby="titulo-terminales">
         <h2 id="titulo-terminales">En las terminales</h2>
         <p class="nota">Buques atracados, de norte a sur.</p>
