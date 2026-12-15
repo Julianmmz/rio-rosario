@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T07:31:09Z",
+ "actualizado": "2026-12-15T07:40:50Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -178,24 +178,6 @@
      "calado": 7.0,
      "destino": "AR SLO",
      "desde": "2026-12-15T05:40:59Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
-   "buques": [
-    {
-     "mmsi": "355174000",
-     "nombre": "APOGEE SPIRIT",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 171.0,
-     "calado": 9.5,
-     "destino": "BRRIG",
-     "desde": "2026-12-15T06:40:50Z",
      "desde_antes": false
     }
    ]
@@ -405,6 +387,28 @@
    "calado": 2.7,
    "destino": "SAN LORENZO",
    "desde": "2026-12-15T06:50:51Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "538011546",
+   "nombre": "ORIONIS",
+   "bandera": "MH",
+   "tipo": "tanquero",
+   "eslora": 141.0,
+   "calado": 8.2,
+   "destino": "AR SLO",
+   "desde": "2026-12-15T07:01:32Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "755056000",
+   "nombre": "RE KYRIOS",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 397.0,
+   "calado": 2.9,
+   "destino": "ASUNCION",
+   "desde": "2026-12-15T07:10:50Z",
    "desde_antes": false
   }
  ],
