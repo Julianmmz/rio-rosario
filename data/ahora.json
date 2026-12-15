@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T03:50:51Z",
+ "actualizado": "2026-12-15T04:01:29Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -189,17 +189,6 @@
      "calado": 5.2,
      "destino": "AR SLO",
      "desde": "2026-12-15T00:40:52Z",
-     "desde_antes": false
-    },
-    {
-     "mmsi": "229623000",
-     "nombre": "ANDREAS PETRAKIS",
-     "bandera": "MT",
-     "tipo": "carga",
-     "eslora": 225.0,
-     "calado": 6.8,
-     "destino": "AR SLO",
-     "desde": "2026-12-15T03:10:51Z",
      "desde_antes": false
     }
    ]
@@ -500,6 +489,17 @@
    "calado": 2.7,
    "destino": "SAN LORENZO",
    "desde": "2026-12-15T01:50:52Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "256654000",
+   "nombre": "SANTA VENERA",
+   "bandera": "MT",
+   "tipo": "carga",
+   "eslora": 180.0,
+   "calado": 6.4,
+   "destino": "ARROS",
+   "desde": "2026-12-15T03:31:12Z",
    "desde_antes": false
   }
  ],
