@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T21:31:13Z",
+ "actualizado": "2026-12-15T21:40:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -288,17 +288,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "477230500",
-   "nombre": "CSSC YUAN JING",
-   "bandera": "HK",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "calado": 7.0,
-   "destino": "AR ROS",
-   "desde": "2026-12-15T14:20:53Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "312845000",
    "nombre": "MY LAMA",
    "bandera": "BZ",
@@ -343,7 +332,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 14,
+ "navegando": 15,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
