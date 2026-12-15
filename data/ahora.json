@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T15:50:53Z",
+ "actualizado": "2026-12-15T16:01:33Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -398,6 +398,17 @@
    "calado": 5.2,
    "destino": "AR SLO",
    "desde": "2026-12-15T14:40:51Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "755033000",
+   "nombre": "ENRIQUE H",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 344.0,
+   "calado": 3.2,
+   "destino": "PTO SAN LORENZO",
+   "desde": "2026-12-15T15:31:13Z",
    "desde_antes": false
   }
  ],
