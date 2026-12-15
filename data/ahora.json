@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T02:01:35Z",
+ "actualizado": "2026-12-15T02:10:51Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -290,17 +290,6 @@
    "desde_antes": true
   },
   {
-   "mmsi": "538007134",
-   "nombre": "KATANA GALAXY",
-   "bandera": "MH",
-   "tipo": "tanquero",
-   "eslora": 147.0,
-   "calado": 6.0,
-   "destino": "ARSLO",
-   "desde": "2026-12-14T00:59:23Z",
-   "desde_antes": true
-  },
-  {
    "mmsi": "538010532",
    "nombre": "DEANA",
    "bandera": "MH",
@@ -510,7 +499,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 12,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
