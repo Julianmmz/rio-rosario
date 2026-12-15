@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T14:31:15Z",
+ "actualizado": "2026-12-15T14:40:51Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -99,6 +99,24 @@
      "calado": 7.0,
      "destino": "SAN LORENZO",
      "desde": "2026-12-14T08:01:26Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "oil-combustibles-puerto-general-san-martin",
+   "nombre": "Oil Combustibles",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "701138000",
+     "nombre": "POLARIS",
+     "bandera": "AR",
+     "tipo": "tanquero",
+     "eslora": 128.0,
+     "calado": 5.7,
+     "destino": "PGSM . PAMPA ENERGIA",
+     "desde": "2026-12-15T14:01:31Z",
      "desde_antes": false
     }
    ]
@@ -361,28 +379,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755033000",
-   "nombre": "ENRIQUE H",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 344.0,
-   "calado": 3.2,
-   "destino": "PTO SAN LORENZO",
-   "desde": "2026-12-15T13:01:32Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "755004738",
-   "nombre": "DON PACHECO",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 35.0,
-   "calado": 2.3,
-   "destino": "ASUCION PY",
-   "desde": "2026-12-15T13:20:57Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701001264",
    "nombre": "TRIUNFOS",
    "bandera": "AR",
@@ -394,7 +390,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 15,
+ "navegando": 16,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
