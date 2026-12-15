@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T07:50:51Z",
+ "actualizado": "2026-12-15T08:01:27Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -16,6 +16,17 @@
      "calado": 6.9,
      "destino": "ARSLO",
      "desde": "2026-12-14T13:01:36Z",
+     "desde_antes": false
+    },
+    {
+     "mmsi": "538007134",
+     "nombre": "KATANA GALAXY",
+     "bandera": "MH",
+     "tipo": "tanquero",
+     "eslora": 147.0,
+     "calado": 6.0,
+     "destino": "ARSLO",
+     "desde": "2026-12-15T07:31:09Z",
      "desde_antes": false
     }
    ]
@@ -88,6 +99,24 @@
      "calado": 7.0,
      "destino": "SAN LORENZO",
      "desde": "2026-12-14T08:01:26Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "oil-combustibles-puerto-general-san-martin",
+   "nombre": "Oil Combustibles",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "701138000",
+     "nombre": "POLARIS",
+     "bandera": "AR",
+     "tipo": "tanquero",
+     "eslora": 128.0,
+     "calado": 5.7,
+     "destino": "PGSM . PAMPA ENERGIA",
+     "desde": "2026-12-15T07:31:09Z",
      "desde_antes": false
     }
    ]
@@ -441,7 +470,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
