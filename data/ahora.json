@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T01:20:53Z",
+ "actualizado": "2026-12-15T01:31:12Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -35,24 +35,6 @@
      "destino": "ARSOL",
      "desde": "2026-12-14T00:59:23Z",
      "desde_antes": true
-    }
-   ]
-  },
-  {
-   "id": "terminal-6-s-a-timbues",
-   "nombre": "Terminal 6 S.A",
-   "localidad": "Timbúes",
-   "buques": [
-    {
-     "mmsi": "212921000",
-     "nombre": "PANAMAX CHRISTINA",
-     "bandera": "CY",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "calado": 10.5,
-     "destino": "AR NEC",
-     "desde": "2026-12-14T08:10:51Z",
-     "desde_antes": false
     }
    ]
   },
@@ -517,7 +499,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
