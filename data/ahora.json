@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T23:11:01Z",
+ "actualizado": "2026-12-15T23:20:53Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -382,17 +382,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701001264",
-   "nombre": "TRIUNFOS",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 27.0,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-15T21:10:53Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "209485000",
    "nombre": "MEGALOHARI",
    "bandera": "CY",
@@ -424,20 +413,9 @@
    "destino": "AR SLO",
    "desde": "2026-12-15T22:31:06Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "701001056",
-   "nombre": "ENRICO H",
-   "bandera": "AR",
-   "tipo": "tanquero",
-   "eslora": 218.0,
-   "calado": 2.4,
-   "destino": "BG SAN LORENZO",
-   "desde": "2026-12-15T22:31:06Z",
-   "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
