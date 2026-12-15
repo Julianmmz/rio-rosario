@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T02:31:13Z",
+ "actualizado": "2026-12-15T02:40:56Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -35,6 +35,24 @@
      "destino": "ARSOL",
      "desde": "2026-12-14T00:59:23Z",
      "desde_antes": true
+    }
+   ]
+  },
+  {
+   "id": "terminal-6-s-a-timbues",
+   "nombre": "Terminal 6 S.A",
+   "localidad": "Timbúes",
+   "buques": [
+    {
+     "mmsi": "563040600",
+     "nombre": "SOTKA",
+     "bandera": "SG",
+     "tipo": "carga",
+     "eslora": 200.0,
+     "calado": 6.9,
+     "destino": "ARSLO",
+     "desde": "2026-12-15T02:01:35Z",
+     "desde_antes": false
     }
    ]
   },
@@ -481,7 +499,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 12,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-13",
   "altura": 4.87
