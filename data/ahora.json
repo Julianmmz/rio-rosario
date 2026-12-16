@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T11:20:55Z",
+ "actualizado": "2026-12-16T11:31:09Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,18 +17,6 @@
      "calado": 6.9,
      "destino": "ARSLO",
      "desde": "2026-12-14T13:01:36Z",
-     "desde_antes": false
-    },
-    {
-     "mmsi": "538007134",
-     "nombre": "KATANA GALAXY",
-     "bandera": "MH",
-     "tipo": "tanquero",
-     "eslora": 147.0,
-     "fluvial": false,
-     "calado": 6.0,
-     "destino": "ARSLO",
-     "desde": "2026-12-15T02:40:56Z",
      "desde_antes": false
     }
    ]
@@ -624,21 +612,9 @@
    "destino": "ARSLO",
    "desde": "2026-12-16T10:31:20Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "701006901",
-   "nombre": "DON PANCHO GIRALDEZ",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 30.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-16T10:40:53Z",
-   "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-15",
   "altura": 4.85
