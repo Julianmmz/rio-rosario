@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T07:40:50Z",
+ "actualizado": "2026-12-16T07:50:53Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -182,25 +182,6 @@
      "destino": "SAN LORENZO",
      "desde": "2026-12-14T00:59:23Z",
      "desde_antes": true
-    }
-   ]
-  },
-  {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "351916000",
-     "nombre": "TREASURE STAR",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 10.0,
-     "destino": "UYMVD",
-     "desde": "2026-12-15T14:50:53Z",
-     "desde_antes": false
     }
    ]
   },
@@ -473,18 +454,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701001056",
-   "nombre": "ENRICO H",
-   "bandera": "AR",
-   "tipo": "tanquero",
-   "eslora": 218.0,
-   "fluvial": true,
-   "calado": 2.4,
-   "destino": "BG SAN LORENZO",
-   "desde": "2026-12-16T05:50:50Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "256654000",
    "nombre": "SANTA VENERA",
    "bandera": "MT",
@@ -509,7 +478,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 3,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-15",
   "altura": 4.85
