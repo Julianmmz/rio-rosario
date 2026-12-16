@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T14:01:34Z",
+ "actualizado": "2026-12-16T14:10:54Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -136,25 +136,6 @@
    ]
   },
   {
-   "id": "terminal-chacabuco-ypf-argentina-puerto-general-san-martin",
-   "nombre": "Terminal Chacabuco - YPF Argentina",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "701098000",
-     "nombre": "PUNTA MEDANOS",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 144.0,
-     "fluvial": false,
-     "calado": 5.6,
-     "destino": "DOCK SUD",
-     "desde": "2026-12-14T00:59:23Z",
-     "desde_antes": true
-    }
-   ]
-  },
-  {
    "id": "molinos-agro-fray-luis-beltran",
    "nombre": "Molinos Agro",
    "localidad": "Fray Luis Beltran",
@@ -169,6 +150,25 @@
      "calado": 8.2,
      "destino": "AR SLO",
      "desde": "2026-12-16T08:50:53Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "cargill-argentina-alvear",
+   "nombre": "Cargill Argentina",
+   "localidad": "Alvear",
+   "buques": [
+    {
+     "mmsi": "538012324",
+     "nombre": "LILA SHANGHAI",
+     "bandera": "MH",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "fluvial": false,
+     "calado": 7.0,
+     "destino": "AR SLO",
+     "desde": "2026-12-15T05:40:59Z",
      "desde_antes": false
     }
    ]
@@ -222,18 +222,6 @@
    "destino": "AR BUE",
    "desde": "2026-12-14T00:59:23Z",
    "desde_antes": true
-  },
-  {
-   "mmsi": "209485000",
-   "nombre": "MEGALOHARI",
-   "bandera": "CY",
-   "tipo": "carga",
-   "eslora": 225.0,
-   "fluvial": false,
-   "calado": 7.0,
-   "destino": "AR ROS",
-   "desde": "2026-12-14T04:31:12Z",
-   "desde_antes": false
   },
   {
    "mmsi": "538012147",
@@ -428,7 +416,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-15",
   "altura": 4.85
