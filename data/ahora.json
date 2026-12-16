@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T18:10:56Z",
+ "actualizado": "2026-12-16T18:20:55Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -310,18 +310,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "538006286",
-   "nombre": "ALBERTO TOPIC",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 5.0,
-   "destino": "ARSLO",
-   "desde": "2026-12-15T18:40:51Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "563284800",
    "nombre": "CHICAGO HARMONY",
    "bandera": "SG",
@@ -343,6 +331,18 @@
    "calado": 8.3,
    "destino": "ARROS",
    "desde": "2026-12-16T00:40:50Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "636025361",
+   "nombre": "MSC RUTH F",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 159.0,
+   "fluvial": false,
+   "calado": 8.3,
+   "destino": "ARROS",
+   "desde": "2026-12-16T02:50:52Z",
    "desde_antes": false
   },
   {
@@ -406,7 +406,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 12,
  "rio": {
   "fecha": "2026-12-15",
   "altura": 4.85
