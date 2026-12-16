@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T05:50:50Z",
+ "actualizado": "2026-12-16T06:01:30Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -492,7 +492,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 2,
+ "navegando": 3,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
