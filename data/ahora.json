@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T05:01:35Z",
+ "actualizado": "2026-12-16T05:10:55Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -489,18 +489,6 @@
    "calado": 6.4,
    "destino": "AR SLO",
    "desde": "2026-12-16T01:50:54Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "636025361",
-   "nombre": "MSC RUTH F",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 159.0,
-   "fluvial": false,
-   "calado": 8.3,
-   "destino": "ARROS",
-   "desde": "2026-12-16T02:50:52Z",
    "desde_antes": false
   },
   {
