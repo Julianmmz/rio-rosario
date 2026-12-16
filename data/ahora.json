@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T20:31:09Z",
+ "actualizado": "2026-12-16T20:40:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -523,21 +523,9 @@
    "destino": "AR BUE",
    "desde": "2026-12-16T15:51:01Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "701001264",
-   "nombre": "TRIUNFOS",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 27.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-16T18:50:52Z",
-   "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-15",
   "altura": 4.85
