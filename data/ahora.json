@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T13:20:54Z",
+ "actualizado": "2026-12-16T13:31:17Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -195,7 +195,7 @@
    "eslora": 180.0,
    "fluvial": false,
    "calado": 6.4,
-   "destino": "AR SLO",
+   "destino": "ES LPA",
    "desde": "2026-12-14T00:59:23Z",
    "desde_antes": true
   },
