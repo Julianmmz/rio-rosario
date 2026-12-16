@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T13:31:17Z",
+ "actualizado": "2026-12-16T13:40:51Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -150,25 +150,6 @@
      "calado": 8.2,
      "destino": "AR SLO",
      "desde": "2026-12-16T08:50:53Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cargill-argentina-alvear",
-   "nombre": "Cargill Argentina",
-   "localidad": "Alvear",
-   "buques": [
-    {
-     "mmsi": "538012324",
-     "nombre": "LILA SHANGHAI",
-     "bandera": "MH",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 7.0,
-     "destino": "AR SLO",
-     "desde": "2026-12-15T05:40:59Z",
      "desde_antes": false
     }
    ]
@@ -440,7 +421,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-15",
   "altura": 4.85
