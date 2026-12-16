@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T18:01:33Z",
+ "actualizado": "2026-12-16T18:10:56Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -93,6 +93,25 @@
      "calado": 6.4,
      "destino": "AR SLO",
      "desde": "2026-12-16T13:31:17Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "oil-combustibles-puerto-general-san-martin",
+   "nombre": "Oil Combustibles",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "701138000",
+     "nombre": "POLARIS",
+     "bandera": "AR",
+     "tipo": "tanquero",
+     "eslora": 128.0,
+     "fluvial": false,
+     "calado": 5.7,
+     "destino": "PGSM . PAMPA ENERGIA",
+     "desde": "2026-12-14T13:20:55Z",
      "desde_antes": false
     }
    ]
@@ -363,18 +382,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701001264",
-   "nombre": "TRIUNFOS",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 27.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-16T17:10:51Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701006245",
    "nombre": "SAN JOSE V",
    "bandera": "AR",
@@ -385,9 +392,21 @@
    "destino": "KM 238",
    "desde": "2026-12-16T17:20:55Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006242",
+   "nombre": "JILGUERO 1",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 60.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "SAN NICOLASS",
+   "desde": "2026-12-16T17:40:53Z",
+   "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-15",
   "altura": 4.85
