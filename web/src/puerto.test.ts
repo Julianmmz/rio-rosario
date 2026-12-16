@@ -12,6 +12,7 @@ import {
   pais,
   plural,
   porEspera,
+  separarFluviales,
   type Ahora,
   type Buque,
   type TerminalGeo,
@@ -139,5 +140,36 @@ describe('mapa', () => {
       lineas: ['Fondeado'],
     })
     expect(cartelBuque({ age_s: 3 * 3600 }).lineas).toEqual(['Quieto', 'Último reporte: hace 3 h'])
+  })
+})
+
+describe('separarFluviales', () => {
+  it('saca los fluviales de las terminales y los fondeados, y borra las terminales que quedan vacías', () => {
+    const a: Ahora = {
+      ...AHORA,
+      terminales: [
+        { id: 'a', nombre: 'A', localidad: 'X', buques: [buque(), buque({ mmsi: '2', fluvial: true })] },
+        { id: 'b', nombre: 'B', localidad: 'Y', buques: [buque({ mmsi: '3', fluvial: true })] },
+      ],
+      fondeados: [
+        buque({ mmsi: '4', fluvial: true, desde: '2026-12-14T08:00:00Z' }),
+        buque({ mmsi: '5', fluvial: false }),
+      ],
+    }
+    const { ultramar, fluviales } = separarFluviales(a)
+    expect(ultramar.terminales.map((t) => [t.id, t.buques.map((b) => b.mmsi)])).toEqual([['a', ['1']]])
+    expect(ultramar.fondeados.map((b) => b.mmsi)).toEqual(['5'])
+    expect(fluviales.map((f) => [f.buque.mmsi, f.terminal])).toEqual([
+      ['4', null],
+      ['2', 'A'],
+      ['3', 'B'],
+    ])
+    expect(a.terminales[0].buques).toHaveLength(2) // no toca el original
+  })
+
+  it('los datos viejos sin la marca cuentan como ultramar', () => {
+    const { ultramar, fluviales } = separarFluviales(AHORA)
+    expect(atracados(ultramar)).toBe(3)
+    expect(fluviales).toEqual([])
   })
 })

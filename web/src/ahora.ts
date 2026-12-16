@@ -4,6 +4,8 @@ import { abrirDesdeLista, abrirFicha } from './fichaVista'
 import { alPedirFicha, cambiarTema, iniciarMapa, mostrarTerminales } from './mapa'
 import {
   atracados,
+  separarFluviales,
+  type Fluvial,
   datosViejos,
   desdeCuando,
   detalleBuque,
@@ -57,12 +59,21 @@ function botonTema() {
   boton.title = boton.getAttribute('aria-label')!
 }
 
-function mostrar(a: Ahora, ahora: number) {
+function itemFluvial(f: Fluvial, a: Ahora, ahora: number) {
+  const li = itemBuque(f.buque, a, ahora)
+  const lugar = f.terminal ? `Atracado en ${f.terminal}` : 'Fondeado'
+  li.querySelector('.buque-datos')!.append(crear('span', 'buque-detalle', lugar))
+  return li
+}
+
+/** Muestra el estado; devuelve los datos de ultramar (los que cuentan para el mapa). */
+function mostrar(todo: Ahora, ahora: number): Ahora {
+  const { ultramar: a, fluviales } = separarFluviales(todo)
   const total = atracados(a)
   texto('atracados', String(total))
   texto(
     'atracados-detalle',
-    `${total === 1 ? 'buque de carga atracado' : 'buques de carga atracados'} en ${plural(a.terminales.length, 'terminal', 'terminales')}`,
+    `${total === 1 ? 'buque de ultramar atracado' : 'buques de ultramar atracados'} en ${plural(a.terminales.length, 'terminal', 'terminales')}`,
   )
   const actualizado = $('actualizado')
   if (datosViejos(a, ahora)) {
@@ -98,6 +109,11 @@ function mostrar(a: Ahora, ahora: number) {
   const lista = $('fondeados')
   lista.replaceChildren(...fondeados)
   if (!fondeados.length) lista.replaceWith(vacio('Ningún buque esperando fondeado en este momento.'))
+
+  const listaF = $('fluviales')
+  listaF.replaceChildren(...fluviales.map((f) => itemFluvial(f, a, ahora)))
+  if (!fluviales.length) listaF.replaceWith(vacio('Ninguna embarcación fluvial quieta en este momento.'))
+  return a
 }
 
 async function iniciar() {
@@ -115,8 +131,7 @@ async function iniciar() {
     return null
   })
   try {
-    const ahora = await cargarAhora()
-    mostrar(ahora, Date.now())
+    const ahora = mostrar(await cargarAhora(), Date.now())
     document.body.classList.remove('cargando')
     const t = await terminales
     if (t) mostrarTerminales(t, ahora)

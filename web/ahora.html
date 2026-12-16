@@ -48,7 +48,7 @@
         <div class="dato">
           <h3>Esperando fondeados</h3>
           <p class="valor" id="fondeados-total">—</p>
-          <p class="detalle">Buques de carga y tanqueros</p>
+          <p class="detalle">Buques de ultramar</p>
         </div>
         <div class="dato">
           <h3>Navegando</h3>
@@ -102,14 +102,23 @@
         <ul id="fondeados" class="buques"></ul>
       </section>
 
+      <section class="tarjeta despues" aria-labelledby="titulo-fluviales">
+        <h2 id="titulo-fluviales">Fluviales</h2>
+        <p class="nota">
+          Empujadores y convoyes de barcazas (sin número IMO), que traen y llevan carga por el río. Van aparte
+          de los buques de ultramar.
+        </p>
+        <ul id="fluviales" class="buques"></ul>
+      </section>
+
       <section class="tarjeta despues" aria-labelledby="titulo-como">
         <h2 id="titulo-como">Cómo se arma</h2>
         <p class="nota">
           Cada 10 minutos se toma una foto de los buques que transmiten AIS en la zona. Un buque está
           <strong>atracado</strong> si está quieto a menos de 200 m de un muelle, <strong>fondeado</strong> si
           está quieto en otro lugar y <strong>navegando</strong> si se mueve. Solo se cuentan buques de carga
-          y tanqueros. Los datos vienen de redes voluntarias de receptores: puede faltar algún buque. No se
-          publican posiciones, solo en qué terminal está cada uno.
+          y tanqueros; los fluviales (sin número IMO) van aparte. Los datos vienen de redes voluntarias de
+          receptores: puede faltar algún buque. No se publican posiciones, solo en qué terminal está cada uno.
         </p>
       </section>
     </main>

@@ -14,6 +14,7 @@ export interface Buque {
   destino: string
   desde: string // ISO UTC
   desde_antes: boolean // ya estaba así cuando empieza la ventana de datos
+  fluvial?: boolean // empujador o barcaza (sin IMO); falta en datos de antes del 16/12
 }
 
 export interface TerminalAhora {
@@ -37,6 +38,29 @@ export const VIEJO_MS = 60 * 60_000
 
 const HUSO = 'America/Argentina/Buenos_Aires'
 const MIN = 60_000
+
+/** Un fluvial con dónde está: el nombre de la terminal, o null si está fondeado. */
+export interface Fluvial {
+  buque: Buque
+  terminal: string | null
+}
+
+/**
+ * Separa los fluviales (empujadores y barcazas, sin IMO): la página muestra los buques de
+ * ultramar y los fluviales aparte, porque su "escala" es otra cosa (dejan o toman barcazas).
+ */
+export function separarFluviales(a: Ahora): { ultramar: Ahora; fluviales: Fluvial[] } {
+  const fluviales: Fluvial[] = []
+  const terminales = a.terminales
+    .map((t) => {
+      for (const b of t.buques) if (b.fluvial) fluviales.push({ buque: b, terminal: t.nombre })
+      return { ...t, buques: t.buques.filter((b) => !b.fluvial) }
+    })
+    .filter((t) => t.buques.length)
+  for (const b of a.fondeados) if (b.fluvial) fluviales.push({ buque: b, terminal: null })
+  fluviales.sort((x, y) => x.buque.desde.localeCompare(y.buque.desde))
+  return { ultramar: { ...a, terminales, fondeados: a.fondeados.filter((b) => !b.fluvial) }, fluviales }
+}
 
 export function atracados(a: Ahora): number {
   return a.terminales.reduce((n, t) => n + t.buques.length, 0)
