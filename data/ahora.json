@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T10:31:20Z",
+ "actualizado": "2026-12-16T10:40:53Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -410,6 +410,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006297",
+   "nombre": "ANTONIO MARIA FERRO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 45.0,
+   "fluvial": true,
+   "calado": 3.3,
+   "destino": "KM 376",
+   "desde": "2026-12-14T19:20:51Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "246894000",
    "nombre": "HANZE GDANSK",
    "bandera": "NL",
@@ -599,6 +611,18 @@
    "calado": 6.0,
    "destino": "ARSLO",
    "desde": "2026-12-16T07:31:09Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701001056",
+   "nombre": "ENRICO H",
+   "bandera": "AR",
+   "tipo": "tanquero",
+   "eslora": 218.0,
+   "fluvial": true,
+   "calado": 2.5,
+   "destino": "BARRANQUERAS",
+   "desde": "2026-12-16T10:10:53Z",
    "desde_antes": false
   }
  ],
