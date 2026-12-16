@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T20:40:52Z",
+ "actualizado": "2026-12-16T20:50:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -238,25 +238,6 @@
      "calado": 7.0,
      "destino": "AR ROS",
      "desde": "2026-12-15T21:40:52Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
-   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
-   "localidad": "Puerto Arroyo Seco",
-   "buques": [
-    {
-     "mmsi": "538009031",
-     "nombre": "ALEXANDROS III",
-     "bandera": "MH",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.1,
-     "destino": "AR ROS",
-     "desde": "2026-12-16T10:31:20Z",
      "desde_antes": false
     }
    ]
@@ -522,6 +503,18 @@
    "calado": 6.1,
    "destino": "AR BUE",
    "desde": "2026-12-16T15:51:01Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701001504",
+   "nombre": "FAVORITA M",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 34.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-16T18:10:56Z",
    "desde_antes": false
   }
  ],
