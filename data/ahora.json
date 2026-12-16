@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T07:50:53Z",
+ "actualizado": "2026-12-16T08:01:31Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -219,6 +219,25 @@
      "calado": 7.0,
      "destino": "AR ROS",
      "desde": "2026-12-15T21:40:52Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "puerto-de-villa-constitucion-unidad-ii-villa-constitucion",
+   "nombre": "Puerto de Villa Constitución - Unidad II",
+   "localidad": "Villa Constitución",
+   "buques": [
+    {
+     "mmsi": "477151900",
+     "nombre": "GREAT INTELLIGENCE",
+     "bandera": "HK",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.7,
+     "destino": "AR VCN",
+     "desde": "2026-12-14T11:31:17Z",
      "desde_antes": false
     }
    ]
@@ -442,15 +461,27 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755024000",
-   "nombre": "CAVALIER XII",
-   "bandera": "PY",
+   "mmsi": "538012496",
+   "nombre": "WHITBY",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 180.0,
+   "fluvial": false,
+   "calado": 6.0,
+   "destino": "AR ROS",
+   "desde": "2026-12-16T05:40:52Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701001056",
+   "nombre": "ENRICO H",
+   "bandera": "AR",
    "tipo": "tanquero",
-   "eslora": 209.0,
+   "eslora": 218.0,
    "fluvial": true,
-   "calado": 2.7,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-16T04:01:30Z",
+   "calado": 2.4,
+   "destino": "BG SAN LORENZO",
+   "desde": "2026-12-16T05:50:50Z",
    "desde_antes": false
   },
   {
@@ -475,6 +506,18 @@
    "calado": 3.2,
    "destino": "SAN ANTONIO",
    "desde": "2026-12-16T07:01:31Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "538010252",
+   "nombre": "SARUSCRANE",
+   "bandera": "MH",
+   "tipo": "tanquero",
+   "eslora": 146.0,
+   "fluvial": false,
+   "calado": 6.0,
+   "destino": "ARSLO",
+   "desde": "2026-12-16T07:31:09Z",
    "desde_antes": false
   }
  ],
