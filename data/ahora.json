@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T09:20:53Z",
+ "actualizado": "2026-12-16T09:31:14Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -243,20 +243,20 @@
    ]
   },
   {
-   "id": "muelle-sin-identificar-puerto-arroyo-seco",
-   "nombre": "Muelle sin identificar",
-   "localidad": "Puerto Arroyo Seco",
+   "id": "puerto-de-villa-constitucion-unidad-ii-villa-constitucion",
+   "nombre": "Puerto de Villa Constitución - Unidad II",
+   "localidad": "Villa Constitución",
    "buques": [
     {
-     "mmsi": "701124000",
-     "nombre": "JULIO A",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 120.0,
+     "mmsi": "477151900",
+     "nombre": "GREAT INTELLIGENCE",
+     "bandera": "HK",
+     "tipo": "carga",
+     "eslora": 180.0,
      "fluvial": false,
-     "calado": 8.3,
-     "destino": "ARROYO SECO",
-     "desde": "2026-12-16T07:50:53Z",
+     "calado": 6.7,
+     "destino": "AR VCN",
+     "desde": "2026-12-14T11:31:17Z",
      "desde_antes": false
     }
    ]
