@@ -285,6 +285,16 @@ def armar_escalas(
     return sorted(escalas, key=lambda e: (e.llegada, e.mmsi))
 
 
+def es_fluvial(registro: dict[str, str] | None) -> bool:
+    """Embarcación fluvial (empujador, barcaza): sin número IMO.
+
+    Los buques de ultramar tienen IMO siempre. Al 16/12/2026, los 20 de carga sin IMO eran
+    empujadores y convoyes de barcazas con bandera AR, PY o BO. Van aparte porque su
+    "escala" es otra cosa (dejan o toman barcazas) y van y vienen dentro de la zona.
+    """
+    return not (registro or {}).get("imo")
+
+
 def es_de_carga(registro: dict[str, str] | None) -> bool:
     """Buques de carga o tanqueros según el registro; sin tipo, por la eslora."""
     if not registro:

@@ -6,7 +6,7 @@ from rio_rosario.ahora import armar_ahora, ultima_altura
 from rio_rosario.escalas import armar_escalas
 
 REGISTRO = {
-    "1": {"name": "UNO", "flag": "PA", "type": "70", "length": "199"},
+    "1": {"name": "UNO", "imo": "9000001", "flag": "PA", "type": "70", "length": "199"},
     "2": {"name": "DOS", "flag": "LR", "type": "80", "length": ""},
 }
 
@@ -38,6 +38,7 @@ def test_atracados_fondeados_y_navegando():
             "bandera": "PA",
             "tipo": "carga",
             "eslora": 199.0,
+            "fluvial": False,
             "calado": 7.2,
             "destino": "AR SLO",
             "desde": "2026-12-14T12:00:00Z",
@@ -46,6 +47,7 @@ def test_atracados_fondeados_y_navegando():
     ]
     (fondeado,) = a["fondeados"]
     assert (fondeado["nombre"], fondeado["tipo"], fondeado["eslora"]) == ("DOS", "tanquero", None)
+    assert fondeado["fluvial"]  # sin IMO
     assert fondeado["desde"] == "2026-12-14T13:40:00Z" and not fondeado["desde_antes"]
     assert a["navegando"] == 1  # el 3 no está en el registro pero cuenta como navegando
     assert a["actualizado"] == "2026-12-14T22:00:00Z"

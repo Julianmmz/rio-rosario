@@ -23,7 +23,7 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
 - `Julianmmz/rio-rosario-datos` (**privado**): posiciones crudas de buques. Es privado por la
   licencia de AISHub (ver más abajo). Lo escribe el workflow con el secret `DATOS_TOKEN`.
 
-## Arquitectura actual (v0.3: recolección, páginas "El río" y "Ahora")
+## Arquitectura actual (v0.4: recolección, escalas, páginas "El río" y "Ahora")
 
 - Python 3.12+, `uv`, `ruff` (format + check), `pytest`. Los recolectores usan **solo la
   biblioteca estándar**: el workflow no instala nada.
@@ -59,9 +59,10 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
   jurisdicción). `terminal_de(punto)` da la terminal a menos de 200 m. Correcciones a mano
   en `data/terminales_ajustes.json` (`renombrar`, `nombrar_muelles`, `excluir_muelles`),
   **solo con fuente verificable**: no inventar nombres de memoria.
-- `src/rio_rosario/escalas.py` (**en validación, no publica nada todavía**): arma las
-  escalas de buques de carga y tanqueros (`es_de_carga`: tipo AIS 70–89, o sin tipo y
-  ≥ 100 m) con los CSV del repo privado. Reglas en el docstring:
+- `src/rio_rosario/escalas.py`: arma las escalas de buques de carga y tanqueros
+  (`es_de_carga`: tipo AIS 70–89, o sin tipo y ≥ 100 m) con los CSV del repo privado.
+  `es_fluvial`: sin IMO (empujadores y convoyes de barcazas AR/PY/BO); van marcados y la
+  página los muestra aparte (decisión de Julián, 16/12/2026). Reglas en el docstring:
   - Estado por posición y velocidad, no por `nav_status` (la tripulación lo carga mal):
     `atracado` quieto (≤ 0,5 nudos) a ≤ 200 m de una terminal, `fondeado` quieto en otro
     lado, `navegando` el resto. Sin velocidad, usa el `nav_status` (1 o 5 = quieto).
@@ -93,16 +94,23 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
       que de verdad van y vienen o se oyen poco.
     - El calado sirve: 11 de 13 buques de ultramar que cargaron y zarparon actualizaron el
       calado (de 6–8 m a 9,5–10,7 m, cerca del máximo del canal); 2 no lo cambiaron.
-    - 25 de las 82 escalas son de fluviales sin IMO (falta decidir si van aparte).
+    - 25 de las 82 escalas son de fluviales sin IMO.
+- `src/rio_rosario/publicar_escalas.py`: `data/escalas/AAAA-MM.csv` (repo público), una
+  fila por escala: mmsi, imo, nombre, bandera, tipo_ais, eslora, fluvial, llegada,
+  llegada_vista, salida (vacía si sigue), salida_confirmada, tipo, terminales (ids con `|`),
+  espera_h y muelle_h (solo `carga`), calado_llegada, calado_salida, destino. Mes de la
+  llegada en hora argentina; momentos en UTC; `si`/`no`. **Sin coordenadas** (test). Se
+  recalculan los últimos 62 días en cada corrida; un mes se reescribe solo si entra entero
+  en esa ventana (los anteriores quedan como se publicaron). Lo corre `recolectar-buques.yml`
+  y va en el mismo commit que `ahora.json`.
 - `src/rio_rosario/ahora.py`: `data/ahora.json` (repo público, ~10 KB) con el estado
   actual: buques de carga atracados por terminal (de norte a sur), fondeados, cuántos
   navegan, la última altura del río y `actualizado`. Por buque: nombre, bandera, tipo,
   eslora, calado, destino y desde cuándo (`desde_antes` si ya estaba al empezar la ventana
-  de 21 días). **Nunca coordenadas** (licencia de AISHub; hay un test que lo verifica).
+  de 21 días) y `fluvial`. **Nunca coordenadas** (licencia de AISHub; hay un test que lo verifica).
   No muestra a los que dejaron de reportar hace poco. Lo calcula `recolectar-buques.yml`
   después de cada observación y lo commitea si cambió (`continue-on-error`: si falla, la
-  observación ya quedó guardada). El "desde cuándo" depende de escalas, que está en
-  validación.
+  observación ya quedó guardada).
 - Web (`web/`): mismo stack que Mi Bici (Vite + TypeScript sin framework, vitest, prettier
   sin punto y coma, comillas simples, ancho 110; `theme.ts` copiado tal cual).
   - `src/datos.ts`: en producción lee `data/` de `raw.githubusercontent.com` (permite CORS),
@@ -159,7 +167,8 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
     de atracados, "Actualizado hace…" (aviso si los datos tienen más de 1 h), tarjetas de
     fondeados, navegando y río, lista por terminal, lista de fondeados (los que esperan
     hace más, primero) y "Cómo se arma". Banderas con `Intl.DisplayNames`. `ahora.json` se
-    pide con una marca que cambia cada 5 min. Las secciones que dependen de los datos
+    pide con una marca que cambia cada 5 min. Cifras, listas y etiquetas del mapa son de
+    ultramar; los fluviales van en su tarjeta (`separarFluviales`; sin la marca, ultramar). Las secciones que dependen de los datos
     (`.despues`) quedan con `visibility: hidden` mientras carga: así no se ve moverse nada.
   - Página "El río": dato del día grande, cuatro tarjetas (pronóstico, habitual, distancia a la
     alerta y a aguas bajas), gráfico, tabla de los últimos 30 días en un `<details>` y
@@ -177,8 +186,8 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
     `web/`. Necesita Pages con fuente "GitHub Actions" (lo configura Julián en Settings →
     Pages; la API no está permitida desde el entorno de Claude). Los datos no necesitan redeploy.
   - `recolectar-buques.yml`: cada 10 min, solo si el repo es público. Hace checkout del
-    privado en `privado/` y commitea ahí; después calcula `data/ahora.json` y lo commitea
-    en este repo (por eso tiene `contents: write`).
+    privado en `privado/` y commitea ahí; después calcula `data/ahora.json` y
+    `data/escalas/` y los commitea en este repo (por eso tiene `contents: write`).
   - `recolectar-rio.yml`: diario, 14:17 UTC (11:17 ART). Commitea `data/rio/`.
   - `osm.yml`: manual; baja OSM y rearma las terminales.
   - Los de recolección se disparan desde cron-job.org (`workflow_dispatch`); el cron de GitHub queda
@@ -260,14 +269,12 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
    del token de cron-job.org y confirmar la primera corrida diaria del río.
 2. ~~Contornos de terminales~~ (hecho el 14/12/2026). Detección de escalas: lógica y
    tests hechos el 14/12/2026, validada contra los recorridos de Open Waters el 16/12/2026
-   (ver arriba). Falta: decidir qué hacer con los fluviales y publicar `data/escalas/`
-   (derivado, permitido por AISHub) con un workflow diario.
+   (ver arriba). Publicación de `data/escalas/` desde el 16/12/2026, con los fluviales
+   marcados. Siguiente: página "Buques" (espera por terminal, banderas, destinos).
 3. ~~Página "El río"~~: estado actual, gráfico del año y ranking de crecidas y bajantes,
    hecho y probado por Julián en su compu y el celular el 14/12/2026.
-4. Página "Ahora": paso 1 (listas) probado por Julián; paso 2, mapa en vivo con los tiles de
-   Open Waters, hecho el 15/12/2026 (a probar). Paso 3: ficha del buque con
-   recorrido de 60 días y fotos de Commons, hecha el 16/12/2026 (a probar: enlaces externos y
-   fotos reales). Los recorridos también sirven para validar las escalas sin esperar más días
+4. ~~Página "Ahora"~~: listas, mapa en vivo y ficha del buque con recorrido y fotos,
+   probados por Julián el 16/12/2026. Fluviales aparte (16/12/2026, a probar). Los recorridos también sirven para validar las escalas sin esperar más días
    (el del ANDREAS PETRAKIS muestra Durban → Rosario → zarpada con calado 6,8 → 10,5 m).
 5. En enero: medir la cobertura sin aisstream y verificar el uso de tiles de Open Waters.
 6. Con meses de datos: análisis río/calado.
@@ -280,6 +287,7 @@ uv run ruff format --check . && uv run ruff check . && uv run pytest
 PYTHONPATH=src python -m rio_rosario.recolectar_rio --carpeta data/rio
 PYTHONPATH=src python -m rio_rosario.recolectar_buques --carpeta /tmp/buques
 PYTHONPATH=src python -m rio_rosario.escalas --carpeta ../rio-rosario-datos  # revisar escalas
+PYTHONPATH=src python -m rio_rosario.publicar_escalas --carpeta ../rio-rosario-datos --salida /tmp/escalas
 cd web && npm install && npm run dev        # página con los datos locales
 cd web && npm run format && npm test && npm run build
 ```

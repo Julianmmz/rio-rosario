@@ -62,12 +62,18 @@ jobs:
         continue-on-error: true
         run: PYTHONPATH=src python -m rio_rosario.ahora --carpeta privado --salida data/ahora.json
 
-      - name: Commitear el estado actual
-        if: steps.ahora.outcome == 'success'
+      # Escalas de los últimos 62 días, un CSV por mes (solo datos derivados, sin posiciones).
+      - name: Calcular las escalas
+        id: escalas
+        continue-on-error: true
+        run: PYTHONPATH=src python -m rio_rosario.publicar_escalas --carpeta privado --salida data/escalas
+
+      - name: Commitear el estado actual y las escalas
+        if: steps.ahora.outcome == 'success' || steps.escalas.outcome == 'success'
         run: |
-          git add data/ahora.json
+          git add data/ahora.json data/escalas
           if git diff --cached --quiet; then
-            echo "Sin cambios en el estado actual"
+            echo "Sin cambios en el estado actual ni en las escalas"
             exit 0
           fi
           git config user.name 'github-actions[bot]'
