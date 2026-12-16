@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T22:10:52Z",
+ "actualizado": "2026-12-16T22:21:04Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -518,33 +518,21 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701001264",
-   "nombre": "TRIUNFOS",
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
    "bandera": "AR",
    "tipo": "carga",
-   "eslora": 27.0,
+   "eslora": 41.0,
    "fluvial": true,
-   "calado": null,
+   "calado": 2.4,
    "destino": "",
-   "desde": "2026-12-16T18:50:52Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 60.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-16T20:40:52Z",
+   "desde": "2026-12-16T21:01:31Z",
    "desde_antes": false
   }
  ],
  "navegando": 8,
  "rio": {
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-16",
   "altura": 4.85
  }
 }
