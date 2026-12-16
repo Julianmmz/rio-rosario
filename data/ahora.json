@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T08:21:01Z",
+ "actualizado": "2026-12-16T08:31:13Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -413,6 +413,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755042000",
+   "nombre": "RE ASUNCION",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 106.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "TRES FRONTERAS",
+   "desde": "2026-12-16T01:20:54Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "477035500",
    "nombre": "TCLC QUANZHOU",
    "bandera": "HK",
@@ -422,6 +434,18 @@
    "calado": 6.4,
    "destino": "AR SLO",
    "desde": "2026-12-16T01:50:54Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "636025361",
+   "nombre": "MSC RUTH F",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 159.0,
+   "fluvial": false,
+   "calado": 8.3,
+   "destino": "ARROS",
+   "desde": "2026-12-16T02:50:52Z",
    "desde_antes": false
   },
   {
@@ -458,6 +482,18 @@
    "calado": 6.0,
    "destino": "AR ROS",
    "desde": "2026-12-16T05:40:52Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701001056",
+   "nombre": "ENRICO H",
+   "bandera": "AR",
+   "tipo": "tanquero",
+   "eslora": 218.0,
+   "fluvial": true,
+   "calado": 2.4,
+   "destino": "BG SAN LORENZO",
+   "desde": "2026-12-16T05:50:50Z",
    "desde_antes": false
   },
   {
