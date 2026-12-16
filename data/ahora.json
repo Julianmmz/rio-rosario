@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T08:10:53Z",
+ "actualizado": "2026-12-16T08:21:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -224,20 +224,20 @@
    ]
   },
   {
-   "id": "puerto-de-villa-constitucion-unidad-ii-villa-constitucion",
-   "nombre": "Puerto de Villa Constitución - Unidad II",
-   "localidad": "Villa Constitución",
+   "id": "muelle-sin-identificar-puerto-arroyo-seco",
+   "nombre": "Muelle sin identificar",
+   "localidad": "Puerto Arroyo Seco",
    "buques": [
     {
-     "mmsi": "477151900",
-     "nombre": "GREAT INTELLIGENCE",
-     "bandera": "HK",
-     "tipo": "carga",
-     "eslora": 180.0,
+     "mmsi": "701124000",
+     "nombre": "JULIO A",
+     "bandera": "AR",
+     "tipo": "tanquero",
+     "eslora": 120.0,
      "fluvial": false,
-     "calado": 6.7,
-     "destino": "AR VCN",
-     "desde": "2026-12-14T11:31:17Z",
+     "calado": 8.3,
+     "destino": "ARROYO SECO",
+     "desde": "2026-12-16T07:50:53Z",
      "desde_antes": false
     }
    ]
@@ -353,18 +353,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "538011546",
-   "nombre": "ORIONIS",
-   "bandera": "MH",
-   "tipo": "tanquero",
-   "eslora": 141.0,
-   "fluvial": false,
-   "calado": 8.2,
-   "destino": "AR SLO",
-   "desde": "2026-12-15T07:01:32Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "312845000",
    "nombre": "MY LAMA",
    "bandera": "BZ",
@@ -413,18 +401,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "563209700",
-   "nombre": "MOUNT HOOD",
-   "bandera": "SG",
-   "tipo": "carga",
-   "eslora": 183.0,
-   "fluvial": false,
-   "calado": 8.9,
-   "destino": "ARSLO",
-   "desde": "2026-12-16T00:28:48Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "710027240",
    "nombre": "MERCOSUL ITAJAI",
    "bandera": "BR",
@@ -461,6 +437,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "fluvial": true,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-16T04:01:30Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "538012496",
    "nombre": "WHITBY",
    "bandera": "MH",
@@ -470,18 +458,6 @@
    "calado": 6.0,
    "destino": "AR ROS",
    "desde": "2026-12-16T05:40:52Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701001056",
-   "nombre": "ENRICO H",
-   "bandera": "AR",
-   "tipo": "tanquero",
-   "eslora": 218.0,
-   "fluvial": true,
-   "calado": 2.4,
-   "destino": "BG SAN LORENZO",
-   "desde": "2026-12-16T05:50:50Z",
    "desde_antes": false
   },
   {
@@ -509,7 +485,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-15",
   "altura": 4.85
