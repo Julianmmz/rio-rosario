@@ -1,9 +1,12 @@
 import { describe, expect, it } from 'vitest'
 import {
+  banderas,
+  destinos,
   diasDeDatos,
   duracion,
   enVentana,
   leerCsv,
+  leerDestino,
   leerEscalas,
   mediana,
   mesesAPedir,
@@ -190,4 +193,78 @@ it('duración en horas o días', () => {
     '47 h',
     '3,5 días',
   ])
+})
+
+describe('banderas', () => {
+  it('cuenta cada buque una vez y suma el resto en otras', () => {
+    const lista = [
+      escala({ mmsi: '1', bandera: 'MH' }),
+      escala({ mmsi: '1', bandera: 'MH' }), // otra escala del mismo buque
+      escala({ mmsi: '2', bandera: 'MH' }),
+      escala({ mmsi: '3', bandera: 'PA' }),
+      escala({ mmsi: '4', bandera: 'LR' }),
+      escala({ mmsi: '5', bandera: 'SG' }),
+      escala({ mmsi: '6', bandera: 'AR', fluvial: true }),
+    ]
+    expect(banderas(lista, 2)).toEqual({
+      filas: [
+        { clave: 'MH', cantidad: 2 },
+        { clave: 'LR', cantidad: 1 },
+      ],
+      otras: 2,
+      total: 5,
+    })
+  })
+
+  it('no arma "otras" con una sola bandera: la muestra', () => {
+    const lista = ['MH', 'PA', 'LR'].map((b, i) => escala({ mmsi: String(i), bandera: b }))
+    expect(banderas(lista, 2).filas).toHaveLength(3)
+    expect(banderas(lista, 2).otras).toBe(0)
+  })
+})
+
+describe('destinos', () => {
+  it('lee códigos de puerto con o sin separador y con origen', () => {
+    expect(leerDestino('BR RIG')).toEqual({ pais: 'BR', puerto: 'RIG' })
+    expect(leerDestino('DZBJA')).toEqual({ pais: 'DZ', puerto: 'BJA' })
+    expect(leerDestino('AR ROS>AE FJR')).toEqual({ pais: 'AE', puerto: 'FJR' })
+    expect(leerDestino('ar nec')).toEqual({ pais: 'AR', puerto: 'NEC' })
+    expect(leerDestino('AR_SLO')).toBe('sin actualizar')
+  })
+
+  it('no adivina textos libres', () => {
+    for (const t of ['ZONA COMUN', 'ZONE ALFA', 'CALBUCO', 'SAN LORENZO', 'ISKENDERUN TURKEY', ''])
+      expect(leerDestino(t)).toBeNull()
+  })
+
+  it('cuenta por país solo las zarpadas de ultramar', () => {
+    const valido = (p: string) => p !== 'ZZ'
+    const d = destinos(
+      [
+        escala({ destino: 'BRRIG' }),
+        escala({ destino: 'BR PNG' }),
+        escala({ destino: 'DZBJA' }),
+        escala({ destino: 'AR SLO' }),
+        escala({ destino: 'ZONA COMUN' }),
+        escala({ destino: 'ZONA COMUN' }),
+        escala({ destino: 'ZZ ABC' }), // código de país que no existe
+        escala({ destino: '' }),
+        escala({ destino: 'CNSHA', salidaConfirmada: false }),
+        escala({ destino: 'CNSHA', tipo: 'transito' }),
+        escala({ destino: 'CNSHA', fluvial: true }),
+      ],
+      valido,
+    )
+    expect(d.paises).toEqual([
+      { clave: 'BR', cantidad: 2 },
+      { clave: 'DZ', cantidad: 1 },
+    ])
+    expect(d.sinActualizar).toBe(1)
+    expect(d.sinCodigo).toEqual([
+      { clave: 'ZONA COMUN', cantidad: 2 },
+      { clave: 'sin destino', cantidad: 1 },
+      { clave: 'ZZ ABC', cantidad: 1 },
+    ])
+    expect(d.total).toBe(8)
+  })
 })

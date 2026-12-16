@@ -222,3 +222,76 @@ export function duracion(horas: number): string {
   if (horas < 48) return `${Math.round(horas)} h`
   return `${UN_DECIMAL.format(horas / 24)} días`
 }
+
+// --- Banderas y destinos ---
+
+export interface Conteo {
+  clave: string
+  cantidad: number
+}
+
+/** Ordena de mayor a menor (empates por clave, para que el orden no cambie entre cargas). */
+const ordenar = (m: Map<string, number>): Conteo[] =>
+  [...m]
+    .map(([clave, cantidad]) => ({ clave, cantidad }))
+    .sort((a, b) => b.cantidad - a.cantidad || a.clave.localeCompare(b.clave))
+
+const sumar = (m: Map<string, number>, clave: string) => m.set(clave, (m.get(clave) ?? 0) + 1)
+
+/**
+ * Banderas de los buques de ultramar (cada buque una vez, aunque tenga varias escalas): las
+ * `max` más comunes y el resto sumado en `otras`. Sin bandera cuenta como "".
+ */
+export function banderas(escalas: Escala[], max = 8): { filas: Conteo[]; otras: number; total: number } {
+  const porBuque = new Map(escalas.filter((e) => !e.fluvial).map((e) => [e.mmsi, e.bandera]))
+  const conteo = new Map<string, number>()
+  for (const b of porBuque.values()) sumar(conteo, b)
+  const todas = ordenar(conteo)
+  const filas = todas.length > max + 1 ? todas.slice(0, max) : todas
+  const otras = todas.slice(filas.length).reduce((n, c) => n + c.cantidad, 0)
+  return { filas, otras, total: porBuque.size }
+}
+
+/**
+ * Puertos de la zona que algunos dejan como destino al zarpar (no lo actualizaron). Son los
+ * más usados como destino por los que llegan, en los datos de diciembre de 2026.
+ */
+const LOCALES = new Set(['AR SLO', 'AR ROS'])
+
+export type Destino = { pais: string; puerto: string } | 'sin actualizar' | null
+
+/**
+ * El destino AIS lo tipea la tripulación. Se lee si es un código de puerto de las Naciones
+ * Unidas (país de 2 letras y puerto de 3, con o sin separador: "BR RIG", "DZBJA", "AR_SLO").
+ * Con origen y destino ("AR ROS>AE FJR"), vale lo que está después de la última ">".
+ * Lo demás ("ZONA COMUN", "CALBUCO") devuelve null: no se adivina.
+ */
+export function leerDestino(texto: string): Destino {
+  const ultimo = texto.toUpperCase().split('>').at(-1)!.trim()
+  const m = /^([A-Z]{2})[ _.-]?([A-Z0-9]{3})$/.exec(ultimo)
+  if (!m) return null
+  if (LOCALES.has(`${m[1]} ${m[2]}`)) return 'sin actualizar'
+  return { pais: m[1], puerto: m[2] }
+}
+
+export interface Destinos {
+  paises: Conteo[]
+  sinActualizar: number
+  sinCodigo: Conteo[] // los textos tal cual, para mostrarlos
+  total: number
+}
+
+/** A dónde van los buques de ultramar que zarparon (sin los que pasaron de largo). */
+export function destinos(escalas: Escala[], valido: (pais: string) => boolean): Destinos {
+  const zarparon = escalas.filter((e) => !e.fluvial && e.salidaConfirmada && e.tipo !== 'transito')
+  const paises = new Map<string, number>()
+  const sinCodigo = new Map<string, number>()
+  let sinActualizar = 0
+  for (const e of zarparon) {
+    const d = leerDestino(e.destino)
+    if (d === 'sin actualizar') sinActualizar++
+    else if (d && valido(d.pais)) sumar(paises, d.pais)
+    else sumar(sinCodigo, e.destino.trim() || 'sin destino')
+  }
+  return { paises: ordenar(paises), sinActualizar, sinCodigo: ordenar(sinCodigo), total: zarparon.length }
+}

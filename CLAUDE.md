@@ -181,7 +181,14 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
     zarpadas ("ya estaba" si llegó antes de la recolección: las horas son un mínimo). Aviso
     mientras haya menos de 30 días de datos. Las tablas se desplazan de costado adentro de su
     tarjeta en el celular (`main` tiene `grid-template-columns: minmax(0, 1fr)`: sin eso, una
-    tabla ancha estiraba toda la página). Paso 2 (pendiente): banderas y destinos.
+    tabla ancha estiraba toda la página). Banderas y destinos en barras horizontales hechas
+    con HTML (`.barra-fila`; ojo, `.barra` es la barra de arriba de la página y pisarla rompió
+    el menú en el celular): banderas por buque (no por escala), las 8 más comunes y "Otras" en
+    gris; destinos por país al zarpar con `leerDestino`, que solo lee códigos de puerto de la
+    ONU ("BR RIG", "DZBJA", "AR ROS>AE FJR" → AE) y no adivina textos libres ("ZONA COMUN",
+    "CALBUCO": se listan tal cual). "AR SLO"/"AR ROS" al zarpar = destino sin actualizar
+    (son los destinos de los que llegan). País válido si `Intl.DisplayNames` lo conoce. El
+    texto "Datos desde…" tiene alto reservado (`#desde`, 2 renglones; 4 en el celular).
   - Página "El río": dato del día grande, cuatro tarjetas (pronóstico, habitual, distancia a la
     alerta y a aguas bajas), gráfico, tabla de los últimos 30 días en un `<details>` y
     los 10 primeros de cada ranking (con una frase de cuándo fue la última vez o el
@@ -282,9 +289,8 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
 2. ~~Contornos de terminales~~ (hecho el 14/12/2026). Detección de escalas: lógica y
    tests hechos el 14/12/2026, validada contra los recorridos de Open Waters el 16/12/2026
    (ver arriba). Publicación de `data/escalas/` desde el 16/12/2026, con los fluviales
-   marcados. Página "Buques": paso 1 (resumen, tabla por terminal, últimas zarpadas) hecho
-   el 16/12/2026; paso 2: banderas (barras, 8 + otras) y destinos por país al zarpar (código
-   de puerto tipo "BR RIG"; los ilegibles aparte).
+   marcados. Página "Buques" hecha el 16/12/2026: resumen, tabla por terminal, banderas,
+   destinos y últimas zarpadas (paso 1 probado por Julián; paso 2 a probar).
 3. ~~Página "El río"~~: estado actual, gráfico del año y ranking de crecidas y bajantes,
    hecho y probado por Julián en su compu y el celular el 14/12/2026.
 4. ~~Página "Ahora"~~: listas, mapa en vivo y ficha del buque con recorrido y fotos,

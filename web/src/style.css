@@ -150,6 +150,12 @@ h3 {
   color: var(--error);
 }
 
+/* Buques: "Datos desde…, actualizados hace X min" ocupa 2 a 4 renglones según los minutos;
+   se reserva el alto para que no mueva lo de abajo al cargar. */
+#desde {
+  min-height: 2lh;
+}
+
 .datos {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -783,6 +789,59 @@ a {
   }
 }
 
+/* Dos tarjetas lado a lado (Buques: banderas y destinos); en el celular, una abajo de la otra. */
+.dos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* Barras horizontales hechas con HTML: nombre, barra y cifra. */
+.barras {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.barra-fila {
+  display: grid;
+  grid-template-columns: minmax(90px, 40%) minmax(0, 1fr) 2.5em;
+  align-items: center;
+  gap: 10px;
+}
+
+.barra-nombre {
+  line-height: 1.25;
+}
+
+.barra-pista {
+  height: 10px;
+}
+
+.barra-relleno {
+  display: block;
+  height: 100%;
+  min-width: 4px;
+  border-radius: 0 4px 4px 0;
+  background: var(--series);
+}
+
+.barra-fila.resto .barra-relleno {
+  background: var(--muted);
+}
+
+.barra-valor {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.barra-fila:hover .barra-nombre {
+  text-decoration: underline;
+}
+
 /* Tablas de la página Buques: se desplazan de costado en pantallas chicas. */
 .tabla-ancha {
   margin-top: 10px;
@@ -834,6 +893,10 @@ a {
 }
 
 @media (max-width: 600px) {
+  #desde {
+    min-height: 4lh;
+  }
+
   .mapa {
     height: 400px;
   }
@@ -858,6 +921,10 @@ a {
 
   .datos-3 .dato:last-child {
     grid-column: span 2;
+  }
+
+  .dos {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .ficha-cuerpo {
