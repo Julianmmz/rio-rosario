@@ -101,18 +101,81 @@ def test_buque_que_ya_estaba_y_sigue_en_la_zona():
     assert e.espera == timedelta()
 
 
-def test_hueco_corto_en_el_mismo_lugar_es_la_misma_escala():
+def test_hueco_corto_en_el_mismo_lugar_es_la_misma_escala_y_se_absorbe():
+    # Quieto antes y después en el mismo lugar: el hueco cuenta como fondeado.
     eventos = [dato(0, FONDEADERO), sale(60), dato(60 + 180, FONDEADERO)]
     (e,) = armar_escalas(eventos, TERMINALES, inicio=m(-10), fin=m(600))
-    assert resumen(e) == [(FONDEADO, None, 60), (SIN_DATOS, None, 180), (FONDEADO, None, 360)]
+    assert resumen(e) == [(FONDEADO, None, 600)]
     assert e.tipo == "espera" and e.espera is None
 
 
+def test_hueco_en_el_muelle_suma_horas_en_muelle():
+    eventos = [dato(0, MUELLE), sale(100), dato(150, MUELLE), sale(160), dato(170, MUELLE)]
+    (e,) = armar_escalas(eventos, TERMINALES, inicio=m(-10), fin=m(300))
+    assert resumen(e) == [(ATRACADO, "muelle-prueba", 300)]
+    assert e.en_muelle == timedelta(minutes=300)
+
+
+def test_hueco_entre_estados_distintos_queda_sin_datos():
+    eventos = [dato(0, FONDEADERO), sale(60), dato(120, MUELLE)]
+    (e,) = armar_escalas(eventos, TERMINALES, inicio=m(-10), fin=m(300))
+    assert resumen(e) == [
+        (FONDEADO, None, 60),
+        (SIN_DATOS, None, 60),
+        (ATRACADO, "muelle-prueba", 180),
+    ]
+
+
+def test_navegando_reaparece_mas_lejos_es_la_misma_escala():
+    # Caso real (PORT FUKUOKA, 14/12): bajando a 12 nudos se perdió 40 min frente a
+    # Rosario y reapareció a 15 km. Cabe en lo que se navega en ese tiempo.
+    rosario, villa_gdor_galvez = (-32.95008, -60.62315), (-33.05681, -60.55503)
+    eventos = [
+        dato(0, MUELLE),
+        dato(60, rosario, sog=12),
+        sale(90),
+        dato(100, villa_gdor_galvez, sog=11),
+    ]
+    (e,) = armar_escalas(eventos, TERMINALES, inicio=m(-10), fin=m(110))
+    assert [t.estado for t in e.tramos] == [ATRACADO, NAVEGANDO, SIN_DATOS, NAVEGANDO]
+
+
 def test_hueco_largo_separa_escalas_y_la_primera_no_tiene_salida_confirmada():
-    eventos = [dato(0, MUELLE), sale(120), dato(120 + 60 * 7, MUELLE)]
-    primera, segunda = armar_escalas(eventos, TERMINALES, inicio=m(-10), fin=m(2000))
+    eventos = [dato(0, MUELLE), sale(120), dato(120 + 60 * 49, MUELLE)]
+    primera, segunda = armar_escalas(eventos, TERMINALES, inicio=m(-10), fin=m(4000))
     assert primera.salida == m(120) and not primera.salida_confirmada
-    assert segunda.llegada == m(120 + 60 * 7)
+    assert segunda.llegada == m(120 + 60 * 49)
+
+
+def test_quieto_que_no_se_oye_12_horas_en_el_mismo_lugar_es_la_misma_escala():
+    # Caso real (APOGEE SPIRIT en Pueblo Esther, 14/12): 12 h sin oírse, misma posición.
+    eventos = [dato(0, MUELLE), sale(60), dato(60 + 12 * 60, MUELLE)]
+    (e,) = armar_escalas(eventos, TERMINALES, inicio=m(-10), fin=m(1000))
+    assert resumen(e) == [(ATRACADO, "muelle-prueba", 1000)]
+
+
+def test_quieto_que_reaparece_arrancando_en_el_mismo_lugar_es_la_misma_escala():
+    # Caso real (ENRICO H en San Lorenzo, 14/12): 11 h sin oírse y reaparece a 0,7 nudos.
+    eventos = [
+        dato(0, MUELLE),
+        sale(60),
+        dato(60 + 11 * 60, MUELLE, sog=0.7),
+        dato(800, RIO_ABAJO, sog=10),
+    ]
+    (e,) = armar_escalas(eventos, TERMINALES, inicio=m(-10), fin=m(900))
+    # No se sabe cuándo arrancó: el hueco queda "sin datos".
+    assert [t.estado for t in e.tramos] == [ATRACADO, SIN_DATOS, NAVEGANDO]
+
+
+def test_hueco_de_7_horas_navegando_separa_escalas():
+    eventos = [dato(0, FONDEADERO, sog=8), sale(30), dato(30 + 7 * 60, FONDEADERO, sog=8)]
+    assert len(armar_escalas(eventos, TERMINALES, inicio=m(-10), fin=m(1000))) == 2
+
+
+def test_quieto_desaparecido_hace_10_horas_sigue_abierta():
+    eventos = [dato(0, MUELLE), sale(60)]
+    (e,) = armar_escalas(eventos, TERMINALES, inicio=m(-10), fin=m(60 + 10 * 60))
+    assert e.salida is None
 
 
 def test_reaparece_lejos_es_otra_escala():

@@ -65,8 +65,13 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
   - Estado por posición y velocidad, no por `nav_status` (la tripulación lo carga mal):
     `atracado` quieto (≤ 0,5 nudos) a ≤ 200 m de una terminal, `fondeado` quieto en otro
     lado, `navegando` el resto. Sin velocidad, usa el `nav_status` (1 o 5 = quieto).
-  - Una escala termina cuando el buque deja de reportar y no vuelve en 6 h a menos de
-    10 km (si vuelve, tramo `sin datos`). Salida "confirmada" si desapareció navegando.
+  - Una escala termina cuando el buque deja de reportar y no vuelve (si vuelve, tramo
+    `sin datos`). "Vuelve" = en menos de 6 h y a menos de 10 km más lo que se navega a
+    15 nudos desde su último reporte (un buque que baja frente a Rosario se pierde 40 min y
+    reaparece a 15 km); o, si estaba quieto, en menos de 48 h a menos de 1 km (amarrados de
+    Pueblo Esther y Villa Constitución que no se oyen por 12 h). Un `sin datos` entre dos
+    quietos iguales se absorbe (si no, las horas en muelle salían cortas). Salida
+    "confirmada" si desapareció navegando.
   - Suavizado: se unen tramos iguales, los quietos de menos de 30 min pasan a navegación
     y una navegación de menos de 30 min entre dos tramos iguales se absorbe. **Unir
     primero**: cada fila dura lo que tarda en cambiar algo (a veces 10 min) y sin unir,
@@ -74,8 +79,21 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
   - Resultado: tipo (`carga` si atracó, `espera` si solo fondeó, `transito`), terminales,
     espera (tiempo fondeado antes del primer atraque), horas en muelle, calado al llegar y
     al salir, destino.
-  - Con la primera hora de datos (14/12): 17 en carga, 16 en espera, 4 en tránsito, y los
-    que se movían eran los que figuran en tránsito.
+  - **Validación del 16/12** (47 h de datos, 286 capturas), cruzando con los recorridos de
+    Open Waters (`/v1/vessels/{mmsi}/track`, que tienen más resolución que nuestras fotos
+    de 10 min):
+    - Las 16 salidas confirmadas coinciden: el recorrido sale de la zona 1–5 min después de
+      nuestra hora de salida (la de PRINCESS LAYLA, 7 h después: no se la oyó en el medio).
+    - El inicio de los atraques difiere del recorrido entre −7 y +11 min en 11 de 14
+      casos. MY LAMA (+108 min) se corrió unos 300 m del muelle un rato: queda como fondeado.
+    - Todos los atraques (sin contar 30 min en cada borde) se ven quietos en esa terminal en
+      el recorrido, salvo uno con solo 2 puntos.
+    - Antes de los ajustes de arriba, 20 buques tenían la escala partida en dos; después
+      quedan 5, todos **fluviales** (empujadores y barcazas sin IMO, banderas AR/PY/BO)
+      que de verdad van y vienen o se oyen poco.
+    - El calado sirve: 11 de 13 buques de ultramar que cargaron y zarparon actualizaron el
+      calado (de 6–8 m a 9,5–10,7 m, cerca del máximo del canal); 2 no lo cambiaron.
+    - 25 de las 82 escalas son de fluviales sin IMO (falta decidir si van aparte).
 - `src/rio_rosario/ahora.py`: `data/ahora.json` (repo público, ~10 KB) con el estado
   actual: buques de carga atracados por terminal (de norte a sur), fondeados, cuántos
   navegan, la última altura del río y `actualizado`. Por buque: nombre, bandera, tipo,
@@ -241,11 +259,9 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
    Primera recolección de buques exitosa ese día (48 buques). Falta anotar el vencimiento
    del token de cron-job.org y confirmar la primera corrida diaria del río.
 2. ~~Contornos de terminales~~ (hecho el 14/12/2026). Detección de escalas: lógica y
-   tests hechos el 14/12/2026. **Validar el 17–18/12** con 3–4 días de datos: revisar a
-   mano escalas completas (llegada, espera, atraque, zarpada), cuántas salidas quedan "sin
-   confirmar", si los umbrales (0,5 nudos, 30 min, 6 h, 10 km) andan y si el calado cambia
-   al cargar. Recién después: workflow diario que publique `data/escalas/` (derivado,
-   permitido por AISHub).
+   tests hechos el 14/12/2026, validada contra los recorridos de Open Waters el 16/12/2026
+   (ver arriba). Falta: decidir qué hacer con los fluviales y publicar `data/escalas/`
+   (derivado, permitido por AISHub) con un workflow diario.
 3. ~~Página "El río"~~: estado actual, gráfico del año y ranking de crecidas y bajantes,
    hecho y probado por Julián en su compu y el celular el 14/12/2026.
 4. Página "Ahora": paso 1 (listas) probado por Julián; paso 2, mapa en vivo con los tiles de
