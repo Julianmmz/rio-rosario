@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T08:01:31Z",
+ "actualizado": "2026-12-16T08:10:53Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -497,18 +497,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006411",
-   "nombre": "ZONDA I",
-   "bandera": "AR",
-   "tipo": "tanquero",
-   "eslora": 51.0,
-   "fluvial": true,
-   "calado": 3.2,
-   "destino": "SAN ANTONIO",
-   "desde": "2026-12-16T07:01:31Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538010252",
    "nombre": "SARUSCRANE",
    "bandera": "MH",
@@ -521,7 +509,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-15",
   "altura": 4.85
