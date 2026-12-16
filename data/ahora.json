@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T18:20:55Z",
+ "actualizado": "2026-12-16T18:31:24Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -155,25 +155,6 @@
    ]
   },
   {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "538011546",
-     "nombre": "ORIONIS",
-     "bandera": "MH",
-     "tipo": "tanquero",
-     "eslora": 141.0,
-     "fluvial": false,
-     "calado": 8.2,
-     "destino": "AR SLO",
-     "desde": "2026-12-16T08:50:53Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "cargill-argentina-alvear",
    "nombre": "Cargill Argentina",
    "localidad": "Alvear",
@@ -188,6 +169,25 @@
      "calado": 7.0,
      "destino": "AR SLO",
      "desde": "2026-12-15T05:40:59Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
+   "nombre": "Punta Alvear - Cargill Argentina S.A.",
+   "localidad": "Pueblo Esther",
+   "buques": [
+    {
+     "mmsi": "477230500",
+     "nombre": "CSSC YUAN JING",
+     "bandera": "HK",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "fluvial": false,
+     "calado": 7.0,
+     "destino": "AR ROS",
+     "desde": "2026-12-15T21:40:52Z",
      "desde_antes": false
     }
    ]
@@ -346,6 +346,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "538012496",
+   "nombre": "WHITBY",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 180.0,
+   "fluvial": false,
+   "calado": 6.0,
+   "destino": "AR ROS",
+   "desde": "2026-12-16T05:40:52Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "563209700",
    "nombre": "MOUNT HOOD",
    "bandera": "SG",
@@ -406,7 +418,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 12,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-15",
   "altura": 4.85
