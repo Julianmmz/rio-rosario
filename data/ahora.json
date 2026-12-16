@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T16:40:51Z",
+ "actualizado": "2026-12-16T16:50:53Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -7,18 +7,6 @@
    "nombre": "Renova",
    "localidad": "Oliveros",
    "buques": [
-    {
-     "mmsi": "249827000",
-     "nombre": "SEAJOURNEY",
-     "bandera": "MT",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 8.5,
-     "destino": "ARSLO",
-     "desde": "2026-12-14T13:01:36Z",
-     "desde_antes": false
-    },
     {
      "mmsi": "538012147",
      "nombre": "OCEAN JEWEL",
@@ -351,18 +339,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "538010252",
-   "nombre": "SARUSCRANE",
-   "bandera": "MH",
-   "tipo": "tanquero",
-   "eslora": 146.0,
-   "fluvial": false,
-   "calado": 7.4,
-   "destino": "ARSLO",
-   "desde": "2026-12-16T07:31:09Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "563209700",
    "nombre": "MOUNT HOOD",
    "bandera": "SG",
@@ -387,18 +363,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701001504",
-   "nombre": "FAVORITA M",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 34.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-16T14:31:17Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636016534",
    "nombre": "STELLAR ONTARIO",
    "bandera": "LR",
@@ -411,7 +375,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-15",
   "altura": 4.85
