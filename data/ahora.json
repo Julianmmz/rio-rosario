@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T07:10:51Z",
+ "actualizado": "2026-12-16T07:20:50Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -197,8 +197,8 @@
      "tipo": "carga",
      "eslora": 229.0,
      "fluvial": false,
-     "calado": 9.6,
-     "destino": "ARSLO",
+     "calado": 10.0,
+     "destino": "UYMVD",
      "desde": "2026-12-15T14:50:53Z",
      "desde_antes": false
     }
