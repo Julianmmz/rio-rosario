@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T01:40:53Z",
+ "actualizado": "2026-12-16T01:50:54Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -260,25 +260,6 @@
      "desde_antes": false
     }
    ]
-  },
-  {
-   "id": "puerto-de-villa-constitucion-unidad-ii-villa-constitucion",
-   "nombre": "Puerto de Villa Constitución - Unidad II",
-   "localidad": "Villa Constitución",
-   "buques": [
-    {
-     "mmsi": "477151900",
-     "nombre": "GREAT INTELLIGENCE",
-     "bandera": "HK",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.7,
-     "destino": "AR VCN",
-     "desde": "2026-12-14T11:31:17Z",
-     "desde_antes": false
-    }
-   ]
   }
  ],
  "fondeados": [
@@ -511,19 +492,31 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
+   "mmsi": "701006245",
+   "nombre": "SAN JOSE V",
    "bandera": "AR",
    "tipo": "carga",
-   "eslora": 60.0,
+   "eslora": 139.0,
+   "fluvial": true,
+   "calado": 2.5,
+   "destino": "KM 238",
+   "desde": "2026-12-16T01:20:54Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "755042000",
+   "nombre": "RE ASUNCION",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 106.0,
    "fluvial": true,
    "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-16T00:50:50Z",
+   "destino": "TRES FRONTERAS",
+   "desde": "2026-12-16T01:20:54Z",
    "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
