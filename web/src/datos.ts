@@ -2,6 +2,7 @@
  * Carga de datos. La web lee los archivos que el recolector commitea en el repo, servidos por
  * raw.githubusercontent.com (que permite CORS). En desarrollo, Vite sirve ../data en /data/.
  */
+import { leerEscalas, type Escala, type Indice } from './escalas'
 import type { Ahora } from './puerto'
 import { leerSerie, type Medicion, type Pronostico } from './rio'
 
@@ -36,6 +37,16 @@ export async function cargarTerminales(): Promise<{ type: 'FeatureCollection'; f
     type: 'FeatureCollection'
     features: unknown[]
   }
+}
+
+/** Índice de las escalas publicadas: qué meses hay y desde cuándo hay datos (cambia cada 10 min). */
+export async function cargarIndiceEscalas(): Promise<Indice> {
+  return (await (await bajar('escalas/indice.json', 300_000)).json()) as Indice
+}
+
+/** Escalas de un mes ("AAAA-MM"). */
+export async function cargarEscalas(mes: string): Promise<Escala[]> {
+  return leerEscalas(await (await bajar(`escalas/${mes}.csv`, 300_000)).text())
 }
 
 /** Estado actual del puerto: cambia cada 10 min, así que se pide con otra marca cada 5. */

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta
+      name="description"
+      content="Qué buques de ultramar pasaron por los puertos del Gran Rosario en el último mes: cuánto esperaron, cuánto estuvieron en el muelle y con qué calado salieron."
+    />
+    <title>Río Rosario · Buques del último mes</title>
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      // Tema antes del primer pintado, para que no haya un destello claro (la lógica completa está en theme.ts).
+      try {
+        const t = localStorage.getItem('tema')
+        document.documentElement.dataset.theme =
+          t === 'light' || t === 'dark'
+            ? t
+            : matchMedia('(prefers-color-scheme: dark)').matches
+              ? 'dark'
+              : 'light'
+      } catch {}
+    </script>
+  </head>
+  <body class="cargando">
+    <header class="barra">
+      <div class="marca">
+        <h1>Río Rosario</h1>
+        <p>El Paraná frente a Rosario</p>
+      </div>
+      <nav class="paginas" aria-label="Páginas">
+        <a href="./ahora.html">Ahora</a>
+        <a href="./buques.html" aria-current="page">Buques</a>
+        <a href="./">El río</a>
+      </nav>
+      <button id="tema" class="tema" aria-label="Cambiar tema"></button>
+    </header>
+
+    <main>
+      <section class="hoy" aria-labelledby="titulo-hoy">
+        <h2 id="titulo-hoy">Buques de los últimos 30 días</h2>
+        <p class="cifra" id="cargaron">—</p>
+        <p class="fecha" id="cargaron-detalle">Cargando datos…</p>
+        <p class="contexto" id="desde">&nbsp;</p>
+      </section>
+
+      <section class="datos datos-3" aria-label="Datos clave">
+        <div class="dato">
+          <h3>Escalas</h3>
+          <p class="valor" id="escalas">—</p>
+          <p class="detalle">Buques de ultramar que pasaron por la zona</p>
+        </div>
+        <div class="dato">
+          <h3>Zarparon</h3>
+          <p class="valor" id="zarparon">—</p>
+          <p class="detalle">Después de atracar o esperar</p>
+        </div>
+        <div class="dato">
+          <h3>Fluviales</h3>
+          <p class="valor" id="fluviales">—</p>
+          <p class="detalle">Escalas de empujadores y barcazas, aparte</p>
+        </div>
+      </section>
+
+      <section class="tarjeta despues" aria-labelledby="titulo-terminales">
+        <h2 id="titulo-terminales">Por terminal</h2>
+        <p class="nota" id="nota-terminales">
+          De norte a sur. Espera y horas en el muelle son la mediana (el caso del medio); el calado al salir,
+          el promedio. Entre paréntesis, con cuántos buques se calcula.
+        </p>
+        <div class="tabla-ancha">
+          <table class="tabla-datos">
+            <thead>
+              <tr>
+                <th scope="col">Terminal</th>
+                <th scope="col">Atracaron</th>
+                <th scope="col">Espera fondeado</th>
+                <th scope="col">En el muelle</th>
+                <th scope="col">Calado al salir</th>
+              </tr>
+            </thead>
+            <tbody id="terminales"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="tarjeta despues" aria-labelledby="titulo-zarpadas">
+        <h2 id="titulo-zarpadas">Últimas zarpadas</h2>
+        <p class="nota">
+          Buques que atracaron y ya se fueron, el más reciente primero. "Ya estaba": había llegado antes de
+          que empezara la recolección, así que las horas en el muelle son un mínimo. El calado lo carga la
+          tripulación: si no cambia, puede que no lo hayan actualizado.
+        </p>
+        <div class="tabla-ancha">
+          <table class="tabla-datos">
+            <thead>
+              <tr>
+                <th scope="col">Buque</th>
+                <th scope="col">Terminal</th>
+                <th scope="col">Llegó</th>
+                <th scope="col">Zarpó</th>
+                <th scope="col">En el muelle</th>
+                <th scope="col">Calado</th>
+              </tr>
+            </thead>
+            <tbody id="zarpadas"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="tarjeta despues" aria-labelledby="titulo-como">
+        <h2 id="titulo-como">Cómo se arma</h2>
+        <p class="nota">
+          Cada 10 minutos se toma una foto de los buques que transmiten AIS en la zona, de Timbúes a Villa
+          Constitución. Con esas fotos se arma la <strong>escala</strong> de cada buque: cuándo llegó, cuánto
+          esperó fondeado, en qué terminal atracó, cuántas horas estuvo y cuándo zarpó. Solo buques de carga y
+          tanqueros con número IMO (los de ultramar); los fluviales van aparte. Si un buque ya estaba cuando
+          empezó la recolección, no se sabe cuándo llegó ni cuánto esperó. Los datos vienen de redes
+          voluntarias de receptores: puede faltar algún buque o algún tramo.
+        </p>
+        <p class="nota">
+          Los datos son abiertos:
+          <a id="descarga" href="https://github.com/Julianmmz/rio-rosario/tree/main/data/escalas"
+            >una tabla por mes en CSV</a
+          >, sin posiciones.
+        </p>
+      </section>
+    </main>
+
+    <footer class="creditos despues">
+      Proyecto independiente ·
+      <a href="https://github.com/Julianmmz/rio-rosario">Código y datos</a> · Buques:
+      <a href="https://openwaters.io/ais/">Open Waters AIS</a>, con datos de
+      <a href="https://www.aishub.net">AISHub</a> y otras redes · Terminales: ©
+      <a href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</a>. No usar para
+      navegar.
+    </footer>
+    <script type="module" src="/src/buques.ts"></script>
+  </body>
+</html>

@@ -29,6 +29,7 @@ export default defineConfig({
       input: {
         rio: resolve(__dirname, 'index.html'),
         ahora: resolve(__dirname, 'ahora.html'),
+        buques: resolve(__dirname, 'buques.html'),
       },
     },
   },

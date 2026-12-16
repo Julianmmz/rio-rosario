@@ -23,7 +23,7 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
 - `Julianmmz/rio-rosario-datos` (**privado**): posiciones crudas de buques. Es privado por la
   licencia de AISHub (ver más abajo). Lo escribe el workflow con el secret `DATOS_TOKEN`.
 
-## Arquitectura actual (v0.4: recolección, escalas, páginas "El río" y "Ahora")
+## Arquitectura actual (v0.5: recolección, escalas, páginas "El río", "Ahora" y "Buques")
 
 - Python 3.12+, `uv`, `ruff` (format + check), `pytest`. Los recolectores usan **solo la
   biblioteca estándar**: el workflow no instala nada.
@@ -102,7 +102,8 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
   llegada en hora argentina; momentos en UTC; `si`/`no`. **Sin coordenadas** (test). Se
   recalculan los últimos 62 días en cada corrida; un mes se reescribe solo si entra entero
   en esa ventana (los anteriores quedan como se publicaron). Lo corre `recolectar-buques.yml`
-  y va en el mismo commit que `ahora.json`.
+  y va en el mismo commit que `ahora.json`. `indice.json`: meses publicados, `datos_desde`
+  (primera captura) y `actualizado`, para que la página sepa qué CSV pedir.
 - `src/rio_rosario/ahora.py`: `data/ahora.json` (repo público, ~10 KB) con el estado
   actual: buques de carga atracados por terminal (de norte a sur), fondeados, cuántos
   navegan, la última altura del río y `actualizado`. Por buque: nombre, bandera, tipo,
@@ -132,8 +133,8 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
     bajas en gris punteado con el texto arriba a la izquierda (con halo, dibujado al final).
     Tooltip con cruz que sigue al mouse, al toque (pointerdown) y al teclado (flechas,
     RePág/AvPág, Escape). Meses del eje raleados según el ancho (`pasoDeMeses`).
-  - Dos páginas (Vite multipágina, `build.rollupOptions.input`): `index.html` (El río) y
-    `ahora.html` (Ahora), con un menú en la barra que en el celular pasa a una segunda fila.
+  - Tres páginas (Vite multipágina, `build.rollupOptions.input`): `index.html` (El río),
+    `ahora.html` (Ahora) y `buques.html` (Buques), con un menú en la barra que en el celular pasa a una segunda fila.
   - `src/mapa.ts`: mapa en vivo de "Ahora" (MapLibre v6 + OpenFreeMap positron/dark, como Mi
     Bici). Los buques son los **tiles de Open Waters** (`ais.openwaters.io/v1/vessels/tiles.json`,
     CORS abierto, 600 tiles/min por visitante): los pide el navegador de cada visitante, así que
@@ -170,6 +171,17 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
     pide con una marca que cambia cada 5 min. Cifras, listas y etiquetas del mapa son de
     ultramar; los fluviales van en su tarjeta (`separarFluviales`; sin la marca, ultramar). Las secciones que dependen de los datos
     (`.despues`) quedan con `visibility: hidden` mientras carga: así no se ve moverse nada.
+  - Página "Buques" (`buques.html`, `src/escalas.ts` con la lógica y tests, `src/buques.ts`):
+    escalas de ultramar de los últimos 30 días. Cifra grande de los que atracaron, tarjetas
+    de escalas, zarpadas (sin los que pasaron de largo) y fluviales; tabla por terminal de
+    norte a sur (atracaron; mediana de espera fondeado, solo si se vio la llegada y para la
+    primera terminal; mediana de horas en el muelle, solo escalas vistas enteras y con una
+    terminal; promedio del calado al salir, para la última terminal). Con menos de 3 casos
+    dice "pocos datos (n)": toda cifra lleva cuántos buques la sostienen. Tabla de últimas
+    zarpadas ("ya estaba" si llegó antes de la recolección: las horas son un mínimo). Aviso
+    mientras haya menos de 30 días de datos. Las tablas se desplazan de costado adentro de su
+    tarjeta en el celular (`main` tiene `grid-template-columns: minmax(0, 1fr)`: sin eso, una
+    tabla ancha estiraba toda la página). Paso 2 (pendiente): banderas y destinos.
   - Página "El río": dato del día grande, cuatro tarjetas (pronóstico, habitual, distancia a la
     alerta y a aguas bajas), gráfico, tabla de los últimos 30 días en un `<details>` y
     los 10 primeros de cada ranking (con una frase de cuándo fue la última vez o el
@@ -270,7 +282,9 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
 2. ~~Contornos de terminales~~ (hecho el 14/12/2026). Detección de escalas: lógica y
    tests hechos el 14/12/2026, validada contra los recorridos de Open Waters el 16/12/2026
    (ver arriba). Publicación de `data/escalas/` desde el 16/12/2026, con los fluviales
-   marcados. Siguiente: página "Buques" (espera por terminal, banderas, destinos).
+   marcados. Página "Buques": paso 1 (resumen, tabla por terminal, últimas zarpadas) hecho
+   el 16/12/2026; paso 2: banderas (barras, 8 + otras) y destinos por país al zarpar (código
+   de puerto tipo "BR RIG"; los ilegibles aparte).
 3. ~~Página "El río"~~: estado actual, gráfico del año y ranking de crecidas y bajantes,
    hecho y probado por Julián en su compu y el celular el 14/12/2026.
 4. ~~Página "Ahora"~~: listas, mapa en vivo y ficha del buque con recorrido y fotos,
