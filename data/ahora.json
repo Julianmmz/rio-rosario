@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T09:10:56Z",
+ "actualizado": "2026-12-16T09:20:53Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -182,6 +182,25 @@
      "destino": "SAN LORENZO",
      "desde": "2026-12-14T00:59:23Z",
      "desde_antes": true
+    }
+   ]
+  },
+  {
+   "id": "molinos-agro-fray-luis-beltran",
+   "nombre": "Molinos Agro",
+   "localidad": "Fray Luis Beltran",
+   "buques": [
+    {
+     "mmsi": "538011546",
+     "nombre": "ORIONIS",
+     "bandera": "MH",
+     "tipo": "tanquero",
+     "eslora": 141.0,
+     "fluvial": false,
+     "calado": 8.2,
+     "destino": "AR SLO",
+     "desde": "2026-12-16T08:50:53Z",
+     "desde_antes": false
     }
    ]
   },
@@ -545,7 +564,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-15",
   "altura": 4.85
