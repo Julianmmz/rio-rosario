@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T02:10:49Z",
+ "actualizado": "2026-12-16T02:20:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -331,18 +331,6 @@
    "desde_antes": true
   },
   {
-   "mmsi": "755056000",
-   "nombre": "RE KYRIOS",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 397.0,
-   "fluvial": true,
-   "calado": 2.9,
-   "destino": "ASUNCION",
-   "desde": "2026-12-14T03:40:55Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "209485000",
    "nombre": "MEGALOHARI",
    "bandera": "CY",
@@ -352,18 +340,6 @@
    "calado": 7.0,
    "destino": "AR ROS",
    "desde": "2026-12-14T04:31:12Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "256654000",
-   "nombre": "SANTA VENERA",
-   "bandera": "MT",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 6.4,
-   "destino": "ARROS",
-   "desde": "2026-12-14T05:20:56Z",
    "desde_antes": false
   },
   {
@@ -463,18 +439,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "636025361",
-   "nombre": "MSC RUTH F",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 159.0,
-   "fluvial": false,
-   "calado": 8.3,
-   "destino": "ARROS",
-   "desde": "2026-12-15T22:01:26Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "563284800",
    "nombre": "CHICAGO HARMONY",
    "bandera": "SG",
@@ -533,9 +497,21 @@
    "destino": "KM 238",
    "desde": "2026-12-16T01:20:54Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "755042000",
+   "nombre": "RE ASUNCION",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 106.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "TRES FRONTERAS",
+   "desde": "2026-12-16T01:20:54Z",
+   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
