@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T04:31:10Z",
+ "actualizado": "2026-12-16T04:40:50Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -312,18 +312,6 @@
    "desde_antes": true
   },
   {
-   "mmsi": "755056000",
-   "nombre": "RE KYRIOS",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 397.0,
-   "fluvial": true,
-   "calado": 2.9,
-   "destino": "ASUNCION",
-   "desde": "2026-12-14T03:40:55Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "209485000",
    "nombre": "MEGALOHARI",
    "bandera": "CY",
@@ -468,6 +456,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755042000",
+   "nombre": "RE ASUNCION",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 106.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "TRES FRONTERAS",
+   "desde": "2026-12-16T01:20:54Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "477035500",
    "nombre": "TCLC QUANZHOU",
    "bandera": "HK",
@@ -502,9 +502,21 @@
    "destino": "KM 238",
    "desde": "2026-12-16T03:10:53Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "fluvial": true,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-16T04:01:30Z",
+   "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
