@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T13:10:52Z",
+ "actualizado": "2026-12-16T13:20:54Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -128,7 +128,7 @@
      "tipo": "tanquero",
      "eslora": 144.0,
      "fluvial": false,
-     "calado": 5.4,
+     "calado": 5.6,
      "destino": "DOCK SUD",
      "desde": "2026-12-14T00:59:23Z",
      "desde_antes": true
@@ -425,6 +425,18 @@
    "calado": null,
    "destino": "",
    "desde": "2026-12-16T12:20:51Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701006242",
+   "nombre": "JILGUERO 1",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 60.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "SAN NICOLASS",
+   "desde": "2026-12-16T12:40:56Z",
    "desde_antes": false
   }
  ],
