@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T12:20:51Z",
+ "actualizado": "2026-12-16T12:31:12Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -71,28 +71,9 @@
      "tipo": "carga",
      "eslora": 199.0,
      "fluvial": false,
-     "calado": 10.6,
+     "calado": 10.5,
      "destino": "BAHIA BLANCA",
      "desde": "2026-12-14T08:01:26Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "oil-combustibles-puerto-general-san-martin",
-   "nombre": "Oil Combustibles",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "701138000",
-     "nombre": "POLARIS",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 128.0,
-     "fluvial": false,
-     "calado": 5.7,
-     "destino": "PGSM . PAMPA ENERGIA",
-     "desde": "2026-12-14T13:20:55Z",
      "desde_antes": false
     }
    ]
@@ -167,7 +148,7 @@
      "eslora": 144.0,
      "fluvial": false,
      "calado": 8.2,
-     "destino": "SAN LORENZO",
+     "destino": "DOCK SUD",
      "desde": "2026-12-14T00:59:23Z",
      "desde_antes": true
     }
