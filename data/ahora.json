@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T07:01:31Z",
+ "actualizado": "2026-12-16T07:10:51Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -48,25 +48,6 @@
      "calado": 6.2,
      "destino": "AR SLO",
      "desde": "2026-12-15T21:50:50Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "minera-alumbrera-ltda-timbues",
-   "nombre": "Minera Alumbrera Ltda.",
-   "localidad": "Timbúes",
-   "buques": [
-    {
-     "mmsi": "538010252",
-     "nombre": "SARUSCRANE",
-     "bandera": "MH",
-     "tipo": "tanquero",
-     "eslora": 146.0,
-     "fluvial": false,
-     "calado": 6.0,
-     "destino": "ARSLO",
-     "desde": "2026-12-15T06:40:50Z",
      "desde_antes": false
     }
    ]
@@ -312,18 +293,6 @@
    "desde_antes": true
   },
   {
-   "mmsi": "755056000",
-   "nombre": "RE KYRIOS",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 397.0,
-   "fluvial": true,
-   "calado": 2.9,
-   "destino": "ASUNCION",
-   "desde": "2026-12-14T03:40:55Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "209485000",
    "nombre": "MEGALOHARI",
    "bandera": "CY",
@@ -540,7 +509,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-15",
   "altura": 4.85
