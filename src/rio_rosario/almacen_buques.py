@@ -7,7 +7,9 @@ Formato, el mismo criterio que Mi Bici Pronóstico:
   cuando un buque cambia (`evento=dato`) o deja de reportar (`evento=sale`). Así cada día
   se reconstruye con su propio archivo.
 - `capturas/AAAA/MM/AAAA-MM-DD.csv`: una fila por consulta exitosa, para distinguir
-  "no había buques" de "no se pudo consultar".
+  "no había buques" de "no se pudo consultar". Desde el 16/12/2026 también cuántos buques
+  llegaron por cada red (`aishub`, `aisstream`, `otras`): para medir cuánto se pierde cuando
+  aisstream cierre (31/12/2026).
 - `registro.csv`: datos fijos de cada buque (MMSI, nombre, bandera, eslora…). Solo se
   reescribe si aparece un buque nuevo o cambia un dato fijo.
 - `estado.json`: último estado conocido, para saber qué cambió.
@@ -26,7 +28,8 @@ from .buques import CAMPOS_FIJOS, CAMPOS_MOVILES
 ARGENTINA = timezone(timedelta(hours=-3), "ART")
 
 COLUMNAS_DIA = ["ts", "evento", "mmsi", *CAMPOS_MOVILES]
-COLUMNAS_CAPTURA = ["ts", "buques", "filas"]
+COLUMNAS_CAPTURA = ["ts", "buques", "filas", "aishub", "aisstream", "otras"]
+REDES = ("aishub", "aisstream")
 COLUMNAS_REGISTRO = [*CAMPOS_FIJOS, "primera_vez"]
 
 
@@ -104,6 +107,10 @@ def actualizar_registro(
 def _agregar_csv(ruta: Path, columnas: list[str], filas: list[dict[str, Any]]) -> None:
     ruta.parent.mkdir(parents=True, exist_ok=True)
     nuevo = not ruta.exists()
+    if not nuevo:
+        # Un archivo empezado con columnas viejas sigue con las suyas (las nuevas, al otro día).
+        with ruta.open(newline="") as f:
+            columnas = next(csv.reader(f), columnas)
     with ruta.open("a", newline="") as f:
         escritor = csv.DictWriter(f, fieldnames=columnas, extrasaction="ignore")
         if nuevo:
@@ -126,6 +133,14 @@ def guardar_registro(ruta: Path, registro: dict[str, dict[str, Any]]) -> None:
             escritor.writerow(registro[clave])
 
 
+def por_red(buques: list[dict[str, Any]]) -> dict[str, int]:
+    """Cuántos buques llegaron por cada red (el `source` de Open Waters)."""
+    cuenta = {red: 0 for red in (*REDES, "otras")}
+    for b in buques:
+        cuenta[b.get("source") if b.get("source") in REDES else "otras"] += 1
+    return cuenta
+
+
 def guardar_observacion(carpeta: Path, buques: list[dict[str, Any]], momento: datetime) -> int:
     """Guarda una consulta a Open Waters. Devuelve cuántas filas agregó al archivo del día."""
     carpeta.mkdir(parents=True, exist_ok=True)
@@ -141,7 +156,7 @@ def guardar_observacion(carpeta: Path, buques: list[dict[str, Any]], momento: da
     _agregar_csv(
         archivo_del_dia(carpeta, "capturas", momento),
         COLUMNAS_CAPTURA,
-        [{"ts": ts, "buques": len(buques), "filas": len(filas)}],
+        [{"ts": ts, "buques": len(buques), "filas": len(filas), **por_red(buques)}],
     )
 
     ruta_registro = carpeta / "registro.csv"

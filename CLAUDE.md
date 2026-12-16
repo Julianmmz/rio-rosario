@@ -37,6 +37,9 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
     redondeada a ~10 m, velocidad, estado, calado, destino) y `sale` cuando un buque deja
     de reportar (más de 30 min sin datos, por `max_age`).
   - `capturas/…`: una fila por consulta exitosa (para distinguir "sin buques" de "sin datos").
+    Desde el 16/12/2026, también cuántos buques llegaron por `aishub`, `aisstream` y `otras`
+    (el `source` del último reporte de cada uno), para comparar antes y después del cierre de
+    aisstream. Un archivo empezado con las 3 columnas viejas las mantiene hasta el otro día.
   - `registro.csv`: datos fijos por MMSI; un vacío no pisa un dato conocido.
   - `estado.json`: última firma de cada buque.
 - `src/rio_rosario/ina.py` + `almacen_rio.py` + `recolectar_rio.py`: alturas y pronóstico.
@@ -285,7 +288,10 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
 
 1. ~~Puesta en marcha~~: repo público, tokens y cron-job.org configurados el 14/12/2026.
    Primera recolección de buques exitosa ese día (48 buques). Falta anotar el vencimiento
-   del token de cron-job.org y confirmar la primera corrida diaria del río.
+   del token de cron-job.org. **El río no lo está disparando cron-job.org** (al 16/12 no hubo
+   ningún `workflow_dispatch` del río; buques sí, cada 10 min): la única corrida diaria fue
+   del cron de GitHub, el 15/12 a las 11:24 UTC (programado 14:17). Que Julián revise la
+   tarea del río en cron-job.org (historial, URL, horario).
 2. ~~Contornos de terminales~~ (hecho el 14/12/2026). Detección de escalas: lógica y
    tests hechos el 14/12/2026, validada contra los recorridos de Open Waters el 16/12/2026
    (ver arriba). Publicación de `data/escalas/` desde el 16/12/2026, con los fluviales
@@ -296,7 +302,12 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
 4. ~~Página "Ahora"~~: listas, mapa en vivo y ficha del buque con recorrido y fotos,
    probados por Julián el 16/12/2026. Fluviales aparte (16/12/2026, a probar). Los recorridos también sirven para validar las escalas sin esperar más días
    (el del ANDREAS PETRAKIS muestra Durban → Rosario → zarpada con calado 6,8 → 10,5 m).
-5. En enero: medir la cobertura sin aisstream y verificar el uso de tiles de Open Waters.
+5. En enero: medir la cobertura sin aisstream (columnas por red de `capturas/`) y verificar
+   el uso de tiles de Open Waters. Medido el 16/12/2026: ningún buque se vio **solo** por
+   aisstream (los 57 de ultramar, 48 de otros tipos y 21 fluviales aparecieron también por
+   AISHub), pero el 43 % de las filas guardadas vino por aisstream; en una captura, 17 de 63
+   buques. Lo esperable: los mismos buques, con más huecos. Habrá que ver si las escalas se
+   parten más (los ajustes de reaparición del 16/12 ayudan).
 6. Con meses de datos: análisis río/calado.
 
 ## Comandos

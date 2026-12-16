@@ -100,4 +100,38 @@ def test_guardar_observacion_de_punta_a_punta(tmp_path):
 def test_consulta_sin_buques_queda_registrada(tmp_path):
     assert guardar_observacion(tmp_path, [], T1) == 0
     capturas = leer(tmp_path / "capturas" / "2026" / "12" / "2026-12-14.csv")
-    assert capturas == [{"ts": "2026-12-14T12:00:00Z", "buques": "0", "filas": "0"}]
+    assert capturas == [
+        {
+            "ts": "2026-12-14T12:00:00Z",
+            "buques": "0",
+            "filas": "0",
+            "aishub": "0",
+            "aisstream": "0",
+            "otras": "0",
+        }
+    ]
+
+
+def test_captura_cuenta_buques_por_red(tmp_path):
+    buques = [
+        buque(1),
+        buque(2, source="aisstream"),
+        buque(3, source="aisstream"),
+        buque(4, source=""),
+    ]
+    guardar_observacion(tmp_path, buques, T1)
+    (c,) = leer(tmp_path / "capturas" / "2026" / "12" / "2026-12-14.csv")
+    assert (c["buques"], c["aishub"], c["aisstream"], c["otras"]) == ("4", "1", "2", "1")
+
+
+def test_archivo_de_capturas_con_columnas_viejas_las_mantiene(tmp_path):
+    # El día del cambio, el archivo ya empezado sigue con sus 3 columnas.
+    ruta = tmp_path / "capturas" / "2026" / "12" / "2026-12-14.csv"
+    ruta.parent.mkdir(parents=True)
+    ruta.write_text("ts,buques,filas\n2026-12-14T11:50:00Z,5,5\n")
+    guardar_observacion(tmp_path, [buque(1)], T1)
+    assert ruta.read_text().splitlines() == [
+        "ts,buques,filas",
+        "2026-12-14T11:50:00Z,5,5",
+        "2026-12-14T12:00:00Z,1,1",
+    ]
