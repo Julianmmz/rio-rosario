@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T04:40:50Z",
+ "actualizado": "2026-12-16T04:50:51Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -310,6 +310,18 @@
    "destino": "AR BUE",
    "desde": "2026-12-14T00:59:23Z",
    "desde_antes": true
+  },
+  {
+   "mmsi": "755056000",
+   "nombre": "RE KYRIOS",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 397.0,
+   "fluvial": true,
+   "calado": 2.9,
+   "destino": "ASUNCION",
+   "desde": "2026-12-14T03:40:55Z",
+   "desde_antes": false
   },
   {
    "mmsi": "209485000",
