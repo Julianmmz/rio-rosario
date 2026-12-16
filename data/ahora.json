@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T07:20:50Z",
+ "actualizado": "2026-12-16T07:31:09Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -449,18 +449,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "636025361",
-   "nombre": "MSC RUTH F",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 159.0,
-   "fluvial": false,
-   "calado": 8.3,
-   "destino": "ARROS",
-   "desde": "2026-12-16T02:50:52Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701006245",
    "nombre": "SAN JOSE V",
    "bandera": "AR",
@@ -485,18 +473,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "538012496",
-   "nombre": "WHITBY",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 6.0,
-   "destino": "AR ROS",
-   "desde": "2026-12-16T05:40:52Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701001056",
    "nombre": "ENRICO H",
    "bandera": "AR",
@@ -507,9 +483,21 @@
    "destino": "BG SAN LORENZO",
    "desde": "2026-12-16T05:50:50Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "256654000",
+   "nombre": "SANTA VENERA",
+   "bandera": "MT",
+   "tipo": "carga",
+   "eslora": 180.0,
+   "fluvial": false,
+   "calado": 6.4,
+   "destino": "ARROS",
+   "desde": "2026-12-16T06:50:51Z",
+   "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-15",
   "altura": 4.85
