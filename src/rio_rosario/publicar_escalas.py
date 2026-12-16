@@ -9,6 +9,9 @@ como se publicaron (una escala de más de un mes que sigue abierta queda con su 
 estado publicado: es muy raro). El mes es el de la llegada, en hora argentina; los momentos
 van en UTC.
 
+`indice.json` dice qué meses hay (para que la página sepa qué pedir), desde cuándo hay
+datos y la última captura.
+
 Lo corre el workflow de buques después de cada observación. Solo biblioteca estándar.
 
 Uso: PYTHONPATH=src python -m rio_rosario.publicar_escalas --carpeta privado --salida data/escalas
@@ -133,6 +136,15 @@ def meses_completos(ventana: datetime, primera: datetime, ultima: datetime) -> s
     return meses
 
 
+def indice(salida: Path, primera: datetime, ultima: datetime) -> dict[str, Any]:
+    """Meses publicados (los CSV que hay en `salida`) y el rango de los datos."""
+    return {
+        "meses": sorted(a.stem for a in salida.glob("????-??.csv")),
+        "datos_desde": iso_utc(primera),
+        "actualizado": iso_utc(ultima),
+    }
+
+
 def calcular(carpeta: Path, terminales: dict[str, Any], dias: int = DIAS) -> dict[str, str]:
     todas = leer_capturas(carpeta)
     if not todas:
@@ -154,11 +166,17 @@ def main() -> None:
     args = parser.parse_args()
 
     terminales = json.loads(args.terminales.read_text(encoding="utf-8"))
+    capturas = leer_capturas(args.carpeta)
+    if not capturas:
+        raise SystemExit("no hay capturas")
     textos = calcular(args.carpeta, terminales)
     args.salida.mkdir(parents=True, exist_ok=True)
     for mes, texto in sorted(textos.items()):
         (args.salida / f"{mes}.csv").write_text(texto, encoding="utf-8")
         print(f"{mes}: {texto.count(chr(10)) - 1} escalas")
+    datos = indice(args.salida, capturas[0], capturas[-1])
+    texto = json.dumps(datos, ensure_ascii=False, indent=1) + "\n"
+    (args.salida / "indice.json").write_text(texto, encoding="utf-8")
 
 
 if __name__ == "__main__":

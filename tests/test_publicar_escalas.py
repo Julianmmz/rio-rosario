@@ -5,7 +5,7 @@ from datetime import UTC, datetime
 from test_escalas import FONDEADERO, MUELLE, RIO_ABAJO, TERMINALES, dato, m, sale
 
 from rio_rosario.escalas import armar_escalas, es_fluvial
-from rio_rosario.publicar_escalas import COLUMNAS, meses_completos, por_mes
+from rio_rosario.publicar_escalas import COLUMNAS, indice, meses_completos, por_mes
 
 REGISTRO = {
     "1": {"name": "UNO", "imo": "9000001", "flag": "PA", "type": "70", "length": "199"},
@@ -93,3 +93,13 @@ def test_meses_completos():
     assert meses_completos(d(14), d(14), d(16, 2, 2027)) == {"2026-12", "2027-01", "2027-02"}
     # La ventana corta un mes (empieza el 17/12, hay datos desde antes): ese mes no.
     assert meses_completos(d(17), d(14), d(16, 2, 2027)) == {"2027-01", "2027-02"}
+
+
+def test_indice(tmp_path):
+    for nombre in ("2026-12.csv", "2027-01.csv", "otro.txt"):
+        (tmp_path / nombre).write_text("x")
+    assert indice(tmp_path, m(0), m(60)) == {
+        "meses": ["2026-12", "2027-01"],
+        "datos_desde": "2026-12-14T12:00:00Z",
+        "actualizado": "2026-12-14T13:00:00Z",
+    }
