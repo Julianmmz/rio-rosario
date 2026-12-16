@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T06:40:58Z",
+ "actualizado": "2026-12-16T06:50:51Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -501,6 +501,18 @@
    "calado": 2.5,
    "destino": "KM 238",
    "desde": "2026-12-16T03:10:53Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "fluvial": true,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-16T04:01:30Z",
    "desde_antes": false
   },
   {
