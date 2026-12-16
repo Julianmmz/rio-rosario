@@ -607,8 +607,134 @@ a {
 
 .buque-nombre {
   display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font: inherit;
   font-size: 15px;
   font-weight: 600;
+  text-align: left;
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.buque-nombre:hover {
+  text-decoration-color: currentColor;
+}
+
+/* Botón secundario (cartel del mapa, ficha). */
+.boton {
+  padding: 5px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.boton:hover {
+  border-color: var(--muted);
+}
+
+.cartel .boton {
+  margin-top: 8px;
+}
+
+/* Ficha del buque, debajo del mapa. */
+.ficha {
+  margin-top: 12px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.ficha-cabeza {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ficha-cabeza h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.ficha h4 {
+  margin: 14px 0 4px;
+  font-size: 14px;
+}
+
+.ficha-cuerpo {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 16px;
+  margin-top: 6px;
+}
+
+.ficha-cuerpo.sin-foto {
+  grid-template-columns: 1fr;
+}
+
+.ficha-foto {
+  margin: 12px 0 0;
+}
+
+.ficha-foto img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+  background: var(--bg);
+}
+
+.ficha-foto figcaption {
+  margin-top: 4px;
+}
+
+.ficha-datos {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 2px 14px;
+  margin: 0;
+  font-size: 14px;
+}
+
+.ficha-datos dt {
+  color: var(--muted);
+}
+
+.ficha-datos dd {
+  margin: 0;
+}
+
+.ficha-resumen {
+  margin: 0 0 6px;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.ficha-botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.clave-salto {
+  height: 0;
+  border-top: 2px dashed var(--muted);
+  vertical-align: middle;
+}
+
+.nota.error {
+  color: var(--error, #c0392b);
 }
 
 .buque-detalle {
@@ -680,6 +806,10 @@ a {
 
   .datos-3 .dato:last-child {
     grid-column: span 2;
+  }
+
+  .ficha-cuerpo {
+    grid-template-columns: 1fr;
   }
 
   .buque {

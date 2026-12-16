@@ -18,6 +18,7 @@ import {
 } from 'maplibre-gl'
 // MapLibre busca su worker al lado de su propio archivo; al empaquetar con Vite hay que decirle dónde quedó.
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url'
+import { cortarRecorrido, type Recorrido } from './ficha'
 import {
   VEL_QUIETO,
   ZONA,
@@ -41,10 +42,28 @@ interface Estado {
   terminales: { type: 'FeatureCollection'; features: unknown[] } | null
   lista: TerminalGeo[]
   ahora: Ahora | null
+  recorrido: Recorrido | null
 }
 
-const estado: Estado = { terminales: null, lista: [], ahora: null }
+const estado: Estado = { terminales: null, lista: [], ahora: null, recorrido: null }
 let mapa: MapLibre | null = null
+let pedirFicha: (mmsi: string, nombre: string) => void = () => {}
+
+/** Qué hacer al tocar "Ver ficha" en el cartel (lo define la página, para no importar en círculo). */
+export function alPedirFicha(fn: (mmsi: string, nombre: string) => void) {
+  pedirFicha = fn
+}
+
+function datosRecorrido(r: Recorrido | null) {
+  const { tramos, saltos } = r ? cortarRecorrido(r) : { tramos: [], saltos: [] }
+  const multi = (lineas: number[][][]) => ({
+    type: 'FeatureCollection',
+    features: lineas.length
+      ? [{ type: 'Feature', properties: {}, geometry: { type: 'MultiLineString', coordinates: lineas } }]
+      : [],
+  })
+  return { tramos: multi(tramos), saltos: multi(saltos) }
+}
 
 const color = (variable: string) =>
   getComputedStyle(document.documentElement).getPropertyValue(variable).trim()
@@ -92,6 +111,24 @@ function agregarCapas(m: MapLibre) {
     })
   }
   m.addSource('ocupadas', { type: 'geojson', data: etiquetasTerminales(estado.lista, estado.ahora) as never })
+
+  // El recorrido del buque de la ficha va debajo de los buques.
+  const r = datosRecorrido(estado.recorrido)
+  m.addSource('recorrido', { type: 'geojson', data: r.tramos as never })
+  m.addSource('recorrido-saltos', { type: 'geojson', data: r.saltos as never })
+  m.addLayer({
+    id: 'recorrido-saltos',
+    type: 'line',
+    source: 'recorrido-saltos',
+    paint: { 'line-color': otro, 'line-width': 1.5, 'line-dasharray': [2, 3] },
+  })
+  m.addLayer({
+    id: 'recorrido',
+    type: 'line',
+    source: 'recorrido',
+    layout: { 'line-join': 'round', 'line-cap': 'round' },
+    paint: { 'line-color': serie, 'line-width': 3 },
+  })
 
   m.addSource('buques', {
     type: 'vector',
@@ -160,7 +197,20 @@ function mostrarCartel(m: MapLibre, e: MapLayerMouseEvent) {
     p.textContent = linea
     div.append(p)
   }
-  new Popup({ closeButton: true, maxWidth: '260px' }).setLngLat(e.lngLat).setDOMContent(div).addTo(m)
+  const props = f.properties as PropsTile
+  const popup = new Popup({ closeButton: true, maxWidth: '260px' }).setLngLat(e.lngLat).setDOMContent(div)
+  if (props.mmsi) {
+    const boton = document.createElement('button')
+    boton.type = 'button'
+    boton.className = 'boton'
+    boton.textContent = 'Ver ficha y recorrido'
+    boton.addEventListener('click', () => {
+      popup.remove()
+      pedirFicha(String(props.mmsi), props.name ?? '')
+    })
+    div.append(boton)
+  }
+  popup.addTo(m)
 }
 
 export function iniciarMapa(contenedor: HTMLElement, tema: Theme) {
@@ -225,4 +275,22 @@ export function mostrarTerminales(
     )
   }
   ;(m.getSource('ocupadas') as GeoJSONSource).setData(etiquetasTerminales(estado.lista, ahora) as never)
+}
+
+/** Dibuja el recorrido de la ficha (o lo borra con null). */
+export function mostrarRecorrido(r: Recorrido | null) {
+  estado.recorrido = r
+  const m = mapa
+  if (!m || !m.getSource('recorrido')) return // lo agrega 'style.load'
+  const d = datosRecorrido(r)
+  ;(m.getSource('recorrido') as GeoJSONSource).setData(d.tramos as never)
+  ;(m.getSource('recorrido-saltos') as GeoJSONSource).setData(d.saltos as never)
+}
+
+export function encuadrar(caja: [[number, number], [number, number]]) {
+  mapa?.fitBounds(caja, { padding: 40, maxZoom: 12, duration: 800 })
+}
+
+export function volverAZona() {
+  mapa?.fitBounds(ZONA as [[number, number], [number, number]], { padding: 10, duration: 800 })
 }

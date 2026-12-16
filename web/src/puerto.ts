@@ -167,6 +167,12 @@ export function categoriaAIS(tipo: number | undefined): string {
 
 const ESTADOS: Record<number, string> = { 1: 'Fondeado', 5: 'Amarrado' }
 
+/** "Navegando a 12,3 nudos", "Fondeado", "Amarrado" o "Quieto". */
+export function estadoBuque(sog: number | undefined, navStatus: number | undefined): string {
+  if (sog !== undefined && sog >= VEL_QUIETO) return `Navegando a ${UN_DECIMAL.format(sog)} nudos`
+  return (navStatus !== undefined && ESTADOS[navStatus]) || 'Quieto'
+}
+
 export interface PropsTile {
   mmsi?: number
   name?: string
@@ -189,10 +195,7 @@ export function cartelBuque(p: PropsTile): { titulo: string; lineas: string[] } 
   ]
     .filter(Boolean)
     .join(' · ')
-  let estado: string
-  if (p.sog !== undefined && p.sog >= VEL_QUIETO) estado = `Navegando a ${UN_DECIMAL.format(p.sog)} nudos`
-  else estado = (p.nav_status !== undefined && ESTADOS[p.nav_status]) || 'Quieto'
-  const lineas = [detalle, estado]
+  const lineas = [detalle, estadoBuque(p.sog, p.nav_status)]
   if (p.age_s !== undefined) {
     const min = Math.round(p.age_s / 60)
     lineas.push(

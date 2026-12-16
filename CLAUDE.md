@@ -122,6 +122,21 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
     después); el zoom va arriba (abajo lo empujaba el crédito); en el celular el crédito se
     pliega en el primer `idle` (en `load` MapLibre lo vuelve a desplegar). `window.__mapa` queda
     expuesto para las pruebas de Playwright (lanzar Chromium con `--use-angle=swiftshader`).
+  - Ficha del buque (`src/ficha.ts`, lógica pura con tests, y `src/fichaVista.ts`): se abre
+    con "Ver ficha y recorrido" en el cartel del mapa o tocando el nombre en las listas, y
+    aparece debajo del mapa. Pide directo desde el navegador `/v1/vessels/{mmsi}` (estado,
+    destino, ETA, calado y datos de Wikidata) y `/v1/vessels/{mmsi}/track` de los últimos 60
+    días, que se dibuja en el mapa (línea continua; punteada donde no se lo oyó, según
+    `breaks`) y se encuadra. Resumen: cuándo llegó a la zona y cuántos km navegó (sin contar
+    los huecos). Foto de Wikimedia Commons si Wikidata tiene una (P18), con autor y licencia de
+    la API de Commons (`origin=*`); si esa API falla, la foto igual va con el enlace a su página.
+    Enlaces a Open Waters, MarineTraffic y VesselFinder (este solo con IMO). Un contador de
+    pedidos descarta respuestas viejas si se abre otra ficha. `mapa.ts` no importa la vista: la
+    página le pasa qué hacer con `alPedirFicha` (para evitar un import circular).
+    **Sin verificar:** el formato de los enlaces de MarineTraffic y VesselFinder (esos sitios
+    no se alcanzan desde el entorno de Claude) y respuestas reales de la API de Commons (da 429
+    a la IP compartida del entorno; las pruebas la simulan). Cobertura al 15/12: 5 de 29
+    buques con foto, 16 de 29 con datos de Wikidata.
   - `src/puerto.ts` (lógica pura, con tests) y `src/ahora.ts`: página "Ahora" con la cifra
     de atracados, "Actualizado hace…" (aviso si los datos tienen más de 1 h), tarjetas de
     fondeados, navegando y río, lista por terminal, lista de fondeados (los que esperan
@@ -234,13 +249,10 @@ convenciones (layout `src/`, uv, CSV por día, cron-job.org, stack web).
 3. ~~Página "El río"~~: estado actual, gráfico del año y ranking de crecidas y bajantes,
    hecho y probado por Julián en su compu y el celular el 14/12/2026.
 4. Página "Ahora": paso 1 (listas) probado por Julián; paso 2, mapa en vivo con los tiles de
-   Open Waters, hecho el 15/12/2026 (a probar). Paso 3: ficha del buque al tocarlo, con datos
-   de Wikidata vía `/v1/vessels/{mmsi}` (16 de 29 buques los tienen) y su recorrido de los
-   últimos 60 días con `/v1/vessels/{mmsi}/track` (hasta 366 días, CORS abierto; el del
-   ANDREAS PETRAKIS muestra Durban → Rosario → zarpada con calado 6,8 → 10,5 m), más enlaces
-   a MarineTraffic/VesselFinder para fotos. Paso 4 (opcional): fotos de Wikimedia Commons
-   (P18 de Wikidata) si hay en una parte razonable; medirlo pide habilitar www.wikidata.org.
-   Los recorridos también sirven para validar las escalas sin esperar más días.
+   Open Waters, hecho el 15/12/2026 (a probar). Paso 3: ficha del buque con
+   recorrido de 60 días y fotos de Commons, hecha el 16/12/2026 (a probar: enlaces externos y
+   fotos reales). Los recorridos también sirven para validar las escalas sin esperar más días
+   (el del ANDREAS PETRAKIS muestra Durban → Rosario → zarpada con calado 6,8 → 10,5 m).
 5. En enero: medir la cobertura sin aisstream y verificar el uso de tiles de Open Waters.
 6. Con meses de datos: análisis río/calado.
 

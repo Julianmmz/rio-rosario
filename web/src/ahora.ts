@@ -1,6 +1,7 @@
 import './style.css'
 import { cargarAhora, cargarTerminales } from './datos'
-import { cambiarTema, iniciarMapa, mostrarTerminales } from './mapa'
+import { abrirDesdeLista, abrirFicha } from './fichaVista'
+import { alPedirFicha, cambiarTema, iniciarMapa, mostrarTerminales } from './mapa'
 import {
   atracados,
   datosViejos,
@@ -32,7 +33,12 @@ function crear<K extends keyof HTMLElementTagNameMap>(tag: K, clase: string, con
 function itemBuque(b: Buque, a: Ahora, ahora: number) {
   const li = crear('li', 'buque')
   const datos = crear('div', 'buque-datos')
-  datos.append(crear('strong', 'buque-nombre', b.nombre || `MMSI ${b.mmsi}`))
+  // El nombre abre la ficha (con el recorrido en el mapa).
+  const nombre = crear('button', 'buque-nombre', b.nombre || `MMSI ${b.mmsi}`)
+  nombre.type = 'button'
+  nombre.title = 'Ver ficha y recorrido'
+  nombre.addEventListener('click', () => abrirDesdeLista(b.mmsi, b.nombre))
+  datos.append(nombre)
   const detalle = detalleBuque(b)
   if (detalle) datos.append(crear('span', 'buque-detalle', detalle))
   li.append(datos, crear('span', 'buque-desde', desdeCuando(b, a, ahora)))
@@ -103,6 +109,7 @@ async function iniciar() {
   $('tema').addEventListener('click', () => tema.toggle())
   // El mapa no depende de nuestros datos: los buques los pide directo a Open Waters.
   iniciarMapa($('mapa'), currentTheme())
+  alPedirFicha((mmsi, nombre) => void abrirFicha(mmsi, nombre))
   const terminales = cargarTerminales().catch((error) => {
     console.error(error)
     return null
