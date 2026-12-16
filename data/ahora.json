@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T15:31:14Z",
+ "actualizado": "2026-12-16T15:40:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -155,6 +155,25 @@
    ]
   },
   {
+   "id": "cargill-argentina-alvear",
+   "nombre": "Cargill Argentina",
+   "localidad": "Alvear",
+   "buques": [
+    {
+     "mmsi": "538012324",
+     "nombre": "LILA SHANGHAI",
+     "bandera": "MH",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "fluvial": false,
+     "calado": 7.0,
+     "destino": "AR SLO",
+     "desde": "2026-12-15T05:40:59Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "zona-franca-santafesina-villa-constitucion",
    "nombre": "Zona Franca Santafesina",
    "localidad": "Villa Constitución",
@@ -184,18 +203,6 @@
    "fluvial": false,
    "calado": 6.7,
    "destino": "AR SLO",
-   "desde": "2026-12-14T00:59:23Z",
-   "desde_antes": true
-  },
-  {
-   "mmsi": "352005738",
-   "nombre": "NORSE ZEALAND",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 10.1,
-   "destino": "ES LPA",
    "desde": "2026-12-14T00:59:23Z",
    "desde_antes": true
   },
@@ -354,21 +361,9 @@
    "destino": "AR SLO",
    "desde": "2026-12-16T12:01:28Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "701001504",
-   "nombre": "FAVORITA M",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 34.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-16T14:31:17Z",
-   "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-15",
   "altura": 4.85
