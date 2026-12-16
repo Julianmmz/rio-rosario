@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T03:40:51Z",
+ "actualizado": "2026-12-16T03:50:54Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -528,9 +528,21 @@
    "destino": "ARROS",
    "desde": "2026-12-16T02:50:52Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006245",
+   "nombre": "SAN JOSE V",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 139.0,
+   "fluvial": true,
+   "calado": 2.5,
+   "destino": "KM 238",
+   "desde": "2026-12-16T03:10:53Z",
+   "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-14",
   "altura": 4.89
