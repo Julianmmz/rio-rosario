@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T10:10:53Z",
+ "actualizado": "2026-12-16T10:20:53Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -458,6 +458,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006926",
+   "nombre": "FAVORITO SAN ANTONIO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 34.0,
+   "fluvial": true,
+   "calado": 2.8,
+   "destino": "",
+   "desde": "2026-12-15T22:01:26Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "563284800",
    "nombre": "CHICAGO HARMONY",
    "bandera": "SG",
@@ -590,7 +602,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-15",
   "altura": 4.85
