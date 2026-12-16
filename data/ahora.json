@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T18:31:24Z",
+ "actualizado": "2026-12-16T18:40:53Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -334,6 +334,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755042000",
+   "nombre": "RE ASUNCION",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 106.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "TRES FRONTERAS",
+   "desde": "2026-12-16T01:20:54Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636025361",
    "nombre": "MSC RUTH F",
    "bandera": "LR",
@@ -418,7 +430,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 13,
  "rio": {
   "fecha": "2026-12-15",
   "altura": 4.85
