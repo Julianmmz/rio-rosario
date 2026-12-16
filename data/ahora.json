@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T16:20:51Z",
+ "actualizado": "2026-12-16T16:31:20Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -231,6 +231,18 @@
    "desde_antes": true
   },
   {
+   "mmsi": "209485000",
+   "nombre": "MEGALOHARI",
+   "bandera": "CY",
+   "tipo": "carga",
+   "eslora": 225.0,
+   "fluvial": false,
+   "calado": 7.0,
+   "destino": "AR ROS",
+   "desde": "2026-12-14T04:31:12Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "412271000",
    "nombre": "YUAN HAI QING HAN",
    "bandera": "CN",
@@ -384,6 +396,18 @@
    "calado": null,
    "destino": "",
    "desde": "2026-12-16T14:31:17Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "636016534",
+   "nombre": "STELLAR ONTARIO",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 169.0,
+   "fluvial": false,
+   "calado": 6.1,
+   "destino": "AR BUE",
+   "desde": "2026-12-16T15:51:01Z",
    "desde_antes": false
   }
  ],
