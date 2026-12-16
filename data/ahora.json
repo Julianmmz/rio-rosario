@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T14:20:53Z",
+ "actualizado": "2026-12-16T14:31:17Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -213,7 +213,7 @@
    "tipo": "carga",
    "eslora": 180.0,
    "fluvial": false,
-   "calado": 6.4,
+   "calado": 10.1,
    "destino": "ES LPA",
    "desde": "2026-12-14T00:59:23Z",
    "desde_antes": true
@@ -241,6 +241,18 @@
    "destino": "AR BUE",
    "desde": "2026-12-14T00:59:23Z",
    "desde_antes": true
+  },
+  {
+   "mmsi": "209485000",
+   "nombre": "MEGALOHARI",
+   "bandera": "CY",
+   "tipo": "carga",
+   "eslora": 225.0,
+   "fluvial": false,
+   "calado": 7.0,
+   "destino": "AR ROS",
+   "desde": "2026-12-14T04:31:12Z",
+   "desde_antes": false
   },
   {
    "mmsi": "538012147",
@@ -421,21 +433,9 @@
    "destino": "AR SLO",
    "desde": "2026-12-16T12:01:28Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 60.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-16T12:40:56Z",
-   "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-15",
   "altura": 4.85
