@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T11:10:58Z",
+ "actualizado": "2026-12-16T11:20:55Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -596,7 +596,7 @@
    "tipo": "tanquero",
    "eslora": 146.0,
    "fluvial": false,
-   "calado": 6.0,
+   "calado": 7.4,
    "destino": "ARSLO",
    "desde": "2026-12-16T07:31:09Z",
    "desde_antes": false
