@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T02:10:52Z",
+ "actualizado": "2026-12-17T02:21:18Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -224,6 +224,25 @@
    ]
   },
   {
+   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
+   "nombre": "Punta Alvear - Cargill Argentina S.A.",
+   "localidad": "Pueblo Esther",
+   "buques": [
+    {
+     "mmsi": "538012496",
+     "nombre": "WHITBY",
+     "bandera": "MH",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.0,
+     "destino": "AR ROS",
+     "desde": "2026-12-17T01:50:58Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "muelle-sin-identificar-puerto-arroyo-seco",
    "nombre": "Muelle sin identificar",
    "localidad": "Puerto Arroyo Seco",
@@ -391,18 +410,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "710027240",
-   "nombre": "MERCOSUL ITAJAI",
-   "bandera": "BR",
-   "tipo": "carga",
-   "eslora": 195.0,
-   "fluvial": false,
-   "calado": 8.3,
-   "destino": "ARROS",
-   "desde": "2026-12-16T00:40:50Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "755042000",
    "nombre": "RE ASUNCION",
    "bandera": "PY",
@@ -485,9 +492,21 @@
    "destino": "KM 238",
    "desde": "2026-12-16T23:40:51Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006242",
+   "nombre": "JILGUERO 1",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 60.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "SAN NICOLASS",
+   "desde": "2026-12-17T01:50:58Z",
+   "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-16",
   "altura": 4.85
