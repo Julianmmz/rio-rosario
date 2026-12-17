@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T15:50:53Z",
+ "actualizado": "2026-12-17T16:01:25Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -34,7 +34,7 @@
      "eslora": 229.0,
      "fluvial": false,
      "calado": 10.2,
-     "destino": "ARSLO",
+     "destino": "ARBHI",
      "desde": "2026-12-16T17:31:12Z",
      "desde_antes": false
     }
