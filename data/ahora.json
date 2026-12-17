@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T10:31:22Z",
+ "actualizado": "2026-12-17T10:40:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -471,9 +471,21 @@
    "destino": "KM 238",
    "desde": "2026-12-17T09:20:58Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701001276",
+   "nombre": "MISIONES",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 27.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-17T10:10:52Z",
+   "desde_antes": false
   }
  ],
- "navegando": 13,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-16",
   "altura": 4.85
