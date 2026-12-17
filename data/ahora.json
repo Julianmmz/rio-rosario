@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T18:01:28Z",
+ "actualizado": "2026-12-17T18:11:12Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -174,20 +174,20 @@
    ]
   },
   {
-   "id": "puerto-de-villa-constitucion-unidad-ii-villa-constitucion",
-   "nombre": "Puerto de Villa Constitución - Unidad II",
-   "localidad": "Villa Constitución",
+   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
+   "nombre": "Punta Alvear - Cargill Argentina S.A.",
+   "localidad": "Pueblo Esther",
    "buques": [
     {
-     "mmsi": "477151900",
-     "nombre": "GREAT INTELLIGENCE",
-     "bandera": "HK",
+     "mmsi": "538012496",
+     "nombre": "WHITBY",
+     "bandera": "MH",
      "tipo": "carga",
      "eslora": 180.0,
      "fluvial": false,
-     "calado": 6.7,
-     "destino": "AR VCN",
-     "desde": "2026-12-14T11:31:17Z",
+     "calado": 6.0,
+     "destino": "AR ROS",
+     "desde": "2026-12-17T01:50:58Z",
      "desde_antes": false
     }
    ]
@@ -391,18 +391,6 @@
    "calado": 7.0,
    "destino": "AR SLO",
    "desde": "2026-12-17T15:10:55Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701001504",
-   "nombre": "FAVORITA M",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 34.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-17T16:11:00Z",
    "desde_antes": false
   }
  ],
