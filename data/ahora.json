@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T07:31:11Z",
+ "actualizado": "2026-12-17T07:40:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -188,18 +188,6 @@
    "desde_antes": true
   },
   {
-   "mmsi": "563210700",
-   "nombre": "VALIANT TOPAZ",
-   "bandera": "SG",
-   "tipo": "carga",
-   "eslora": 199.0,
-   "fluvial": false,
-   "calado": 7.0,
-   "destino": "AR SLO",
-   "desde": "2026-12-14T00:59:23Z",
-   "desde_antes": true
-  },
-  {
    "mmsi": "755056000",
    "nombre": "RE KYRIOS",
    "bandera": "PY",
@@ -365,6 +353,18 @@
    "calado": 2.4,
    "destino": "",
    "desde": "2026-12-17T03:40:52Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "636023897",
+   "nombre": "ANNELIESE",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 183.0,
+   "fluvial": false,
+   "calado": 6.2,
+   "destino": "ARSLO",
+   "desde": "2026-12-17T07:01:39Z",
    "desde_antes": false
   }
  ],
