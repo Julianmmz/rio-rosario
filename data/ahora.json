@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T23:31:16Z",
+ "actualizado": "2026-12-17T23:41:04Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -360,6 +360,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755164000",
+   "nombre": "BELEN B",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 420.0,
+   "fluvial": false,
+   "calado": 3.0,
+   "destino": "BUENOS AIRES",
+   "desde": "2026-12-17T11:50:56Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636020148",
    "nombre": "ADMIRAL REIWA",
    "bandera": "LR",
@@ -406,9 +418,21 @@
    "destino": "TRES FRONTERAS",
    "desde": "2026-12-17T21:41:11Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006242",
+   "nombre": "JILGUERO 1",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 60.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "SAN NICOLASS",
+   "desde": "2026-12-17T23:10:51Z",
+   "desde_antes": false
   }
  ],
- "navegando": 12,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
