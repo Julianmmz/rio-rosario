@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T18:31:16Z",
+ "actualizado": "2026-12-17T18:40:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -281,6 +281,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "256654000",
+   "nombre": "SANTA VENERA",
+   "bandera": "MT",
+   "tipo": "carga",
+   "eslora": 180.0,
+   "fluvial": false,
+   "calado": 6.4,
+   "destino": "ARROS",
+   "desde": "2026-12-16T06:50:51Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "563209700",
    "nombre": "MOUNT HOOD",
    "bandera": "SG",
@@ -389,7 +401,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-16",
   "altura": 4.85
