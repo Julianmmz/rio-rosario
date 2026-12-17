@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T04:01:30Z",
+ "actualizado": "2026-12-17T04:10:54Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -26,8 +26,8 @@
      "tipo": "tanquero",
      "eslora": 146.0,
      "fluvial": false,
-     "calado": 7.4,
-     "destino": "ARSLO",
+     "calado": 8.5,
+     "destino": "ARSNS",
      "desde": "2026-12-16T18:20:55Z",
      "desde_antes": false
     }
@@ -528,9 +528,21 @@
    "destino": "",
    "desde": "2026-12-17T03:20:55Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
+   "destino": "",
+   "desde": "2026-12-17T03:40:52Z",
+   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-16",
   "altura": 4.85
