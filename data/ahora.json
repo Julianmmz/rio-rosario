@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T20:31:17Z",
+ "actualizado": "2026-12-17T20:40:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -226,18 +226,6 @@
    "desde_antes": true
   },
   {
-   "mmsi": "755056000",
-   "nombre": "RE KYRIOS",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 397.0,
-   "fluvial": true,
-   "calado": 2.9,
-   "destino": "ASUNCION",
-   "desde": "2026-12-14T03:40:55Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "209485000",
    "nombre": "MEGALOHARI",
    "bandera": "CY",
@@ -334,18 +322,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701001276",
-   "nombre": "MISIONES",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 27.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-17T10:10:52Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "755000020",
    "nombre": "AGUARA",
    "bandera": "PY",
@@ -355,18 +331,6 @@
    "calado": 9.2,
    "destino": "ASUNCION",
    "desde": "2026-12-17T13:01:36Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 60.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-17T14:10:55Z",
    "desde_antes": false
   },
   {
@@ -382,7 +346,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 13,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
