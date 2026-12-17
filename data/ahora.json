@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T05:40:52Z",
+ "actualizado": "2026-12-17T05:50:51Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -174,25 +174,6 @@
    ]
   },
   {
-   "id": "cargill-argentina-alvear",
-   "nombre": "Cargill Argentina",
-   "localidad": "Alvear",
-   "buques": [
-    {
-     "mmsi": "538012324",
-     "nombre": "LILA SHANGHAI",
-     "bandera": "MH",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 10.0,
-     "destino": "AR NEC",
-     "desde": "2026-12-15T05:40:59Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
    "nombre": "Punta Alvear - Cargill Argentina S.A.",
    "localidad": "Pueblo Esther",
@@ -207,25 +188,6 @@
      "calado": 6.0,
      "destino": "AR ROS",
      "desde": "2026-12-17T01:50:58Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "muelle-sin-identificar-puerto-arroyo-seco",
-   "nombre": "Muelle sin identificar",
-   "localidad": "Puerto Arroyo Seco",
-   "buques": [
-    {
-     "mmsi": "701124000",
-     "nombre": "JULIO A",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 120.0,
-     "fluvial": false,
-     "calado": 5.4,
-     "destino": "SANTA FE",
-     "desde": "2026-12-16T07:50:53Z",
      "desde_antes": false
     }
    ]
@@ -487,7 +449,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-16",
   "altura": 4.85
