@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T09:10:51Z",
+ "actualizado": "2026-12-17T09:20:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -447,9 +447,33 @@
    "destino": "AR SLO",
    "desde": "2026-12-17T08:31:14Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701001504",
+   "nombre": "FAVORITA M",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 34.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-17T08:50:55Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "477260400",
+   "nombre": "DARYA NEETI",
+   "bandera": "HK",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 9.6,
+   "destino": "AR SLO",
+   "desde": "2026-12-17T08:50:55Z",
+   "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-16",
   "altura": 4.85
