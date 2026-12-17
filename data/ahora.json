@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T15:20:53Z",
+ "actualizado": "2026-12-17T15:31:19Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -155,25 +155,6 @@
    ]
   },
   {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "538011546",
-     "nombre": "ORIONIS",
-     "bandera": "MH",
-     "tipo": "tanquero",
-     "eslora": 141.0,
-     "fluvial": false,
-     "calado": 9.8,
-     "destino": "AR SLO",
-     "desde": "2026-12-16T08:50:53Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "zona-franca-santafesina-villa-constitucion",
    "nombre": "Zona Franca Santafesina",
    "localidad": "Villa Constitución",
@@ -207,18 +188,6 @@
    "desde_antes": true
   },
   {
-   "mmsi": "209485000",
-   "nombre": "MEGALOHARI",
-   "bandera": "CY",
-   "tipo": "carga",
-   "eslora": 225.0,
-   "fluvial": false,
-   "calado": 7.0,
-   "destino": "AR ROS",
-   "desde": "2026-12-14T04:31:12Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636024349",
    "nombre": "ZY YULONG",
    "bandera": "LR",
@@ -240,18 +209,6 @@
    "calado": 6.8,
    "destino": "AR SLO",
    "desde": "2026-12-14T19:31:14Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "636020110",
-   "nombre": "YANGZE 17",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.0,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-15T17:20:56Z",
    "desde_antes": false
   },
   {
@@ -327,18 +284,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "477260400",
-   "nombre": "DARYA NEETI",
-   "bandera": "HK",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 9.6,
-   "destino": "AR SLO",
-   "desde": "2026-12-17T08:50:55Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701006245",
    "nombre": "SAN JOSE V",
    "bandera": "AR",
@@ -363,18 +308,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701001504",
-   "nombre": "FAVORITA M",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 34.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-17T12:50:54Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "755000020",
    "nombre": "AGUARA",
    "bandera": "PY",
@@ -385,9 +318,21 @@
    "destino": "ASUNCION",
    "desde": "2026-12-17T13:01:36Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
+   "destino": "",
+   "desde": "2026-12-17T13:31:13Z",
+   "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-16",
   "altura": 4.85
