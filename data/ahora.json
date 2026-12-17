@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T22:01:31Z",
+ "actualizado": "2026-12-17T22:10:59Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -305,18 +305,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "477212300",
-   "nombre": "SC DIAMOND",
-   "bandera": "HK",
-   "tipo": "tanquero",
-   "eslora": 159.0,
-   "fluvial": false,
-   "calado": 7.5,
-   "destino": "AR SLO",
-   "desde": "2026-12-16T12:01:28Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636023897",
    "nombre": "ANNELIESE",
    "bandera": "LR",
@@ -374,6 +362,18 @@
    "calado": 7.0,
    "destino": "AR SLO",
    "desde": "2026-12-17T15:10:55Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
+   "destino": "",
+   "desde": "2026-12-17T20:10:52Z",
    "desde_antes": false
   },
   {
