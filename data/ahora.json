@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T00:40:58Z",
+ "actualizado": "2026-12-17T00:50:54Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -181,6 +181,25 @@
      "calado": 7.0,
      "destino": "ARSLO",
      "desde": "2026-12-15T22:21:00Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "axion-terminal-san-lorenzo-puerto-general-san-martin",
+   "nombre": "Axion Terminal San Lorenzo",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "538009801",
+     "nombre": "HELIOS",
+     "bandera": "MH",
+     "tipo": "tanquero",
+     "eslora": 145.0,
+     "fluvial": false,
+     "calado": 9.1,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-16T03:01:28Z",
      "desde_antes": false
     }
    ]
@@ -515,6 +534,54 @@
    "calado": 2.6,
    "destino": "SAN NICOLASS",
    "desde": "2026-12-16T22:50:52Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "fluvial": true,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-16T23:01:36Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
+   "destino": "",
+   "desde": "2026-12-16T23:10:51Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701006926",
+   "nombre": "FAVORITO SAN ANTONIO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 34.0,
+   "fluvial": true,
+   "calado": 2.8,
+   "destino": "",
+   "desde": "2026-12-16T23:31:09Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701000971",
+   "nombre": "BUCANERO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 44.0,
+   "fluvial": true,
+   "calado": 3.0,
+   "destino": "",
+   "desde": "2026-12-16T23:31:09Z",
    "desde_antes": false
   },
   {
