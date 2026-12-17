@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T10:50:59Z",
+ "actualizado": "2026-12-17T11:01:31Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -346,18 +346,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755024000",
-   "nombre": "CAVALIER XII",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 209.0,
-   "fluvial": true,
-   "calado": 2.7,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-16T23:01:36Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "710027240",
    "nombre": "MERCOSUL ITAJAI",
    "bandera": "BR",
@@ -430,7 +418,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 13,
+ "navegando": 12,
  "rio": {
   "fecha": "2026-12-16",
   "altura": 4.85
