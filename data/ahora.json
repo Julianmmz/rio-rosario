@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T01:31:09Z",
+ "actualizado": "2026-12-17T01:40:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -219,25 +219,6 @@
      "calado": 7.0,
      "destino": "AR SLO",
      "desde": "2026-12-15T05:40:59Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
-   "buques": [
-    {
-     "mmsi": "477230500",
-     "nombre": "CSSC YUAN JING",
-     "bandera": "HK",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 8.3,
-     "destino": "AR BHI",
-     "desde": "2026-12-15T21:40:52Z",
      "desde_antes": false
     }
    ]
@@ -530,7 +511,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-16",
   "altura": 4.85
