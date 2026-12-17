@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T15:10:55Z",
+ "actualizado": "2026-12-17T15:20:53Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -255,18 +255,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755042000",
-   "nombre": "RE ASUNCION",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 106.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "TRES FRONTERAS",
-   "desde": "2026-12-16T01:20:54Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "563209700",
    "nombre": "MOUNT HOOD",
    "bandera": "SG",
@@ -300,6 +288,18 @@
    "calado": 6.1,
    "destino": "AR BUE",
    "desde": "2026-12-16T15:51:01Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "710027240",
+   "nombre": "MERCOSUL ITAJAI",
+   "bandera": "BR",
+   "tipo": "carga",
+   "eslora": 195.0,
+   "fluvial": false,
+   "calado": 8.3,
+   "destino": "ARROS",
+   "desde": "2026-12-17T02:55:20Z",
    "desde_antes": false
   },
   {
@@ -385,21 +385,9 @@
    "destino": "ASUNCION",
    "desde": "2026-12-17T13:01:36Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "701007072",
-   "nombre": "BASTIANIN",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 41.0,
-   "fluvial": false,
-   "calado": 2.4,
-   "destino": "",
-   "desde": "2026-12-17T13:31:13Z",
-   "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-16",
   "altura": 4.85
