@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T09:50:53Z",
+ "actualizado": "2026-12-17T10:01:50Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -372,6 +372,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006901",
+   "nombre": "DON PANCHO GIRALDEZ",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 30.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-16T10:40:53Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "477212300",
    "nombre": "SC DIAMOND",
    "bandera": "HK",
@@ -456,6 +468,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
+   "destino": "",
+   "desde": "2026-12-17T08:20:54Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "538009583",
    "nombre": "EVER MAJESTY",
    "bandera": "MH",
@@ -465,18 +489,6 @@
    "calado": 7.5,
    "destino": "AR SLO",
    "desde": "2026-12-17T08:31:14Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701001504",
-   "nombre": "FAVORITA M",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 34.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-17T08:50:55Z",
    "desde_antes": false
   },
   {
@@ -490,9 +502,21 @@
    "destino": "AR SLO",
    "desde": "2026-12-17T08:50:55Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006245",
+   "nombre": "SAN JOSE V",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 139.0,
+   "fluvial": true,
+   "calado": 2.5,
+   "destino": "KM 238",
+   "desde": "2026-12-17T09:20:58Z",
+   "desde_antes": false
   }
  ],
- "navegando": 12,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-16",
   "altura": 4.85
