@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T09:31:15Z",
+ "actualizado": "2026-12-17T09:41:13Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -131,6 +131,25 @@
      "calado": 7.0,
      "destino": "ARSLO",
      "desde": "2026-12-15T22:21:00Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "axion-terminal-san-lorenzo-puerto-general-san-martin",
+   "nombre": "Axion Terminal San Lorenzo",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "538009801",
+     "nombre": "HELIOS",
+     "bandera": "MH",
+     "tipo": "tanquero",
+     "eslora": 145.0,
+     "fluvial": false,
+     "calado": 9.1,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-16T03:01:28Z",
      "desde_antes": false
     }
    ]
@@ -290,6 +309,18 @@
    "calado": 6.8,
    "destino": "AR SLO",
    "desde": "2026-12-14T19:31:14Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701006876",
+   "nombre": "RIO BARADERO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 21.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-15T10:41:00Z",
    "desde_antes": false
   },
   {
@@ -461,7 +492,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 12,
  "rio": {
   "fecha": "2026-12-16",
   "altura": 4.85
