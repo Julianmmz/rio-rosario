@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T05:50:51Z",
+ "actualizado": "2026-12-17T06:01:30Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -425,15 +425,15 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701000971",
-   "nombre": "BUCANERO",
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
    "bandera": "AR",
    "tipo": "carga",
-   "eslora": 44.0,
-   "fluvial": true,
-   "calado": 3.0,
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
    "destino": "",
-   "desde": "2026-12-17T03:20:55Z",
+   "desde": "2026-12-17T03:40:52Z",
    "desde_antes": false
   },
   {
