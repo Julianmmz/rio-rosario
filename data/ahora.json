@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T21:10:58Z",
+ "actualizado": "2026-12-17T21:21:10Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -174,6 +174,25 @@
    ]
   },
   {
+   "id": "cargill-argentina-alvear",
+   "nombre": "Cargill Argentina",
+   "localidad": "Alvear",
+   "buques": [
+    {
+     "mmsi": "755042000",
+     "nombre": "RE ASUNCION",
+     "bandera": "PY",
+     "tipo": "tanquero",
+     "eslora": 106.0,
+     "fluvial": true,
+     "calado": 2.6,
+     "destino": "TRES FRONTERAS",
+     "desde": "2026-12-17T20:50:57Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
    "nombre": "Punta Alvear - Cargill Argentina S.A.",
    "localidad": "Pueblo Esther",
@@ -243,18 +262,6 @@
    "destino": "AR SLO",
    "desde": "2026-12-14T00:59:23Z",
    "desde_antes": true
-  },
-  {
-   "mmsi": "755056000",
-   "nombre": "RE KYRIOS",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 397.0,
-   "fluvial": true,
-   "calado": 2.9,
-   "destino": "ASUNCION",
-   "desde": "2026-12-14T03:40:55Z",
-   "desde_antes": false
   },
   {
    "mmsi": "636024349",
@@ -389,18 +396,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701007072",
-   "nombre": "BASTIANIN",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 41.0,
-   "fluvial": false,
-   "calado": 2.4,
-   "destino": "",
-   "desde": "2026-12-17T20:10:52Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "255915644",
    "nombre": "NORDCHEETAH",
    "bandera": "PT",
@@ -413,7 +408,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
