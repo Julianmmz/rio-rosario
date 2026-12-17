@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T01:40:52Z",
+ "actualizado": "2026-12-17T01:50:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -487,18 +487,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701007072",
-   "nombre": "BASTIANIN",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 41.0,
-   "fluvial": false,
-   "calado": 2.4,
-   "destino": "",
-   "desde": "2026-12-16T23:10:51Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701006245",
    "nombre": "SAN JOSE V",
    "bandera": "AR",
@@ -509,9 +497,21 @@
    "destino": "KM 238",
    "desde": "2026-12-16T23:40:51Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006915",
+   "nombre": "EL LIBERTADOR",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 47.0,
+   "fluvial": true,
+   "calado": 6.0,
+   "destino": "KM 352",
+   "desde": "2026-12-17T01:20:56Z",
+   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-16",
   "altura": 4.85
