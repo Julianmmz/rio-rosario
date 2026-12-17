@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T14:10:55Z",
+ "actualizado": "2026-12-17T14:20:59Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -150,6 +150,25 @@
      "calado": 7.0,
      "destino": "ARSLO",
      "desde": "2026-12-15T22:21:00Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "molinos-agro-fray-luis-beltran",
+   "nombre": "Molinos Agro",
+   "localidad": "Fray Luis Beltran",
+   "buques": [
+    {
+     "mmsi": "538011546",
+     "nombre": "ORIONIS",
+     "bandera": "MH",
+     "tipo": "tanquero",
+     "eslora": 141.0,
+     "fluvial": false,
+     "calado": 9.8,
+     "destino": "AR SLO",
+     "desde": "2026-12-16T08:50:53Z",
      "desde_antes": false
     }
    ]
@@ -341,6 +360,18 @@
    "calado": 7.9,
    "destino": "ARROS",
    "desde": "2026-12-17T11:31:18Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701001504",
+   "nombre": "FAVORITA M",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 34.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-17T12:50:54Z",
    "desde_antes": false
   },
   {
