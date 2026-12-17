@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T12:40:51Z",
+ "actualizado": "2026-12-17T12:50:54Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -131,25 +131,6 @@
      "calado": 7.0,
      "destino": "ARSLO",
      "desde": "2026-12-15T22:21:00Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "538011546",
-     "nombre": "ORIONIS",
-     "bandera": "MH",
-     "tipo": "tanquero",
-     "eslora": 141.0,
-     "fluvial": false,
-     "calado": 8.2,
-     "destino": "AR SLO",
-     "desde": "2026-12-16T08:50:53Z",
      "desde_antes": false
     }
    ]
@@ -375,6 +356,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006245",
+   "nombre": "SAN JOSE V",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 139.0,
+   "fluvial": true,
+   "calado": 2.5,
+   "destino": "KM 238",
+   "desde": "2026-12-17T09:20:58Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "701006242",
    "nombre": "JILGUERO 1",
    "bandera": "AR",
@@ -399,7 +392,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-16",
   "altura": 4.85
