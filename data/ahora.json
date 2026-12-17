@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T03:50:56Z",
+ "actualizado": "2026-12-17T04:01:30Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -121,8 +121,8 @@
      "tipo": "tanquero",
      "eslora": 128.0,
      "fluvial": false,
-     "calado": 5.7,
-     "destino": "PGSM . PAMPA ENERGIA",
+     "calado": 6.0,
+     "destino": "ARROYO SECO",
      "desde": "2026-12-14T13:20:55Z",
      "desde_antes": false
     }
@@ -446,18 +446,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "477212300",
-   "nombre": "SC DIAMOND",
-   "bandera": "HK",
-   "tipo": "tanquero",
-   "eslora": 159.0,
-   "fluvial": false,
-   "calado": 7.5,
-   "destino": "AR SLO",
-   "desde": "2026-12-16T12:01:28Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636016534",
    "nombre": "STELLAR ONTARIO",
    "bandera": "LR",
@@ -542,7 +530,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-16",
   "altura": 4.85
