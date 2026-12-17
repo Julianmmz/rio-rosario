@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T03:20:55Z",
+ "actualizado": "2026-12-17T03:31:14Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -404,8 +404,8 @@
    "tipo": "carga",
    "eslora": 183.0,
    "fluvial": false,
-   "calado": 6.1,
-   "destino": "AR SLO",
+   "calado": 10.0,
+   "destino": "EC GYE",
    "desde": "2026-12-15T22:31:06Z",
    "desde_antes": false
   },
@@ -504,9 +504,21 @@
    "destino": "SAN NICOLASS",
    "desde": "2026-12-17T01:50:58Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "710027240",
+   "nombre": "MERCOSUL ITAJAI",
+   "bandera": "BR",
+   "tipo": "carga",
+   "eslora": 195.0,
+   "fluvial": false,
+   "calado": 8.3,
+   "destino": "ARROS",
+   "desde": "2026-12-17T02:55:20Z",
+   "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-16",
   "altura": 4.85
