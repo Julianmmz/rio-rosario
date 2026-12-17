@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T13:41:00Z",
+ "actualizado": "2026-12-17T13:50:56Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -55,6 +55,25 @@
      "calado": 7.2,
      "destino": "SAN LORENZO",
      "desde": "2026-12-17T08:31:14Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "terminal-6-s-a-timbues",
+   "nombre": "Terminal 6 S.A",
+   "localidad": "Timbúes",
+   "buques": [
+    {
+     "mmsi": "636025403",
+     "nombre": "BLUE HORIZON",
+     "bandera": "LR",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.6,
+     "destino": "ARSLO",
+     "desde": "2026-12-17T13:20:54Z",
      "desde_antes": false
     }
    ]
@@ -147,7 +166,7 @@
      "tipo": "tanquero",
      "eslora": 141.0,
      "fluvial": false,
-     "calado": 8.2,
+     "calado": 9.8,
      "destino": "AR SLO",
      "desde": "2026-12-16T08:50:53Z",
      "desde_antes": false
@@ -344,18 +363,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701001504",
-   "nombre": "FAVORITA M",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 34.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-17T12:50:54Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "755000020",
    "nombre": "AGUARA",
    "bandera": "PY",
@@ -368,7 +375,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-16",
   "altura": 4.85
