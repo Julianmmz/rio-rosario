@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T00:01:40Z",
+ "actualizado": "2026-12-17T00:10:53Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -64,8 +64,8 @@
      "tipo": "carga",
      "eslora": 180.0,
      "fluvial": false,
-     "calado": 6.2,
-     "destino": "AR SLO",
+     "calado": 10.2,
+     "destino": "ZONA CUMON",
      "desde": "2026-12-15T21:50:50Z",
      "desde_antes": false
     }
@@ -255,27 +255,8 @@
      "eslora": 229.0,
      "fluvial": false,
      "calado": 8.3,
-     "destino": "AR ROS",
+     "destino": "AR BHI",
      "desde": "2026-12-15T21:40:52Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
-   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
-   "localidad": "Puerto Arroyo Seco",
-   "buques": [
-    {
-     "mmsi": "538009031",
-     "nombre": "ALEXANDROS III",
-     "bandera": "MH",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.1,
-     "destino": "AR ROS",
-     "desde": "2026-12-16T10:31:20Z",
      "desde_antes": false
     }
    ]
@@ -592,18 +573,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006926",
-   "nombre": "FAVORITO SAN ANTONIO",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 34.0,
-   "fluvial": true,
-   "calado": 2.8,
-   "destino": "",
-   "desde": "2026-12-16T23:31:09Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701000971",
    "nombre": "BUCANERO",
    "bandera": "AR",
@@ -616,15 +585,15 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006915",
-   "nombre": "EL LIBERTADOR",
+   "mmsi": "701006245",
+   "nombre": "SAN JOSE V",
    "bandera": "AR",
    "tipo": "carga",
-   "eslora": 47.0,
+   "eslora": 139.0,
    "fluvial": true,
-   "calado": 6.0,
-   "destino": "KM 352",
-   "desde": "2026-12-16T23:31:09Z",
+   "calado": 2.5,
+   "destino": "KM 238",
+   "desde": "2026-12-16T23:40:51Z",
    "desde_antes": false
   }
  ],
