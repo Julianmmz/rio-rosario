@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T12:10:54Z",
+ "actualizado": "2026-12-17T12:20:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -226,18 +226,6 @@
    "desde_antes": true
   },
   {
-   "mmsi": "755056000",
-   "nombre": "RE KYRIOS",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 397.0,
-   "fluvial": true,
-   "calado": 2.9,
-   "destino": "ASUNCION",
-   "desde": "2026-12-14T03:40:55Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "209485000",
    "nombre": "MEGALOHARI",
    "bandera": "CY",
@@ -358,18 +346,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "636025403",
-   "nombre": "BLUE HORIZON",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 6.6,
-   "destino": "ARSLO",
-   "desde": "2026-12-17T03:20:55Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636023897",
    "nombre": "ANNELIESE",
    "bandera": "LR",
@@ -403,18 +379,6 @@
    "calado": 9.6,
    "destino": "AR SLO",
    "desde": "2026-12-17T08:50:55Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701006245",
-   "nombre": "SAN JOSE V",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 139.0,
-   "fluvial": true,
-   "calado": 2.5,
-   "destino": "KM 238",
-   "desde": "2026-12-17T09:20:58Z",
    "desde_antes": false
   },
   {
@@ -454,7 +418,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-16",
   "altura": 4.85
