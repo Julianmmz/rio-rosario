@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T13:10:54Z",
+ "actualizado": "2026-12-17T13:20:54Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -188,30 +188,6 @@
    "desde_antes": true
   },
   {
-   "mmsi": "755056000",
-   "nombre": "RE KYRIOS",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 397.0,
-   "fluvial": true,
-   "calado": 2.9,
-   "destino": "ASUNCION",
-   "desde": "2026-12-14T03:40:55Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "209485000",
-   "nombre": "MEGALOHARI",
-   "bandera": "CY",
-   "tipo": "carga",
-   "eslora": 225.0,
-   "fluvial": false,
-   "calado": 7.0,
-   "destino": "AR ROS",
-   "desde": "2026-12-14T04:31:12Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636024349",
    "nombre": "ZY YULONG",
    "bandera": "LR",
@@ -248,18 +224,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "256654000",
-   "nombre": "SANTA VENERA",
-   "bandera": "MT",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 6.4,
-   "destino": "ARROS",
-   "desde": "2026-12-16T06:50:51Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "563209700",
    "nombre": "MOUNT HOOD",
    "bandera": "SG",
@@ -293,6 +257,18 @@
    "calado": 6.1,
    "destino": "AR BUE",
    "desde": "2026-12-16T15:51:01Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "710027240",
+   "nombre": "MERCOSUL ITAJAI",
+   "bandera": "BR",
+   "tipo": "carga",
+   "eslora": 195.0,
+   "fluvial": false,
+   "calado": 8.3,
+   "destino": "ARROS",
+   "desde": "2026-12-17T02:55:20Z",
    "desde_antes": false
   },
   {
@@ -354,9 +330,21 @@
    "destino": "ARROS",
    "desde": "2026-12-17T11:31:18Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701001504",
+   "nombre": "FAVORITA M",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 34.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-17T12:50:54Z",
+   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-16",
   "altura": 4.85
