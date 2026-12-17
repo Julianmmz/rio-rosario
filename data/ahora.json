@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T19:51:02Z",
+ "actualizado": "2026-12-17T19:59:46Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -322,18 +322,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "255915644",
-   "nombre": "NORDCHEETAH",
-   "bandera": "PT",
-   "tipo": "carga",
-   "eslora": 170.0,
-   "fluvial": false,
-   "calado": 7.9,
-   "destino": "ARROS",
-   "desde": "2026-12-17T11:31:18Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "755000020",
    "nombre": "AGUARA",
    "bandera": "PY",
@@ -382,7 +370,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
