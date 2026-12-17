@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T02:01:35Z",
+ "actualizado": "2026-12-17T02:10:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -415,18 +415,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "636025361",
-   "nombre": "MSC RUTH F",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 159.0,
-   "fluvial": false,
-   "calado": 8.4,
-   "destino": "BRRIG",
-   "desde": "2026-12-16T02:50:52Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "256654000",
    "nombre": "SANTA VENERA",
    "bandera": "MT",
@@ -499,7 +487,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-16",
   "altura": 4.85
