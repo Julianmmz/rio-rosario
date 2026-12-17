@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T21:31:13Z",
+ "actualizado": "2026-12-17T21:41:11Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -174,25 +174,6 @@
    ]
   },
   {
-   "id": "cargill-argentina-alvear",
-   "nombre": "Cargill Argentina",
-   "localidad": "Alvear",
-   "buques": [
-    {
-     "mmsi": "755042000",
-     "nombre": "RE ASUNCION",
-     "bandera": "PY",
-     "tipo": "tanquero",
-     "eslora": 106.0,
-     "fluvial": true,
-     "calado": 2.6,
-     "destino": "TRES FRONTERAS",
-     "desde": "2026-12-17T20:50:57Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
    "nombre": "Punta Alvear - Cargill Argentina S.A.",
    "localidad": "Pueblo Esther",
@@ -360,6 +341,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006242",
+   "nombre": "JILGUERO 1",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 60.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "SAN NICOLASS",
+   "desde": "2026-12-17T14:10:55Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636020148",
    "nombre": "ADMIRAL REIWA",
    "bandera": "LR",
@@ -369,18 +362,6 @@
    "calado": 7.0,
    "destino": "AR SLO",
    "desde": "2026-12-17T15:10:55Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701001504",
-   "nombre": "FAVORITA M",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 34.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-17T16:11:00Z",
    "desde_antes": false
   },
   {
@@ -396,7 +377,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
