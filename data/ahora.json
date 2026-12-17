@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T12:50:54Z",
+ "actualizado": "2026-12-17T13:01:36Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -136,6 +136,25 @@
    ]
   },
   {
+   "id": "molinos-agro-fray-luis-beltran",
+   "nombre": "Molinos Agro",
+   "localidad": "Fray Luis Beltran",
+   "buques": [
+    {
+     "mmsi": "538011546",
+     "nombre": "ORIONIS",
+     "bandera": "MH",
+     "tipo": "tanquero",
+     "eslora": 141.0,
+     "fluvial": false,
+     "calado": 8.2,
+     "destino": "AR SLO",
+     "desde": "2026-12-16T08:50:53Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
    "nombre": "Punta Alvear - Cargill Argentina S.A.",
    "localidad": "Pueblo Esther",
@@ -245,18 +264,6 @@
    "calado": 7.0,
    "destino": "SAN LORENZO",
    "desde": "2026-12-15T17:20:56Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "755042000",
-   "nombre": "RE ASUNCION",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 106.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "TRES FRONTERAS",
-   "desde": "2026-12-16T01:20:54Z",
    "desde_antes": false
   },
   {
@@ -380,6 +387,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701001024",
+   "nombre": "ALBERTO CACHIARELLI",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": null,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-17T11:20:51Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "255915644",
    "nombre": "NORDCHEETAH",
    "bandera": "PT",
@@ -392,7 +411,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-16",
   "altura": 4.85
