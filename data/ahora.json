@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T19:59:46Z",
+ "actualizado": "2026-12-17T20:01:34Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -226,18 +226,6 @@
    "desde_antes": true
   },
   {
-   "mmsi": "209485000",
-   "nombre": "MEGALOHARI",
-   "bandera": "CY",
-   "tipo": "carga",
-   "eslora": 225.0,
-   "fluvial": false,
-   "calado": 7.0,
-   "destino": "AR ROS",
-   "desde": "2026-12-14T04:31:12Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636024349",
    "nombre": "ZY YULONG",
    "bandera": "LR",
@@ -286,18 +274,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "636016534",
-   "nombre": "STELLAR ONTARIO",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 169.0,
-   "fluvial": false,
-   "calado": 6.1,
-   "destino": "AR BUE",
-   "desde": "2026-12-16T15:51:01Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636023897",
    "nombre": "ANNELIESE",
    "bandera": "LR",
@@ -334,18 +310,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 60.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-17T14:10:55Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636020148",
    "nombre": "ADMIRAL REIWA",
    "bandera": "LR",
@@ -370,7 +334,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 12,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
