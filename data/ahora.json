@@ -1,45 +1,7 @@
 {
- "actualizado": "2026-12-17T16:40:55Z",
+ "actualizado": "2026-12-17T16:50:54Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
-  {
-   "id": "renova-oliveros",
-   "nombre": "Renova",
-   "localidad": "Oliveros",
-   "buques": [
-    {
-     "mmsi": "538012147",
-     "nombre": "OCEAN JEWEL",
-     "bandera": "MH",
-     "tipo": "carga",
-     "eslora": 199.0,
-     "fluvial": false,
-     "calado": 7.1,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-16T15:40:57Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "louis-dreyfus-commodities-oliveros",
-   "nombre": "Louis Dreyfus Commodities",
-   "localidad": "Oliveros",
-   "buques": [
-    {
-     "mmsi": "249827000",
-     "nombre": "SEAJOURNEY",
-     "bandera": "MT",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 10.2,
-     "destino": "ARBHI",
-     "desde": "2026-12-16T17:31:12Z",
-     "desde_antes": false
-    }
-   ]
-  },
   {
    "id": "cofco-international-argentina-s-a-timbues",
    "nombre": "Cofco International Argentina S.A",
@@ -55,25 +17,6 @@
      "calado": 7.2,
      "destino": "SAN LORENZO",
      "desde": "2026-12-17T08:31:14Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "terminal-6-s-a-timbues",
-   "nombre": "Terminal 6 S.A",
-   "localidad": "Timbúes",
-   "buques": [
-    {
-     "mmsi": "636025403",
-     "nombre": "BLUE HORIZON",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.6,
-     "destino": "ARSLO",
-     "desde": "2026-12-17T13:20:54Z",
      "desde_antes": false
     }
    ]
@@ -243,18 +186,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "477212300",
-   "nombre": "SC DIAMOND",
-   "bandera": "HK",
-   "tipo": "tanquero",
-   "eslora": 159.0,
-   "fluvial": false,
-   "calado": 7.5,
-   "destino": "AR SLO",
-   "desde": "2026-12-16T12:01:28Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636016534",
    "nombre": "STELLAR ONTARIO",
    "bandera": "LR",
@@ -279,42 +210,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "538009583",
-   "nombre": "EVER MAJESTY",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.5,
-   "destino": "AR SLO",
-   "desde": "2026-12-17T08:31:14Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "755000020",
-   "nombre": "AGUARA",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 331.0,
-   "fluvial": true,
-   "calado": 9.2,
-   "destino": "ASUNCION",
-   "desde": "2026-12-17T13:01:36Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701007072",
-   "nombre": "BASTIANIN",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 41.0,
-   "fluvial": false,
-   "calado": 2.4,
-   "destino": "",
-   "desde": "2026-12-17T13:31:13Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636020148",
    "nombre": "ADMIRAL REIWA",
    "bandera": "LR",
@@ -324,6 +219,18 @@
    "calado": 7.0,
    "destino": "AR SLO",
    "desde": "2026-12-17T15:10:55Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701001504",
+   "nombre": "FAVORITA M",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 34.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-17T16:11:00Z",
    "desde_antes": false
   }
  ],
