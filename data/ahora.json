@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T05:50:54Z",
+ "actualizado": "2026-12-18T06:01:30Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -167,25 +167,6 @@
    ]
   },
   {
-   "id": "axion-terminal-san-lorenzo-puerto-general-san-martin",
-   "nombre": "Axion Terminal San Lorenzo",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "538009801",
-     "nombre": "HELIOS",
-     "bandera": "MH",
-     "tipo": "tanquero",
-     "eslora": 145.0,
-     "fluvial": false,
-     "calado": 9.1,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-16T03:01:28Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "a-c-a-san-lorenzo-san-lorenzo",
    "nombre": "A.C.A. San Lorenzo",
    "localidad": "San Lorenzo",
@@ -314,30 +295,6 @@
    "calado": 7.0,
    "destino": "AR SLO",
    "desde": "2026-12-17T15:10:55Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "255915644",
-   "nombre": "NORDCHEETAH",
-   "bandera": "PT",
-   "tipo": "carga",
-   "eslora": 170.0,
-   "fluvial": false,
-   "calado": 7.9,
-   "destino": "ARROS",
-   "desde": "2026-12-17T20:31:17Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "755000020",
-   "nombre": "AGUARA",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 331.0,
-   "fluvial": true,
-   "calado": 9.2,
-   "destino": "ASUNCION",
-   "desde": "2026-12-17T23:20:59Z",
    "desde_antes": false
   },
   {
