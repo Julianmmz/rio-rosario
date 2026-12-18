@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T14:10:53Z",
+ "actualizado": "2026-12-18T14:21:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -307,6 +307,18 @@
    "calado": 7.5,
    "destino": "AR SLO",
    "desde": "2026-12-17T08:31:14Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "255915644",
+   "nombre": "NORDCHEETAH",
+   "bandera": "PT",
+   "tipo": "carga",
+   "eslora": 170.0,
+   "fluvial": false,
+   "calado": 7.9,
+   "destino": "ARROS",
+   "desde": "2026-12-17T20:31:17Z",
    "desde_antes": false
   },
   {
