@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T14:31:18Z",
+ "actualizado": "2026-12-18T14:41:11Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -186,6 +186,25 @@
    ]
   },
   {
+   "id": "aceitera-vicentin-fray-luis-beltran",
+   "nombre": "Aceitera Vicentín",
+   "localidad": "Fray Luis Beltran",
+   "buques": [
+    {
+     "mmsi": "314542000",
+     "nombre": "LADY SACHA",
+     "bandera": "BB",
+     "tipo": "carga",
+     "eslora": 183.0,
+     "fluvial": false,
+     "calado": 6.0,
+     "destino": "ARSLO",
+     "desde": "2026-12-18T14:10:53Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "molinos-agro-fray-luis-beltran",
    "nombre": "Molinos Agro",
    "localidad": "Fray Luis Beltran",
@@ -310,18 +329,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "255915644",
-   "nombre": "NORDCHEETAH",
-   "bandera": "PT",
-   "tipo": "carga",
-   "eslora": 170.0,
-   "fluvial": false,
-   "calado": 7.9,
-   "destino": "ARROS",
-   "desde": "2026-12-17T20:31:17Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538004750",
    "nombre": "FEDERAL TYNE",
    "bandera": "MH",
@@ -394,7 +401,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
