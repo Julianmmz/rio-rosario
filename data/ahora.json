@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T06:20:52Z",
+ "actualizado": "2026-12-18T06:31:16Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -245,6 +245,18 @@
    "desde_antes": true
   },
   {
+   "mmsi": "636024349",
+   "nombre": "ZY YULONG",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 199.0,
+   "fluvial": false,
+   "calado": 7.0,
+   "destino": "GHTKD>ARSLO",
+   "desde": "2026-12-14T16:50:53Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "246894000",
    "nombre": "HANZE GDANSK",
    "bandera": "NL",
@@ -353,7 +365,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
