@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T13:21:01Z",
+ "actualizado": "2026-12-18T13:31:26Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -370,18 +370,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "314542000",
-   "nombre": "LADY SACHA",
-   "bandera": "BB",
-   "tipo": "carga",
-   "eslora": 183.0,
-   "fluvial": false,
-   "calado": 6.0,
-   "destino": "ARSLO",
-   "desde": "2026-12-18T07:20:57Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "314690000",
    "nombre": "KARAMEL",
    "bandera": "BB",
@@ -452,21 +440,9 @@
    "destino": "AR ROS",
    "desde": "2026-12-18T12:41:06Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "701001024",
-   "nombre": "ALBERTO CACHIARELLI",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": null,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-18T12:50:51Z",
-   "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
