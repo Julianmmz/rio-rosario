@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T06:51:00Z",
+ "actualizado": "2026-12-18T07:01:30Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -314,6 +314,18 @@
    "calado": 7.0,
    "destino": "AR SLO",
    "desde": "2026-12-17T15:10:55Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "755042000",
+   "nombre": "RE ASUNCION",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 106.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "TRES FRONTERAS",
+   "desde": "2026-12-17T21:41:11Z",
    "desde_antes": false
   },
   {
