@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T20:11:58Z",
+ "actualizado": "2026-12-18T20:20:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -36,6 +36,25 @@
      "calado": 6.6,
      "destino": "ARSLO",
      "desde": "2026-12-17T13:20:54Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin",
+   "nombre": "CARGILL Argentina S.A. - Terminal Quebracho",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "246894000",
+     "nombre": "HANZE GDANSK",
+     "bandera": "NL",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.8,
+     "destino": "AR SLO",
+     "desde": "2026-12-18T19:50:57Z",
      "desde_antes": false
     }
    ]
@@ -319,6 +338,30 @@
    "desde_antes": false
   },
   {
+   "mmsi": "538009583",
+   "nombre": "EVER MAJESTY",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.5,
+   "destino": "AR SLO",
+   "desde": "2026-12-17T08:31:14Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "255915644",
+   "nombre": "NORDCHEETAH",
+   "bandera": "PT",
+   "tipo": "carga",
+   "eslora": 170.0,
+   "fluvial": false,
+   "calado": 7.9,
+   "destino": "ARROS",
+   "desde": "2026-12-17T20:31:17Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "755042000",
    "nombre": "RE ASUNCION",
    "bandera": "PY",
@@ -379,6 +422,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701001276",
+   "nombre": "MISIONES",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 27.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-18T10:31:15Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636021197",
    "nombre": "SYMI",
    "bandera": "LR",
@@ -400,18 +455,6 @@
    "calado": 6.6,
    "destino": "RECALADA",
    "desde": "2026-12-18T15:01:38Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701001024",
-   "nombre": "ALBERTO CACHIARELLI",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": null,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-18T18:31:14Z",
    "desde_antes": false
   },
   {
@@ -449,9 +492,33 @@
    "destino": "AR ROS",
    "desde": "2026-12-18T19:20:58Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006242",
+   "nombre": "JILGUERO 1",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 60.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "SAN NICOLASS",
+   "desde": "2026-12-18T19:50:57Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701006915",
+   "nombre": "EL LIBERTADOR",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 47.0,
+   "fluvial": true,
+   "calado": 6.0,
+   "destino": "KM 352",
+   "desde": "2026-12-18T19:50:57Z",
+   "desde_antes": false
   }
  ],
- "navegando": 12,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-18",
   "altura": 4.86
