@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T16:40:57Z",
+ "actualizado": "2026-12-18T16:51:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -112,6 +112,18 @@
      "calado": 5.0,
      "destino": "ARSLO",
      "desde": "2026-12-16T18:50:52Z",
+     "desde_antes": false
+    },
+    {
+     "mmsi": "701001024",
+     "nombre": "ALBERTO CACHIARELLI",
+     "bandera": "AR",
+     "tipo": "carga",
+     "eslora": null,
+     "fluvial": true,
+     "calado": null,
+     "destino": "",
+     "desde": "2026-12-18T16:20:58Z",
      "desde_antes": false
     }
    ]
@@ -276,6 +288,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006297",
+   "nombre": "ANTONIO MARIA FERRO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 45.0,
+   "fluvial": true,
+   "calado": 3.3,
+   "destino": "KM 376",
+   "desde": "2026-12-14T19:20:51Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "246894000",
    "nombre": "HANZE GDANSK",
    "bandera": "NL",
@@ -432,7 +456,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 3,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
