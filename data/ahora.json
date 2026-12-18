@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T17:40:55Z",
+ "actualizado": "2026-12-18T17:50:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -112,18 +112,6 @@
      "calado": 5.0,
      "destino": "ARSLO",
      "desde": "2026-12-16T18:50:52Z",
-     "desde_antes": false
-    },
-    {
-     "mmsi": "701001024",
-     "nombre": "ALBERTO CACHIARELLI",
-     "bandera": "AR",
-     "tipo": "carga",
-     "eslora": null,
-     "fluvial": true,
-     "calado": null,
-     "destino": "",
-     "desde": "2026-12-18T16:20:58Z",
      "desde_antes": false
     }
    ]
@@ -456,7 +444,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
