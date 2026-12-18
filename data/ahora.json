@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T13:01:37Z",
+ "actualizado": "2026-12-18T13:10:55Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -212,25 +212,6 @@
    ]
   },
   {
-   "id": "puerto-de-villa-constitucion-unidad-ii-villa-constitucion",
-   "nombre": "Puerto de Villa Constitución - Unidad II",
-   "localidad": "Villa Constitución",
-   "buques": [
-    {
-     "mmsi": "477151900",
-     "nombre": "GREAT INTELLIGENCE",
-     "bandera": "HK",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.7,
-     "destino": "AR VCN",
-     "desde": "2026-12-14T11:31:17Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "zona-franca-santafesina-villa-constitucion",
    "nombre": "Zona Franca Santafesina",
    "localidad": "Villa Constitución",
@@ -262,18 +243,6 @@
    "destino": "AR SLO",
    "desde": "2026-12-14T00:59:23Z",
    "desde_antes": true
-  },
-  {
-   "mmsi": "755056000",
-   "nombre": "RE KYRIOS",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 397.0,
-   "fluvial": true,
-   "calado": 2.9,
-   "destino": "ASUNCION",
-   "desde": "2026-12-14T03:40:55Z",
-   "desde_antes": false
   },
   {
    "mmsi": "636024349",
@@ -369,18 +338,6 @@
    "calado": 7.9,
    "destino": "ARROS",
    "desde": "2026-12-17T20:31:17Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "755042000",
-   "nombre": "RE ASUNCION",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 106.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "TRES FRONTERAS",
-   "desde": "2026-12-17T21:41:11Z",
    "desde_antes": false
   },
   {
@@ -516,7 +473,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
