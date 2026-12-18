@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T01:10:56Z",
+ "actualizado": "2026-12-18T01:20:51Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,18 +17,6 @@
      "calado": 7.1,
      "destino": "SAN LORENZO",
      "desde": "2026-12-16T15:40:57Z",
-     "desde_antes": false
-    },
-    {
-     "mmsi": "477212300",
-     "nombre": "SC DIAMOND",
-     "bandera": "HK",
-     "tipo": "tanquero",
-     "eslora": 159.0,
-     "fluvial": false,
-     "calado": 6.9,
-     "destino": "AR SLO",
-     "desde": "2026-12-17T23:31:16Z",
      "desde_antes": false
     }
    ]
@@ -216,7 +204,7 @@
      "tipo": "carga",
      "eslora": 180.0,
      "fluvial": false,
-     "calado": 9.6,
+     "calado": 9.7,
      "destino": "BR RIG",
      "desde": "2026-12-17T01:50:58Z",
      "desde_antes": false
@@ -336,6 +324,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "fluvial": true,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-16T23:01:36Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636023897",
    "nombre": "ANNELIESE",
    "bandera": "LR",
@@ -357,18 +357,6 @@
    "calado": 7.5,
    "destino": "AR SLO",
    "desde": "2026-12-17T08:31:14Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "755164000",
-   "nombre": "BELEN B",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 420.0,
-   "fluvial": false,
-   "calado": 3.0,
-   "destino": "BUENOS AIRES",
-   "desde": "2026-12-17T11:50:56Z",
    "desde_antes": false
   },
   {
@@ -420,18 +408,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 60.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-17T23:10:51Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "755000020",
    "nombre": "AGUARA",
    "bandera": "PY",
@@ -456,7 +432,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
