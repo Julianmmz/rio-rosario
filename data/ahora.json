@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T10:31:15Z",
+ "actualizado": "2026-12-18T10:41:17Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -355,6 +355,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "fluvial": true,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-16T23:01:36Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636023897",
    "nombre": "ANNELIESE",
    "bandera": "LR",
@@ -535,7 +547,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 13,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
