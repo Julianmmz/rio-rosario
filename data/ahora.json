@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T22:31:12Z",
+ "actualizado": "2026-12-18T22:41:04Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -446,18 +446,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755000020",
-   "nombre": "AGUARA",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 331.0,
-   "fluvial": true,
-   "calado": 9.2,
-   "destino": "ASUNCION",
-   "desde": "2026-12-18T21:10:55Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538009583",
    "nombre": "EVER MAJESTY",
    "bandera": "MH",
@@ -470,7 +458,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 12,
  "rio": {
   "fecha": "2026-12-18",
   "altura": 4.86
