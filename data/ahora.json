@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T11:31:18Z",
+ "actualizado": "2026-12-18T11:40:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -319,6 +319,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006297",
+   "nombre": "ANTONIO MARIA FERRO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 45.0,
+   "fluvial": true,
+   "calado": 3.3,
+   "destino": "KM 376",
+   "desde": "2026-12-14T19:20:51Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "246894000",
    "nombre": "HANZE GDANSK",
    "bandera": "NL",
@@ -340,18 +352,6 @@
    "calado": 8.9,
    "destino": "ARSLO",
    "desde": "2026-12-16T10:31:20Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "755024000",
-   "nombre": "CAVALIER XII",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 209.0,
-   "fluvial": true,
-   "calado": 2.7,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-16T23:01:36Z",
    "desde_antes": false
   },
   {
@@ -523,6 +523,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006857",
+   "nombre": "BAP  24",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 33.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-18T10:20:56Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "701001276",
    "nombre": "MISIONES",
    "bandera": "AR",
@@ -533,9 +545,33 @@
    "destino": "",
    "desde": "2026-12-18T10:31:15Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006245",
+   "nombre": "SAN JOSE V",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 139.0,
+   "fluvial": true,
+   "calado": 2.5,
+   "destino": "KM 238",
+   "desde": "2026-12-18T11:01:37Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701006901",
+   "nombre": "DON PANCHO GIRALDEZ",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 30.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-18T11:01:37Z",
+   "desde_antes": false
   }
  ],
- "navegando": 12,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
