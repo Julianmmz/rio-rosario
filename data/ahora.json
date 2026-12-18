@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T05:40:55Z",
+ "actualizado": "2026-12-18T05:50:54Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -224,25 +224,6 @@
    ]
   },
   {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
-   "buques": [
-    {
-     "mmsi": "256654000",
-     "nombre": "SANTA VENERA",
-     "bandera": "MT",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.4,
-     "destino": "ARROS",
-     "desde": "2026-12-18T03:31:14Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "zona-franca-santafesina-villa-constitucion",
    "nombre": "Zona Franca Santafesina",
    "localidad": "Villa Constitución",
@@ -274,18 +255,6 @@
    "destino": "AR SLO",
    "desde": "2026-12-14T00:59:23Z",
    "desde_antes": true
-  },
-  {
-   "mmsi": "636024349",
-   "nombre": "ZY YULONG",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 199.0,
-   "fluvial": false,
-   "calado": 7.0,
-   "destino": "GHTKD>ARSLO",
-   "desde": "2026-12-14T16:50:53Z",
-   "desde_antes": false
   },
   {
    "mmsi": "246894000",
@@ -345,18 +314,6 @@
    "calado": 7.0,
    "destino": "AR SLO",
    "desde": "2026-12-17T15:10:55Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701007072",
-   "nombre": "BASTIANIN",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 41.0,
-   "fluvial": false,
-   "calado": 2.4,
-   "destino": "",
-   "desde": "2026-12-17T20:10:52Z",
    "desde_antes": false
   },
   {
@@ -432,7 +389,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
