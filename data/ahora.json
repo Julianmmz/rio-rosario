@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T02:10:54Z",
+ "actualizado": "2026-12-18T02:20:51Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -205,6 +205,25 @@
    ]
   },
   {
+   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
+   "nombre": "Punta Alvear - Cargill Argentina S.A.",
+   "localidad": "Pueblo Esther",
+   "buques": [
+    {
+     "mmsi": "538012496",
+     "nombre": "WHITBY",
+     "bandera": "MH",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 9.7,
+     "destino": "BR RIG",
+     "desde": "2026-12-17T01:50:58Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "puerto-de-villa-constitucion-unidad-ii-villa-constitucion",
    "nombre": "Puerto de Villa Constitución - Unidad II",
    "localidad": "Villa Constitución",
@@ -317,6 +336,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "fluvial": true,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-16T23:01:36Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636023897",
    "nombre": "ANNELIESE",
    "bandera": "LR",
@@ -410,6 +441,18 @@
    "calado": 6.7,
    "destino": "AR SLO",
    "desde": "2026-12-18T01:31:20Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701006245",
+   "nombre": "SAN JOSE V",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 139.0,
+   "fluvial": true,
+   "calado": 2.5,
+   "destino": "KM 238",
+   "desde": "2026-12-18T01:50:50Z",
    "desde_antes": false
   }
  ],
