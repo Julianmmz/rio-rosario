@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T03:31:14Z",
+ "actualizado": "2026-12-18T03:40:55Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -360,30 +360,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701007072",
-   "nombre": "BASTIANIN",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 41.0,
-   "fluvial": false,
-   "calado": 2.4,
-   "destino": "",
-   "desde": "2026-12-17T20:10:52Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "255915644",
-   "nombre": "NORDCHEETAH",
-   "bandera": "PT",
-   "tipo": "carga",
-   "eslora": 170.0,
-   "fluvial": false,
-   "calado": 7.9,
-   "destino": "ARROS",
-   "desde": "2026-12-17T20:31:17Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "755042000",
    "nombre": "RE ASUNCION",
    "bandera": "PY",
@@ -454,21 +430,9 @@
    "destino": "",
    "desde": "2026-12-18T02:10:54Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "701006926",
-   "nombre": "FAVORITO SAN ANTONIO",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 34.0,
-   "fluvial": true,
-   "calado": 2.8,
-   "destino": "",
-   "desde": "2026-12-18T02:20:51Z",
-   "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
