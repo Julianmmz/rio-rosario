@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T02:32:06Z",
+ "actualizado": "2026-12-18T02:41:00Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -200,25 +200,6 @@
      "calado": 7.0,
      "destino": "SAN LORENZO",
      "desde": "2026-12-17T16:20:57Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
-   "buques": [
-    {
-     "mmsi": "538012496",
-     "nombre": "WHITBY",
-     "bandera": "MH",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 9.7,
-     "destino": "BR RIG",
-     "desde": "2026-12-17T01:50:58Z",
      "desde_antes": false
     }
    ]
@@ -442,9 +423,33 @@
    "destino": "KM 238",
    "desde": "2026-12-18T01:50:50Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006242",
+   "nombre": "JILGUERO 1",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 60.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "SAN NICOLASS",
+   "desde": "2026-12-18T02:10:54Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701000971",
+   "nombre": "BUCANERO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 44.0,
+   "fluvial": true,
+   "calado": 3.0,
+   "destino": "",
+   "desde": "2026-12-18T02:10:54Z",
+   "desde_antes": false
   }
  ],
- "navegando": 12,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
