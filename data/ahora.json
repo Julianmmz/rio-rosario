@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T11:01:37Z",
+ "actualizado": "2026-12-18T11:10:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -379,6 +379,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755164000",
+   "nombre": "BELEN B",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 420.0,
+   "fluvial": false,
+   "calado": 3.0,
+   "destino": "BUENOS AIRES",
+   "desde": "2026-12-17T11:50:56Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636020148",
    "nombre": "ADMIRAL REIWA",
    "bandera": "LR",
@@ -523,35 +535,11 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006857",
-   "nombre": "BAP  24",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 33.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-18T10:20:56Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701001276",
    "nombre": "MISIONES",
    "bandera": "AR",
    "tipo": "carga",
    "eslora": 27.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-18T10:31:15Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701006876",
-   "nombre": "RIO BARADERO",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 21.0,
    "fluvial": true,
    "calado": null,
    "destino": "",
