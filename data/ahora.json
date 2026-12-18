@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T03:51:06Z",
+ "actualizado": "2026-12-18T04:01:40Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -167,25 +167,6 @@
    ]
   },
   {
-   "id": "axion-terminal-san-lorenzo-puerto-general-san-martin",
-   "nombre": "Axion Terminal San Lorenzo",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "538009801",
-     "nombre": "HELIOS",
-     "bandera": "MH",
-     "tipo": "tanquero",
-     "eslora": 145.0,
-     "fluvial": false,
-     "calado": 9.1,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-16T03:01:28Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "a-c-a-san-lorenzo-san-lorenzo",
    "nombre": "A.C.A. San Lorenzo",
    "localidad": "San Lorenzo",
@@ -224,20 +205,20 @@
    ]
   },
   {
-   "id": "puerto-de-villa-constitucion-unidad-ii-villa-constitucion",
-   "nombre": "Puerto de Villa Constitución - Unidad II",
-   "localidad": "Villa Constitución",
+   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
+   "nombre": "Punta Alvear - Cargill Argentina S.A.",
+   "localidad": "Pueblo Esther",
    "buques": [
     {
-     "mmsi": "477151900",
-     "nombre": "GREAT INTELLIGENCE",
-     "bandera": "HK",
+     "mmsi": "256654000",
+     "nombre": "SANTA VENERA",
+     "bandera": "MT",
      "tipo": "carga",
      "eslora": 180.0,
      "fluvial": false,
-     "calado": 6.7,
-     "destino": "AR VCN",
-     "desde": "2026-12-14T11:31:17Z",
+     "calado": 6.4,
+     "destino": "ARROS",
+     "desde": "2026-12-18T03:31:14Z",
      "desde_antes": false
     }
    ]
@@ -274,18 +255,6 @@
    "destino": "AR SLO",
    "desde": "2026-12-14T00:59:23Z",
    "desde_antes": true
-  },
-  {
-   "mmsi": "755056000",
-   "nombre": "RE KYRIOS",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 397.0,
-   "fluvial": true,
-   "calado": 2.9,
-   "destino": "ASUNCION",
-   "desde": "2026-12-14T03:40:55Z",
-   "desde_antes": false
   },
   {
    "mmsi": "636024349",
@@ -430,9 +399,21 @@
    "destino": "",
    "desde": "2026-12-18T02:10:54Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701001504",
+   "nombre": "FAVORITA M",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 34.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-18T03:31:14Z",
+   "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
