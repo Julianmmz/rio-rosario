@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T19:40:57Z",
+ "actualizado": "2026-12-18T19:50:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -375,9 +375,21 @@
    "destino": "",
    "desde": "2026-12-18T18:31:14Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006245",
+   "nombre": "SAN JOSE V",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 139.0,
+   "fluvial": true,
+   "calado": 2.5,
+   "destino": "KM 238",
+   "desde": "2026-12-18T19:10:59Z",
+   "desde_antes": false
   }
  ],
- "navegando": 14,
+ "navegando": 13,
  "rio": {
   "fecha": "2026-12-18",
   "altura": 4.86
