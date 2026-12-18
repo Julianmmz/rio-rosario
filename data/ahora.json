@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T23:50:59Z",
+ "actualizado": "2026-12-18T00:01:36Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,6 +17,18 @@
      "calado": 7.1,
      "destino": "SAN LORENZO",
      "desde": "2026-12-16T15:40:57Z",
+     "desde_antes": false
+    },
+    {
+     "mmsi": "477212300",
+     "nombre": "SC DIAMOND",
+     "bandera": "HK",
+     "tipo": "tanquero",
+     "eslora": 159.0,
+     "fluvial": false,
+     "calado": 6.9,
+     "destino": "AR SLO",
+     "desde": "2026-12-17T23:31:16Z",
      "desde_antes": false
     }
    ]
@@ -131,6 +143,25 @@
      "calado": 7.0,
      "destino": "ARSLO",
      "desde": "2026-12-15T22:21:00Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "terminal-chacabuco-ypf-argentina-puerto-general-san-martin",
+   "nombre": "Terminal Chacabuco - YPF Argentina",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "701153000",
+     "nombre": "PAULINO C",
+     "bandera": "AR",
+     "tipo": "tanquero",
+     "eslora": 144.0,
+     "fluvial": false,
+     "calado": 8.2,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-17T23:31:16Z",
      "desde_antes": false
     }
    ]
@@ -432,7 +463,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
