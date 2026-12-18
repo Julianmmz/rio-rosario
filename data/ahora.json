@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T01:41:18Z",
+ "actualizado": "2026-12-18T01:50:50Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -336,18 +336,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755024000",
-   "nombre": "CAVALIER XII",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 209.0,
-   "fluvial": true,
-   "calado": 2.7,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-16T23:01:36Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636023897",
    "nombre": "ANNELIESE",
    "bandera": "LR",
@@ -420,18 +408,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755000020",
-   "nombre": "AGUARA",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 331.0,
-   "fluvial": true,
-   "calado": 9.2,
-   "destino": "ASUNCION",
-   "desde": "2026-12-17T23:20:59Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701001504",
    "nombre": "FAVORITA M",
    "bandera": "AR",
@@ -444,7 +420,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
