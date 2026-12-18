@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T15:31:19Z",
+ "actualizado": "2026-12-18T15:41:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -74,6 +74,25 @@
      "calado": 6.4,
      "destino": "AR SLO",
      "desde": "2026-12-16T13:31:17Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "oil-combustibles-puerto-general-san-martin",
+   "nombre": "Oil Combustibles",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "701137000",
+     "nombre": "PUNTA PIRAMIDES",
+     "bandera": "AR",
+     "tipo": "tanquero",
+     "eslora": 143.0,
+     "fluvial": false,
+     "calado": 6.8,
+     "destino": "PAMPA SAN LORENZO",
+     "desde": "2026-12-18T15:01:38Z",
      "desde_antes": false
     }
    ]
@@ -353,6 +372,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "636016697",
+   "nombre": "NEW VENTURE",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.7,
+   "destino": "RECALADA",
+   "desde": "2026-12-18T06:40:56Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "314690000",
    "nombre": "KARAMEL",
    "bandera": "BB",
@@ -399,9 +430,21 @@
    "destino": "KM 238",
    "desde": "2026-12-18T14:51:13Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "352004590",
+   "nombre": "ORIONI",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 181.0,
+   "fluvial": false,
+   "calado": 6.6,
+   "destino": "RECALADA",
+   "desde": "2026-12-18T15:01:38Z",
+   "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
