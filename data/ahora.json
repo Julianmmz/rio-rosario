@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T03:01:32Z",
+ "actualizado": "2026-12-18T03:10:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -162,6 +162,25 @@
      "calado": 8.2,
      "destino": "SAN LORENZO",
      "desde": "2026-12-17T23:31:16Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "axion-terminal-san-lorenzo-puerto-general-san-martin",
+   "nombre": "Axion Terminal San Lorenzo",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "538009801",
+     "nombre": "HELIOS",
+     "bandera": "MH",
+     "tipo": "tanquero",
+     "eslora": 145.0,
+     "fluvial": false,
+     "calado": 9.1,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-16T03:01:28Z",
      "desde_antes": false
     }
    ]
