@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T17:31:18Z",
+ "actualizado": "2026-12-18T17:40:55Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -442,9 +442,21 @@
    "destino": "RECALADA",
    "desde": "2026-12-18T15:01:38Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006242",
+   "nombre": "JILGUERO 1",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 60.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "SAN NICOLASS",
+   "desde": "2026-12-18T17:01:30Z",
+   "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
