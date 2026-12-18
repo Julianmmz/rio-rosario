@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T09:21:01Z",
+ "actualizado": "2026-12-18T09:31:18Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -324,6 +324,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "fluvial": true,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-16T23:01:36Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636023897",
    "nombre": "ANNELIESE",
    "bandera": "LR",
@@ -502,9 +514,21 @@
    "destino": "AR SLO",
    "desde": "2026-12-18T08:11:16Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "352002066",
+   "nombre": "CHIEF SEATTLE",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 190.0,
+   "fluvial": false,
+   "calado": 5.5,
+   "destino": "AR SLO",
+   "desde": "2026-12-18T08:51:10Z",
+   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
