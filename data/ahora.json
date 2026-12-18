@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T15:51:02Z",
+ "actualizado": "2026-12-18T16:01:33Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -336,18 +336,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "636020148",
-   "nombre": "ADMIRAL REIWA",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.0,
-   "destino": "AR SLO",
-   "desde": "2026-12-17T15:10:55Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538004750",
    "nombre": "FEDERAL TYNE",
    "bandera": "MH",
@@ -444,7 +432,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
