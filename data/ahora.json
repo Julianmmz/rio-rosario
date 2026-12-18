@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T22:20:56Z",
+ "actualizado": "2026-12-18T22:31:12Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -443,18 +443,6 @@
    "calado": 6.8,
    "destino": "AR ROS",
    "desde": "2026-12-18T19:20:58Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 60.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-18T19:50:57Z",
    "desde_antes": false
   },
   {
