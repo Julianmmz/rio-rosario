@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T13:50:53Z",
+ "actualizado": "2026-12-18T14:01:40Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -93,6 +93,18 @@
      "calado": 5.0,
      "destino": "ARSLO",
      "desde": "2026-12-16T18:50:52Z",
+     "desde_antes": false
+    },
+    {
+     "mmsi": "701001024",
+     "nombre": "ALBERTO CACHIARELLI",
+     "bandera": "AR",
+     "tipo": "carga",
+     "eslora": null,
+     "fluvial": true,
+     "calado": null,
+     "destino": "",
+     "desde": "2026-12-18T13:31:26Z",
      "desde_antes": false
     }
    ]
@@ -343,18 +355,6 @@
    "calado": 7.6,
    "destino": "AR SLO",
    "desde": "2026-12-18T03:51:06Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "636016697",
-   "nombre": "NEW VENTURE",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.7,
-   "destino": "RECALADA",
-   "desde": "2026-12-18T06:40:56Z",
    "desde_antes": false
   },
   {
