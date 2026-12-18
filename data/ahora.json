@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T08:40:57Z",
+ "actualizado": "2026-12-18T08:43:17Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -360,15 +360,15 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755000020",
-   "nombre": "AGUARA",
+   "mmsi": "755042000",
+   "nombre": "RE ASUNCION",
    "bandera": "PY",
    "tipo": "tanquero",
-   "eslora": 331.0,
+   "eslora": 106.0,
    "fluvial": true,
-   "calado": 9.2,
-   "destino": "ASUNCION",
-   "desde": "2026-12-17T23:20:59Z",
+   "calado": 2.6,
+   "destino": "TRES FRONTERAS",
+   "desde": "2026-12-17T21:41:11Z",
    "desde_antes": false
   },
   {
@@ -393,6 +393,18 @@
    "calado": 3.0,
    "destino": "",
    "desde": "2026-12-18T02:10:54Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701001504",
+   "nombre": "FAVORITA M",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 34.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-18T03:31:14Z",
    "desde_antes": false
   },
   {
@@ -441,6 +453,18 @@
    "calado": 6.0,
    "destino": "ARSLO",
    "desde": "2026-12-18T07:20:57Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "314690000",
+   "nombre": "KARAMEL",
+   "bandera": "BB",
+   "tipo": "carga",
+   "eslora": 176.0,
+   "fluvial": false,
+   "calado": 6.0,
+   "destino": "AR SLO",
+   "desde": "2026-12-18T08:11:16Z",
    "desde_antes": false
   }
  ],
