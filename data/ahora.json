@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T07:50:56Z",
+ "actualizado": "2026-12-18T08:01:31Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -224,25 +224,6 @@
    ]
   },
   {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
-   "buques": [
-    {
-     "mmsi": "256654000",
-     "nombre": "SANTA VENERA",
-     "bandera": "MT",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.4,
-     "destino": "ARROS",
-     "desde": "2026-12-18T03:31:14Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "puerto-de-villa-constitucion-unidad-ii-villa-constitucion",
    "nombre": "Puerto de Villa Constitución - Unidad II",
    "localidad": "Villa Constitución",
@@ -293,18 +274,6 @@
    "destino": "AR SLO",
    "desde": "2026-12-14T00:59:23Z",
    "desde_antes": true
-  },
-  {
-   "mmsi": "755056000",
-   "nombre": "RE KYRIOS",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 397.0,
-   "fluvial": true,
-   "calado": 2.9,
-   "destino": "ASUNCION",
-   "desde": "2026-12-14T03:40:55Z",
-   "desde_antes": false
   },
   {
    "mmsi": "636024349",
@@ -485,9 +454,33 @@
    "destino": "RECALADA",
    "desde": "2026-12-18T06:40:56Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006242",
+   "nombre": "JILGUERO 1",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 60.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "SAN NICOLASS",
+   "desde": "2026-12-18T07:20:57Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "314542000",
+   "nombre": "LADY SACHA",
+   "bandera": "BB",
+   "tipo": "carga",
+   "eslora": 183.0,
+   "fluvial": false,
+   "calado": 6.0,
+   "destino": "ARSLO",
+   "desde": "2026-12-18T07:20:57Z",
+   "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
