@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T03:10:58Z",
+ "actualizado": "2026-12-18T03:20:59Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -372,6 +372,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
+   "destino": "",
+   "desde": "2026-12-17T20:10:52Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "255915644",
    "nombre": "NORDCHEETAH",
    "bandera": "PT",
@@ -468,7 +480,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-17",
   "altura": 4.84
