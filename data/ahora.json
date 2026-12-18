@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T18:51:13Z",
+ "actualizado": "2026-12-18T19:01:31Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -420,21 +420,21 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
+   "mmsi": "701001024",
+   "nombre": "ALBERTO CACHIARELLI",
    "bandera": "AR",
    "tipo": "carga",
-   "eslora": 60.0,
+   "eslora": null,
    "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-18T17:01:30Z",
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-18T18:31:14Z",
    "desde_antes": false
   }
  ],
  "navegando": 9,
  "rio": {
-  "fecha": "2026-12-17",
-  "altura": 4.84
+  "fecha": "2026-12-18",
+  "altura": 4.86
  }
 }
