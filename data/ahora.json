@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T06:01:32Z",
+ "actualizado": "2026-12-19T06:10:55Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -443,18 +443,6 @@
    "calado": 2.5,
    "destino": "KM 238",
    "desde": "2026-12-19T00:20:58Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "755042000",
-   "nombre": "RE ASUNCION",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 106.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "TRES FRONTERAS",
-   "desde": "2026-12-19T02:13:38Z",
    "desde_antes": false
   },
   {
