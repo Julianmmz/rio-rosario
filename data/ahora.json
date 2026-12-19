@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T08:31:28Z",
+ "actualizado": "2026-12-19T08:40:54Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,6 +17,18 @@
      "calado": 6.9,
      "destino": "AR SLO",
      "desde": "2026-12-17T23:31:16Z",
+     "desde_antes": false
+    },
+    {
+     "mmsi": "636020148",
+     "nombre": "ADMIRAL REIWA",
+     "bandera": "LR",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "fluvial": false,
+     "calado": 7.0,
+     "destino": "AR SLO",
+     "desde": "2026-12-18T20:11:58Z",
      "desde_antes": false
     }
    ]
@@ -494,19 +506,19 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006915",
-   "nombre": "EL LIBERTADOR",
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
    "bandera": "AR",
    "tipo": "carga",
-   "eslora": 47.0,
-   "fluvial": true,
-   "calado": 6.0,
-   "destino": "KM 352",
-   "desde": "2026-12-19T07:56:23Z",
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
+   "destino": "",
+   "desde": "2026-12-19T08:01:46Z",
    "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-18",
   "altura": 4.86
