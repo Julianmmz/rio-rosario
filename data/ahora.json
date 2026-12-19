@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T13:20:57Z",
+ "actualizado": "2026-12-19T13:31:14Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,6 +17,25 @@
      "calado": 7.0,
      "destino": "AR SLO",
      "desde": "2026-12-18T20:11:58Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "cofco-international-argentina-s-a-timbues",
+   "nombre": "Cofco International Argentina S.A",
+   "localidad": "Timbúes",
+   "buques": [
+    {
+     "mmsi": "352004590",
+     "nombre": "ORIONI",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 181.0,
+     "fluvial": false,
+     "calado": 6.6,
+     "destino": "RECALADA",
+     "desde": "2026-12-19T12:51:19Z",
      "desde_antes": false
     }
    ]
@@ -419,6 +438,18 @@
    "calado": 2.5,
    "destino": "KM 238",
    "desde": "2026-12-19T00:20:58Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "755042000",
+   "nombre": "RE ASUNCION",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 106.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "TRES FRONTERAS",
+   "desde": "2026-12-19T02:13:38Z",
    "desde_antes": false
   },
   {
