@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T01:11:06Z",
+ "actualizado": "2026-12-19T01:20:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -388,18 +388,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755164000",
-   "nombre": "BELEN B",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 420.0,
-   "fluvial": false,
-   "calado": 3.0,
-   "destino": "BUENOS AIRES",
-   "desde": "2026-12-17T11:50:56Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "255915644",
    "nombre": "NORDCHEETAH",
    "bandera": "PT",
@@ -517,18 +505,6 @@
    "calado": 7.5,
    "destino": "AR SLO",
    "desde": "2026-12-18T21:31:13Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 60.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-18T23:01:35Z",
    "desde_antes": false
   },
   {
