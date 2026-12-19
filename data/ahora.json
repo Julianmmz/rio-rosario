@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T21:31:13Z",
+ "actualizado": "2026-12-19T21:40:56Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -231,25 +231,6 @@
    ]
   },
   {
-   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
-   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
-   "localidad": "Puerto Arroyo Seco",
-   "buques": [
-    {
-     "mmsi": "636016697",
-     "nombre": "NEW VENTURE",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 7.7,
-     "destino": "RECALADA",
-     "desde": "2026-12-18T19:20:58Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "zona-franca-santafesina-villa-constitucion",
    "nombre": "Zona Franca Santafesina",
    "localidad": "Villa Constitución",
@@ -391,6 +372,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "311001037",
+   "nombre": "STAR DIAMOND",
+   "bandera": "BS",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.1,
+   "destino": "AR SLO",
+   "desde": "2026-12-19T06:50:58Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "701006242",
    "nombre": "JILGUERO 1",
    "bandera": "AR",
@@ -403,6 +396,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701001264",
+   "nombre": "TRIUNFOS",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 27.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-19T12:40:54Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "372612000",
    "nombre": "APOGEE ENDEAVOUR",
    "bandera": "PA",
@@ -412,18 +417,6 @@
    "calado": 5.6,
    "destino": "ARROS",
    "desde": "2026-12-19T15:31:15Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "755024000",
-   "nombre": "CAVALIER XII",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 209.0,
-   "fluvial": true,
-   "calado": 2.7,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-19T17:21:00Z",
    "desde_antes": false
   },
   {
@@ -475,7 +468,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 14,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-19",
   "altura": 4.87
