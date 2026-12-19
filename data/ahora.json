@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T09:31:19Z",
+ "actualizado": "2026-12-19T09:40:55Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,18 +17,6 @@
      "calado": 6.9,
      "destino": "AR SLO",
      "desde": "2026-12-17T23:31:16Z",
-     "desde_antes": false
-    },
-    {
-     "mmsi": "636020148",
-     "nombre": "ADMIRAL REIWA",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 7.0,
-     "destino": "AR SLO",
-     "desde": "2026-12-18T20:11:58Z",
      "desde_antes": false
     }
    ]
@@ -434,18 +422,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006926",
-   "nombre": "FAVORITO SAN ANTONIO",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 34.0,
-   "fluvial": true,
-   "calado": 2.8,
-   "destino": "",
-   "desde": "2026-12-18T21:31:13Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538009583",
    "nombre": "EVER MAJESTY",
    "bandera": "MH",
@@ -455,6 +431,18 @@
    "calado": 7.5,
    "destino": "AR SLO",
    "desde": "2026-12-18T21:31:13Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "fluvial": true,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-18T21:41:05Z",
    "desde_antes": false
   },
   {
