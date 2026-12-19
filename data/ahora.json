@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T12:01:29Z",
+ "actualizado": "2026-12-19T12:11:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -36,25 +36,6 @@
      "calado": 7.2,
      "destino": "SAN LORENZO",
      "desde": "2026-12-17T08:31:14Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "terminal-6-s-a-timbues",
-   "nombre": "Terminal 6 S.A",
-   "localidad": "Timbúes",
-   "buques": [
-    {
-     "mmsi": "636025403",
-     "nombre": "BLUE HORIZON",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.6,
-     "destino": "ARSLO",
-     "desde": "2026-12-17T13:20:54Z",
      "desde_antes": false
     }
    ]
@@ -345,6 +326,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755164000",
+   "nombre": "BELEN B",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 420.0,
+   "fluvial": false,
+   "calado": 3.0,
+   "destino": "BUENOS AIRES",
+   "desde": "2026-12-17T11:50:56Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "538004750",
    "nombre": "FEDERAL TYNE",
    "bandera": "MH",
@@ -499,21 +492,9 @@
    "destino": "SAN NICOLASS",
    "desde": "2026-12-19T08:40:54Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "701006915",
-   "nombre": "EL LIBERTADOR",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 47.0,
-   "fluvial": true,
-   "calado": 6.0,
-   "destino": "KM 352",
-   "desde": "2026-12-19T10:20:54Z",
-   "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-18",
   "altura": 4.86
