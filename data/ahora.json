@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T16:11:11Z",
+ "actualizado": "2026-12-19T16:21:10Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -332,7 +332,7 @@
    "tipo": "carga",
    "eslora": 190.0,
    "fluvial": false,
-   "calado": 6.7,
+   "calado": 6.3,
    "destino": "AR SLO",
    "desde": "2026-12-18T01:31:20Z",
    "desde_antes": false
@@ -518,18 +518,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006915",
-   "nombre": "EL LIBERTADOR",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 47.0,
-   "fluvial": true,
-   "calado": 6.0,
-   "destino": "KM 352",
-   "desde": "2026-12-19T15:31:15Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "372612000",
    "nombre": "APOGEE ENDEAVOUR",
    "bandera": "PA",
@@ -540,21 +528,9 @@
    "destino": "ARROS",
    "desde": "2026-12-19T15:31:15Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "701006876",
-   "nombre": "RIO BARADERO",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 21.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-19T15:40:57Z",
-   "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-18",
   "altura": 4.86
