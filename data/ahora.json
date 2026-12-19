@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T07:31:15Z",
+ "actualizado": "2026-12-19T07:40:55Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -470,18 +470,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 60.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-19T05:50:55Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "755000020",
    "nombre": "AGUARA",
    "bandera": "PY",
@@ -506,7 +494,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-18",
   "altura": 4.86
