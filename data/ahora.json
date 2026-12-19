@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T20:31:13Z",
+ "actualizado": "2026-12-19T20:40:51Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -515,18 +515,6 @@
    "calado": 2.8,
    "destino": "",
    "desde": "2026-12-19T17:31:15Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701007072",
-   "nombre": "BASTIANIN",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 41.0,
-   "fluvial": false,
-   "calado": 2.4,
-   "destino": "",
-   "desde": "2026-12-19T19:41:07Z",
    "desde_antes": false
   }
  ],
