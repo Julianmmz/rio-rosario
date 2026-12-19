@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T13:10:57Z",
+ "actualizado": "2026-12-19T13:20:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -326,18 +326,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755164000",
-   "nombre": "BELEN B",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 420.0,
-   "fluvial": false,
-   "calado": 3.0,
-   "destino": "BUENOS AIRES",
-   "desde": "2026-12-17T11:50:56Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538004750",
    "nombre": "FEDERAL TYNE",
    "bandera": "MH",
@@ -434,18 +422,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755042000",
-   "nombre": "RE ASUNCION",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 106.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "TRES FRONTERAS",
-   "desde": "2026-12-19T02:13:38Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "212257000",
    "nombre": "REVENGER",
    "bandera": "CY",
@@ -506,7 +482,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 12,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-18",
   "altura": 4.86
