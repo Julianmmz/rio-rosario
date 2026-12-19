@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T14:40:56Z",
+ "actualizado": "2026-12-19T14:50:56Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -364,7 +364,7 @@
    "eslora": 199.0,
    "fluvial": false,
    "calado": 7.6,
-   "destino": "AR SLO",
+   "destino": "ZONZ CUMON",
    "desde": "2026-12-18T03:51:06Z",
    "desde_antes": false
   },
@@ -453,6 +453,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "212257000",
+   "nombre": "REVENGER",
+   "bandera": "CY",
+   "tipo": "carga",
+   "eslora": 180.0,
+   "fluvial": false,
+   "calado": 6.1,
+   "destino": "AR SLO",
+   "desde": "2026-12-19T04:40:55Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "311001037",
    "nombre": "STAR DIAMOND",
    "bandera": "BS",
@@ -489,6 +501,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701001264",
+   "nombre": "TRIUNFOS",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 27.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-19T12:40:54Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "701006297",
    "nombre": "ANTONIO MARIA FERRO",
    "bandera": "AR",
@@ -498,30 +522,6 @@
    "calado": 3.3,
    "destino": "KM 376",
    "desde": "2026-12-19T13:10:57Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701006915",
-   "nombre": "EL LIBERTADOR",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 47.0,
-   "fluvial": true,
-   "calado": 6.0,
-   "destino": "KM 352",
-   "desde": "2026-12-19T13:10:57Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "755024000",
-   "nombre": "CAVALIER XII",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 209.0,
-   "fluvial": true,
-   "calado": 2.7,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-19T13:20:57Z",
    "desde_antes": false
   }
  ],
