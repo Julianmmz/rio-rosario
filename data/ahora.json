@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T13:31:14Z",
+ "actualizado": "2026-12-19T13:40:59Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -129,7 +129,7 @@
      "eslora": 199.0,
      "fluvial": false,
      "calado": 7.0,
-     "destino": "AR SLO",
+     "destino": "ZONA COMUN AR",
      "desde": "2026-12-17T08:20:54Z",
      "desde_antes": false
     }
@@ -511,9 +511,33 @@
    "destino": "",
    "desde": "2026-12-19T12:40:54Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006297",
+   "nombre": "ANTONIO MARIA FERRO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 45.0,
+   "fluvial": true,
+   "calado": 3.3,
+   "destino": "KM 376",
+   "desde": "2026-12-19T13:10:57Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701006915",
+   "nombre": "EL LIBERTADOR",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 47.0,
+   "fluvial": true,
+   "calado": 6.0,
+   "destino": "KM 352",
+   "desde": "2026-12-19T13:10:57Z",
+   "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-18",
   "altura": 4.86
