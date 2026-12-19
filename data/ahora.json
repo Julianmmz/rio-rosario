@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T20:01:25Z",
+ "actualizado": "2026-12-19T20:10:54Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -93,18 +93,6 @@
      "calado": 6.2,
      "destino": "ARSLO",
      "desde": "2026-12-19T04:10:58Z",
-     "desde_antes": false
-    },
-    {
-     "mmsi": "701001024",
-     "nombre": "ALBERTO CACHIARELLI",
-     "bandera": "AR",
-     "tipo": "carga",
-     "eslora": null,
-     "fluvial": true,
-     "calado": null,
-     "destino": "",
-     "desde": "2026-12-19T18:50:52Z",
      "desde_antes": false
     }
    ]
@@ -446,18 +434,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 60.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-19T08:40:54Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "372612000",
    "nombre": "APOGEE ENDEAVOUR",
    "bandera": "PA",
@@ -530,7 +506,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-19",
   "altura": 4.87
