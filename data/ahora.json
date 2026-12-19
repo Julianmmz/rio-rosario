@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T22:40:53Z",
+ "actualizado": "2026-12-19T22:50:54Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -36,25 +36,6 @@
      "calado": 6.6,
      "destino": "RECALADA",
      "desde": "2026-12-19T12:51:19Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "terminal-6-s-a-timbues",
-   "nombre": "Terminal 6 S.A",
-   "localidad": "Timbúes",
-   "buques": [
-    {
-     "mmsi": "636025403",
-     "nombre": "BLUE HORIZON",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 9.9,
-     "destino": "ESLPA",
-     "desde": "2026-12-17T13:20:54Z",
      "desde_antes": false
     }
    ]
@@ -504,9 +485,21 @@
    "destino": "SAN LORENZO  AR",
    "desde": "2026-12-19T22:01:25Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "255915589",
+   "nombre": "BOCHEM HOUSTON",
+   "bandera": "PT",
+   "tipo": "tanquero",
+   "eslora": 159.0,
+   "fluvial": false,
+   "calado": 7.2,
+   "destino": "AR SLO",
+   "desde": "2026-12-19T22:20:53Z",
+   "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-19",
   "altura": 4.87
