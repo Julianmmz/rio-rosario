@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T19:41:07Z",
+ "actualizado": "2026-12-19T19:51:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -515,6 +515,18 @@
    "calado": 2.8,
    "destino": "",
    "desde": "2026-12-19T17:31:15Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701006876",
+   "nombre": "RIO BARADERO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 21.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-19T18:10:53Z",
    "desde_antes": false
   }
  ],
