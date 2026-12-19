@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T18:31:13Z",
+ "actualizado": "2026-12-19T18:41:08Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,6 +17,25 @@
      "calado": 6.6,
      "destino": "RECALADA",
      "desde": "2026-12-19T12:51:19Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "terminal-6-s-a-timbues",
+   "nombre": "Terminal 6 S.A",
+   "localidad": "Timbúes",
+   "buques": [
+    {
+     "mmsi": "636025403",
+     "nombre": "BLUE HORIZON",
+     "bandera": "LR",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.6,
+     "destino": "ARSLO",
+     "desde": "2026-12-17T13:20:54Z",
      "desde_antes": false
     }
    ]
@@ -427,6 +446,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701001264",
+   "nombre": "TRIUNFOS",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 27.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-19T12:40:54Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "372612000",
    "nombre": "APOGEE ENDEAVOUR",
    "bandera": "PA",
@@ -475,19 +506,31 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006926",
-   "nombre": "FAVORITO SAN ANTONIO",
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
    "bandera": "AR",
    "tipo": "carga",
-   "eslora": 34.0,
-   "fluvial": true,
-   "calado": 2.8,
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
    "destino": "",
-   "desde": "2026-12-19T17:31:15Z",
+   "desde": "2026-12-19T18:10:53Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701006876",
+   "nombre": "RIO BARADERO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 21.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-19T18:10:53Z",
    "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-19",
   "altura": 4.87
