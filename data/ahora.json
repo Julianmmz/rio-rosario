@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T07:21:11Z",
+ "actualizado": "2026-12-19T07:31:15Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -245,6 +245,25 @@
      "calado": 10.1,
      "destino": "AR ROS",
      "desde": "2026-12-18T23:10:56Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
+   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
+   "localidad": "Puerto Arroyo Seco",
+   "buques": [
+    {
+     "mmsi": "636016697",
+     "nombre": "NEW VENTURE",
+     "bandera": "LR",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "fluvial": false,
+     "calado": 7.7,
+     "destino": "RECALADA",
+     "desde": "2026-12-18T19:20:58Z",
      "desde_antes": false
     }
    ]
