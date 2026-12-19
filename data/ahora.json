@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T20:50:55Z",
+ "actualizado": "2026-12-19T21:01:25Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -33,8 +33,8 @@
      "tipo": "carga",
      "eslora": 180.0,
      "fluvial": false,
-     "calado": 6.6,
-     "destino": "ARSLO",
+     "calado": 9.9,
+     "destino": "ESLPA",
      "desde": "2026-12-17T13:20:54Z",
      "desde_antes": false
     }
@@ -398,18 +398,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755042000",
-   "nombre": "RE ASUNCION",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 106.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "TRES FRONTERAS",
-   "desde": "2026-12-19T02:13:38Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "212257000",
    "nombre": "REVENGER",
    "bandera": "CY",
@@ -506,7 +494,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 12,
  "rio": {
   "fecha": "2026-12-19",
   "altura": 4.87
