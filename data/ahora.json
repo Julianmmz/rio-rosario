@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T18:01:27Z",
+ "actualizado": "2026-12-19T18:10:53Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,25 +17,6 @@
      "calado": 6.6,
      "destino": "RECALADA",
      "desde": "2026-12-19T12:51:19Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin",
-   "nombre": "CARGILL Argentina S.A. - Terminal Quebracho",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "246894000",
-     "nombre": "HANZE GDANSK",
-     "bandera": "NL",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.8,
-     "destino": "AR SLO",
-     "desde": "2026-12-18T19:50:57Z",
      "desde_antes": false
     }
    ]
