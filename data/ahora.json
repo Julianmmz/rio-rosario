@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T04:10:58Z",
+ "actualizado": "2026-12-19T04:20:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,18 +17,6 @@
      "calado": 6.9,
      "destino": "AR SLO",
      "desde": "2026-12-17T23:31:16Z",
-     "desde_antes": false
-    },
-    {
-     "mmsi": "636020148",
-     "nombre": "ADMIRAL REIWA",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 7.0,
-     "destino": "AR SLO",
-     "desde": "2026-12-18T20:11:58Z",
      "desde_antes": false
     }
    ]
