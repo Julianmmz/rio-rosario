@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T16:40:55Z",
+ "actualizado": "2026-12-19T16:50:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -458,42 +458,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701001264",
-   "nombre": "TRIUNFOS",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 27.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-19T12:40:54Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "755024000",
-   "nombre": "CAVALIER XII",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 209.0,
-   "fluvial": true,
-   "calado": 2.7,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-19T13:20:57Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701006857",
-   "nombre": "BAP  24",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 33.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-19T15:01:44Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "372612000",
    "nombre": "APOGEE ENDEAVOUR",
    "bandera": "PA",
@@ -506,7 +470,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 14,
+ "navegando": 16,
  "rio": {
   "fecha": "2026-12-18",
   "altura": 4.86
