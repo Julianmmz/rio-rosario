@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T21:01:25Z",
+ "actualizado": "2026-12-19T21:10:53Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -185,8 +185,8 @@
      "tipo": "carga",
      "eslora": 183.0,
      "fluvial": false,
-     "calado": 6.0,
-     "destino": "ARSLO",
+     "calado": 10.0,
+     "destino": "RECALDA",
      "desde": "2026-12-18T14:10:53Z",
      "desde_antes": false
     }
@@ -410,18 +410,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "311001037",
-   "nombre": "STAR DIAMOND",
-   "bandera": "BS",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.1,
-   "destino": "AR SLO",
-   "desde": "2026-12-19T06:50:58Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701006242",
    "nombre": "JILGUERO 1",
    "bandera": "AR",
@@ -458,18 +446,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755024000",
-   "nombre": "CAVALIER XII",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 209.0,
-   "fluvial": true,
-   "calado": 2.7,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-19T17:21:00Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "235114799",
    "nombre": "BERGE ANNUPURI",
    "bandera": "GB",
@@ -492,9 +468,21 @@
    "destino": "",
    "desde": "2026-12-19T17:31:15Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
+   "destino": "",
+   "desde": "2026-12-19T19:41:07Z",
+   "desde_antes": false
   }
  ],
- "navegando": 12,
+ "navegando": 13,
  "rio": {
   "fecha": "2026-12-19",
   "altura": 4.87
