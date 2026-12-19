@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T00:50:55Z",
+ "actualizado": "2026-12-19T01:01:30Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -262,6 +262,25 @@
    ]
   },
   {
+   "id": "cargill-argentina-alvear",
+   "nombre": "Cargill Argentina",
+   "localidad": "Alvear",
+   "buques": [
+    {
+     "mmsi": "755042000",
+     "nombre": "RE ASUNCION",
+     "bandera": "PY",
+     "tipo": "tanquero",
+     "eslora": 106.0,
+     "fluvial": true,
+     "calado": 2.6,
+     "destino": "TRES FRONTERAS",
+     "desde": "2026-12-19T00:20:58Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
    "nombre": "Punta Alvear - Cargill Argentina S.A.",
    "localidad": "Pueblo Esther",
@@ -465,6 +484,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006926",
+   "nombre": "FAVORITO SAN ANTONIO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 34.0,
+   "fluvial": true,
+   "calado": 2.8,
+   "destino": "",
+   "desde": "2026-12-18T21:31:13Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "538009583",
    "nombre": "EVER MAJESTY",
    "bandera": "MH",
@@ -499,9 +530,21 @@
    "destino": "ASUNCION",
    "desde": "2026-12-18T23:50:58Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006245",
+   "nombre": "SAN JOSE V",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 139.0,
+   "fluvial": true,
+   "calado": 2.5,
+   "destino": "KM 238",
+   "desde": "2026-12-19T00:20:58Z",
+   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-18",
   "altura": 4.86
