@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T18:41:08Z",
+ "actualizado": "2026-12-19T18:50:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -36,25 +36,6 @@
      "calado": 6.6,
      "destino": "ARSLO",
      "desde": "2026-12-17T13:20:54Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin",
-   "nombre": "CARGILL Argentina S.A. - Terminal Quebracho",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "246894000",
-     "nombre": "HANZE GDANSK",
-     "bandera": "NL",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.8,
-     "destino": "AR SLO",
-     "desde": "2026-12-18T19:50:57Z",
      "desde_antes": false
     }
    ]
@@ -503,6 +484,18 @@
    "calado": 6.5,
    "destino": "ARROS",
    "desde": "2026-12-19T17:21:00Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701006926",
+   "nombre": "FAVORITO SAN ANTONIO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 34.0,
+   "fluvial": true,
+   "calado": 2.8,
+   "destino": "",
+   "desde": "2026-12-19T17:31:15Z",
    "desde_antes": false
   },
   {
