@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T08:21:09Z",
+ "actualizado": "2026-12-19T08:31:28Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -333,7 +333,7 @@
    "eslora": 170.0,
    "fluvial": false,
    "calado": 7.9,
-   "destino": "ARROS",
+   "destino": "BRSSZ",
    "desde": "2026-12-17T20:31:17Z",
    "desde_antes": false
   },
@@ -492,9 +492,21 @@
    "destino": "AR SLO",
    "desde": "2026-12-19T06:50:58Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006915",
+   "nombre": "EL LIBERTADOR",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 47.0,
+   "fluvial": true,
+   "calado": 6.0,
+   "destino": "KM 352",
+   "desde": "2026-12-19T07:56:23Z",
+   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-18",
   "altura": 4.86
