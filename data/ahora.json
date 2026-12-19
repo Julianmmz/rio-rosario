@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T12:40:54Z",
+ "actualizado": "2026-12-19T12:51:19Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -480,9 +480,21 @@
    "destino": "",
    "desde": "2026-12-19T11:01:32Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "755707081",
+   "nombre": "IB ENCARNACION",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 399.0,
+   "fluvial": true,
+   "calado": 2.9,
+   "destino": "NUEVA PALMIRA",
+   "desde": "2026-12-19T12:20:55Z",
+   "desde_antes": false
   }
  ],
- "navegando": 14,
+ "navegando": 13,
  "rio": {
   "fecha": "2026-12-18",
   "altura": 4.86
