@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T21:10:53Z",
+ "actualizado": "2026-12-19T21:21:04Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -422,18 +422,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "372612000",
-   "nombre": "APOGEE ENDEAVOUR",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 169.0,
-   "fluvial": false,
-   "calado": 5.6,
-   "destino": "ARROS",
-   "desde": "2026-12-19T15:31:15Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701006297",
    "nombre": "ANTONIO MARIA FERRO",
    "bandera": "AR",
@@ -443,6 +431,18 @@
    "calado": 3.3,
    "destino": "KM 376",
    "desde": "2026-12-19T16:40:55Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "fluvial": true,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-19T17:21:00Z",
    "desde_antes": false
   },
   {
@@ -479,6 +479,18 @@
    "calado": 2.4,
    "destino": "",
    "desde": "2026-12-19T19:41:07Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "755000020",
+   "nombre": "AGUARA",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 331.0,
+   "fluvial": true,
+   "calado": 9.2,
+   "destino": "ASUNCION",
+   "desde": "2026-12-19T20:44:21Z",
    "desde_antes": false
   }
  ],
