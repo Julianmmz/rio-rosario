@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T20:10:54Z",
+ "actualizado": "2026-12-19T20:20:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -434,6 +434,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701001264",
+   "nombre": "TRIUNFOS",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 27.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-19T12:40:54Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "372612000",
    "nombre": "APOGEE ENDEAVOUR",
    "bandera": "PA",
@@ -494,19 +506,19 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006876",
-   "nombre": "RIO BARADERO",
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
    "bandera": "AR",
    "tipo": "carga",
-   "eslora": 21.0,
-   "fluvial": true,
-   "calado": null,
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
    "destino": "",
-   "desde": "2026-12-19T18:10:53Z",
+   "desde": "2026-12-19T19:41:07Z",
    "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-19",
   "altura": 4.87
