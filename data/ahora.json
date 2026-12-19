@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T19:10:58Z",
+ "actualizado": "2026-12-19T19:20:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,6 +17,25 @@
      "calado": 6.6,
      "destino": "RECALADA",
      "desde": "2026-12-19T12:51:19Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "terminal-6-s-a-timbues",
+   "nombre": "Terminal 6 S.A",
+   "localidad": "Timbúes",
+   "buques": [
+    {
+     "mmsi": "636025403",
+     "nombre": "BLUE HORIZON",
+     "bandera": "LR",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.6,
+     "destino": "ARSLO",
+     "desde": "2026-12-17T13:20:54Z",
      "desde_antes": false
     }
    ]
@@ -55,6 +74,18 @@
      "calado": 6.2,
      "destino": "ARSLO",
      "desde": "2026-12-19T04:10:58Z",
+     "desde_antes": false
+    },
+    {
+     "mmsi": "701001024",
+     "nombre": "ALBERTO CACHIARELLI",
+     "bandera": "AR",
+     "tipo": "carga",
+     "eslora": null,
+     "fluvial": true,
+     "calado": null,
+     "destino": "",
+     "desde": "2026-12-19T18:50:52Z",
      "desde_antes": false
     }
    ]
@@ -477,18 +508,6 @@
    "calado": 2.8,
    "destino": "",
    "desde": "2026-12-19T17:31:15Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701006876",
-   "nombre": "RIO BARADERO",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 21.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-19T18:10:53Z",
    "desde_antes": false
   }
  ],
