@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T10:31:16Z",
+ "actualizado": "2026-12-19T10:40:54Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,18 +17,6 @@
      "calado": 6.9,
      "destino": "AR SLO",
      "desde": "2026-12-17T23:31:16Z",
-     "desde_antes": false
-    },
-    {
-     "mmsi": "636020148",
-     "nombre": "ADMIRAL REIWA",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 7.0,
-     "destino": "AR SLO",
-     "desde": "2026-12-18T20:11:58Z",
      "desde_antes": false
     }
    ]
@@ -262,6 +250,25 @@
    ]
   },
   {
+   "id": "cargill-argentina-alvear",
+   "nombre": "Cargill Argentina",
+   "localidad": "Alvear",
+   "buques": [
+    {
+     "mmsi": "352006539",
+     "nombre": "ROYAL TOPAZ",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 199.0,
+     "fluvial": false,
+     "calado": 6.5,
+     "destino": "AR ROS",
+     "desde": "2026-12-19T10:01:31Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
    "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
    "localidad": "Puerto Arroyo Seco",
@@ -335,18 +342,6 @@
    "calado": 8.9,
    "destino": "ARSLO",
    "desde": "2026-12-16T10:31:20Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "255915644",
-   "nombre": "NORDCHEETAH",
-   "bandera": "PT",
-   "tipo": "carga",
-   "eslora": 170.0,
-   "fluvial": false,
-   "calado": 8.8,
-   "destino": "BRSSZ",
-   "desde": "2026-12-17T20:31:17Z",
    "desde_antes": false
   },
   {
@@ -494,18 +489,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701007072",
-   "nombre": "BASTIANIN",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 41.0,
-   "fluvial": false,
-   "calado": 2.4,
-   "destino": "",
-   "desde": "2026-12-19T08:01:46Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701006242",
    "nombre": "JILGUERO 1",
    "bandera": "AR",
@@ -518,7 +501,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-18",
   "altura": 4.86
