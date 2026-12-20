@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T04:01:30Z",
+ "actualizado": "2026-12-20T04:10:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -427,18 +427,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006926",
-   "nombre": "FAVORITO SAN ANTONIO",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 34.0,
-   "fluvial": true,
-   "calado": 2.8,
-   "destino": "",
-   "desde": "2026-12-19T17:31:15Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "431254000",
    "nombre": "CRYSTAL PIONEER",
    "bandera": "JP",
@@ -487,18 +475,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "477140600",
-   "nombre": "EASTERN JUNIPER",
-   "bandera": "HK",
-   "tipo": "carga",
-   "eslora": 199.0,
-   "fluvial": false,
-   "calado": 6.7,
-   "destino": "ARROS",
-   "desde": "2026-12-19T23:50:54Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "563209700",
    "nombre": "MOUNT HOOD",
    "bandera": "SG",
@@ -535,7 +511,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-19",
   "altura": 4.87
