@@ -1,26 +1,7 @@
 {
- "actualizado": "2026-12-20T23:31:18Z",
+ "actualizado": "2026-12-20T23:40:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
-  {
-   "id": "cofco-international-argentina-s-a-timbues",
-   "nombre": "Cofco International Argentina S.A",
-   "localidad": "Timbúes",
-   "buques": [
-    {
-     "mmsi": "352004590",
-     "nombre": "ORIONI",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 181.0,
-     "fluvial": false,
-     "calado": 10.0,
-     "destino": "RECALADA",
-     "desde": "2026-12-19T12:51:19Z",
-     "desde_antes": false
-    }
-   ]
-  },
   {
    "id": "minera-alumbrera-ltda-timbues",
    "nombre": "Minera Alumbrera Ltda.",
@@ -482,6 +463,18 @@
    "calado": 6.0,
    "destino": "KM 352",
    "desde": "2026-12-20T22:47:24Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "538011258",
+   "nombre": "CHRISEA",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 225.0,
+   "fluvial": false,
+   "calado": 10.2,
+   "destino": "AR AVC",
+   "desde": "2026-12-20T23:01:50Z",
    "desde_antes": false
   }
  ],
