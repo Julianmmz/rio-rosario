@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T02:20:56Z",
+ "actualizado": "2026-12-20T02:31:26Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -528,9 +528,21 @@
    "destino": "ARSLO",
    "desde": "2026-12-20T00:10:57Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "636017034",
+   "nombre": "INDEPENDENT",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 180.0,
+   "fluvial": false,
+   "calado": 6.8,
+   "destino": "ARSLO",
+   "desde": "2026-12-20T01:50:58Z",
+   "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 3,
  "rio": {
   "fecha": "2026-12-19",
   "altura": 4.87
