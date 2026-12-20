@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T10:50:55Z",
+ "actualizado": "2026-12-20T11:01:29Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -117,25 +117,6 @@
    ]
   },
   {
-   "id": "bunge-argentina-s-a-terminal-muelle-dempa-puerto-general-san-martin",
-   "nombre": "Bunge Argentina S.A. - Terminal Muelle Dempa",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "352006376",
-     "nombre": "AGATTI ISLAND",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 199.0,
-     "fluvial": false,
-     "calado": 10.3,
-     "destino": "ARBHI",
-     "desde": "2026-12-15T22:21:00Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "terminal-chacabuco-ypf-argentina-puerto-general-san-martin",
    "nombre": "Terminal Chacabuco - YPF Argentina",
    "localidad": "Puerto General San Martín",
@@ -224,25 +205,6 @@
    ]
   },
   {
-   "id": "cargill-argentina-alvear",
-   "nombre": "Cargill Argentina",
-   "localidad": "Alvear",
-   "buques": [
-    {
-     "mmsi": "352006539",
-     "nombre": "ROYAL TOPAZ",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 199.0,
-     "fluvial": false,
-     "calado": 6.5,
-     "destino": "AR ROS",
-     "desde": "2026-12-19T10:01:31Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
    "nombre": "Punta Alvear - Cargill Argentina S.A.",
    "localidad": "Pueblo Esther",
@@ -257,6 +219,25 @@
      "calado": 6.7,
      "destino": "ARROS",
      "desde": "2026-12-20T05:01:32Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
+   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
+   "localidad": "Puerto Arroyo Seco",
+   "buques": [
+    {
+     "mmsi": "636016697",
+     "nombre": "NEW VENTURE",
+     "bandera": "LR",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "fluvial": false,
+     "calado": 10.5,
+     "destino": "ES LPA",
+     "desde": "2026-12-18T19:20:58Z",
      "desde_antes": false
     }
    ]
@@ -282,6 +263,18 @@
   }
  ],
  "fondeados": [
+  {
+   "mmsi": "755056000",
+   "nombre": "RE KYRIOS",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 397.0,
+   "fluvial": true,
+   "calado": 2.9,
+   "destino": "ASUNCION",
+   "desde": "2026-12-14T03:40:55Z",
+   "desde_antes": false
+  },
   {
    "mmsi": "636024349",
    "nombre": "ZY YULONG",
@@ -313,7 +306,7 @@
    "tipo": "carga",
    "eslora": 199.0,
    "fluvial": false,
-   "calado": 6.8,
+   "calado": 10.1,
    "destino": "AR ROS",
    "desde": "2026-12-18T19:20:58Z",
    "desde_antes": false
@@ -355,6 +348,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006242",
+   "nombre": "JILGUERO 1",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 60.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "SAN NICOLASS",
+   "desde": "2026-12-19T08:40:54Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "372612000",
    "nombre": "APOGEE ENDEAVOUR",
    "bandera": "PA",
@@ -367,6 +372,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "235114799",
+   "nombre": "BERGE ANNUPURI",
+   "bandera": "GB",
+   "tipo": "carga",
+   "eslora": 180.0,
+   "fluvial": false,
+   "calado": 6.5,
+   "destino": "ARROS",
+   "desde": "2026-12-19T17:21:00Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "431254000",
    "nombre": "CRYSTAL PIONEER",
    "bandera": "JP",
@@ -376,6 +393,18 @@
    "calado": 6.9,
    "destino": "ARSLO",
    "desde": "2026-12-19T21:51:08Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "636018214",
+   "nombre": "VILLA DESTE",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.0,
+   "destino": "SAN LORENZO  AR",
+   "desde": "2026-12-19T22:01:25Z",
    "desde_antes": false
   },
   {
@@ -424,6 +453,18 @@
    "calado": 7.6,
    "destino": "AR SLO",
    "desde": "2026-12-20T10:01:27Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "fluvial": true,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-20T10:20:58Z",
    "desde_antes": false
   }
  ],
