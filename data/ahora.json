@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T12:31:16Z",
+ "actualizado": "2026-12-20T12:40:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -388,6 +388,18 @@
    "calado": 6.5,
    "destino": "ARROS",
    "desde": "2026-12-19T17:21:00Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701006926",
+   "nombre": "FAVORITO SAN ANTONIO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 34.0,
+   "fluvial": true,
+   "calado": 2.8,
+   "destino": "",
+   "desde": "2026-12-19T17:31:15Z",
    "desde_antes": false
   },
   {
