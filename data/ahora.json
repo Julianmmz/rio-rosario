@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T22:01:27Z",
+ "actualizado": "2026-12-20T22:20:55Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -93,25 +93,6 @@
      "calado": 6.3,
      "destino": "AR SLO",
      "desde": "2026-12-19T16:50:58Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "terminal-chacabuco-ypf-argentina-puerto-general-san-martin",
-   "nombre": "Terminal Chacabuco - YPF Argentina",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "701153000",
-     "nombre": "PAULINO C",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 144.0,
-     "fluvial": false,
-     "calado": 5.2,
-     "destino": "RADA LA PLATA",
-     "desde": "2026-12-17T23:31:16Z",
      "desde_antes": false
     }
    ]
@@ -492,7 +473,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-20",
   "altura": 4.88
