@@ -1,26 +1,7 @@
 {
- "actualizado": "2026-12-20T03:10:57Z",
+ "actualizado": "2026-12-20T03:20:56Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
-  {
-   "id": "renova-oliveros",
-   "nombre": "Renova",
-   "localidad": "Oliveros",
-   "buques": [
-    {
-     "mmsi": "477212300",
-     "nombre": "SC DIAMOND",
-     "bandera": "HK",
-     "tipo": "tanquero",
-     "eslora": 159.0,
-     "fluvial": false,
-     "calado": 10.1,
-     "destino": "BELA",
-     "desde": "2026-12-17T23:31:16Z",
-     "desde_antes": false
-    }
-   ]
-  },
   {
    "id": "cofco-international-argentina-s-a-timbues",
    "nombre": "Cofco International Argentina S.A",
@@ -386,18 +367,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755042000",
-   "nombre": "RE ASUNCION",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 106.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "TRES FRONTERAS",
-   "desde": "2026-12-19T02:13:38Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "212257000",
    "nombre": "REVENGER",
    "bandera": "CY",
@@ -530,7 +499,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-19",
   "altura": 4.87
