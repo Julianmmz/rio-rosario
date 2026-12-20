@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T09:20:58Z",
+ "actualizado": "2026-12-20T09:31:16Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -74,25 +74,6 @@
      "calado": 6.8,
      "destino": "PAMPA SAN LORENZO",
      "desde": "2026-12-18T15:01:38Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cofco-international-argentina-s-a-puerto-general-san-martin",
-   "nombre": "Cofco International Argentina S.A.",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "636023897",
-     "nombre": "ANNELIESE",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 183.0,
-     "fluvial": false,
-     "calado": 9.6,
-     "destino": "ARDGU",
-     "desde": "2026-12-19T04:10:58Z",
      "desde_antes": false
     }
    ]
@@ -205,6 +186,25 @@
    ]
   },
   {
+   "id": "cargill-argentina-alvear",
+   "nombre": "Cargill Argentina",
+   "localidad": "Alvear",
+   "buques": [
+    {
+     "mmsi": "352006539",
+     "nombre": "ROYAL TOPAZ",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 199.0,
+     "fluvial": false,
+     "calado": 6.5,
+     "destino": "AR ROS",
+     "desde": "2026-12-19T10:01:31Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
    "nombre": "Punta Alvear - Cargill Argentina S.A.",
    "localidad": "Pueblo Esther",
@@ -219,25 +219,6 @@
      "calado": 6.7,
      "destino": "ARROS",
      "desde": "2026-12-20T05:01:32Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
-   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
-   "localidad": "Puerto Arroyo Seco",
-   "buques": [
-    {
-     "mmsi": "636016697",
-     "nombre": "NEW VENTURE",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 10.5,
-     "destino": "ES LPA",
-     "desde": "2026-12-18T19:20:58Z",
      "desde_antes": false
     }
    ]
@@ -348,18 +329,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "372612000",
-   "nombre": "APOGEE ENDEAVOUR",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 169.0,
-   "fluvial": false,
-   "calado": 5.6,
-   "destino": "ARROS",
-   "desde": "2026-12-19T15:31:15Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "431254000",
    "nombre": "CRYSTAL PIONEER",
    "bandera": "JP",
@@ -369,18 +338,6 @@
    "calado": 6.9,
    "destino": "ARSLO",
    "desde": "2026-12-19T21:51:08Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "636018214",
-   "nombre": "VILLA DESTE",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.0,
-   "destino": "SAN LORENZO  AR",
-   "desde": "2026-12-19T22:01:25Z",
    "desde_antes": false
   },
   {
@@ -408,7 +365,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-19",
   "altura": 4.87
