@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T20:40:54Z",
+ "actualizado": "2026-12-20T20:50:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -169,18 +169,6 @@
      "calado": 7.1,
      "destino": "AR SLO",
      "desde": "2026-12-19T21:51:08Z",
-     "desde_antes": false
-    },
-    {
-     "mmsi": "352002066",
-     "nombre": "CHIEF SEATTLE",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 190.0,
-     "fluvial": false,
-     "calado": 5.5,
-     "destino": "AR SLO",
-     "desde": "2026-12-20T07:20:57Z",
      "desde_antes": false
     }
    ]
@@ -432,6 +420,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
+   "destino": "",
+   "desde": "2026-12-20T14:01:31Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "538012500",
    "nombre": "STAITHES",
    "bandera": "MH",
@@ -492,7 +492,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-20",
   "altura": 4.88
