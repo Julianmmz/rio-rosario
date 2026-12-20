@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T02:31:26Z",
+ "actualizado": "2026-12-20T02:41:00Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -14,8 +14,8 @@
      "tipo": "tanquero",
      "eslora": 159.0,
      "fluvial": false,
-     "calado": 6.9,
-     "destino": "AR SLO",
+     "calado": 10.1,
+     "destino": "BELA",
      "desde": "2026-12-17T23:31:16Z",
      "desde_antes": false
     }
@@ -386,6 +386,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755042000",
+   "nombre": "RE ASUNCION",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 106.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "TRES FRONTERAS",
+   "desde": "2026-12-19T02:13:38Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "212257000",
    "nombre": "REVENGER",
    "bandera": "CY",
@@ -422,6 +434,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "fluvial": true,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-19T17:21:00Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "235114799",
    "nombre": "BERGE ANNUPURI",
    "bandera": "GB",
@@ -431,18 +455,6 @@
    "calado": 6.5,
    "destino": "ARROS",
    "desde": "2026-12-19T17:21:00Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701006926",
-   "nombre": "FAVORITO SAN ANTONIO",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 34.0,
-   "fluvial": true,
-   "calado": 2.8,
-   "destino": "",
-   "desde": "2026-12-19T17:31:15Z",
    "desde_antes": false
   },
   {
