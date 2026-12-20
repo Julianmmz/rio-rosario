@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T21:40:55Z",
+ "actualizado": "2026-12-20T21:50:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -79,25 +79,6 @@
    ]
   },
   {
-   "id": "oil-combustibles-puerto-general-san-martin",
-   "nombre": "Oil Combustibles",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "701137000",
-     "nombre": "PUNTA PIRAMIDES",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 143.0,
-     "fluvial": false,
-     "calado": 6.0,
-     "destino": "CAMPANA",
-     "desde": "2026-12-18T15:01:38Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "bunge-argentina-s-a-terminal-muelle-pampa-puerto-general-san-martin",
    "nombre": "Bunge Argentina S.A. - Terminal Muelle Pampa",
    "localidad": "Puerto General San Martín",
@@ -131,25 +112,6 @@
      "calado": 5.2,
      "destino": "RADA LA PLATA",
      "desde": "2026-12-17T23:31:16Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "ypf-fluvial-san-lorenzo",
-   "nombre": "YPF Fluvial",
-   "localidad": "San Lorenzo",
-   "buques": [
-    {
-     "mmsi": "563349600",
-     "nombre": "FYNBOS GALAXY",
-     "bandera": "SG",
-     "tipo": "tanquero",
-     "eslora": 147.0,
-     "fluvial": false,
-     "calado": 6.4,
-     "destino": "AR SLO",
-     "desde": "2026-12-20T17:40:52Z",
      "desde_antes": false
     }
    ]
@@ -189,17 +151,24 @@
      "destino": "AR SLO",
      "desde": "2026-12-19T21:51:08Z",
      "desde_antes": false
-    },
+    }
+   ]
+  },
+  {
+   "id": "cargill-argentina-alvear",
+   "nombre": "Cargill Argentina",
+   "localidad": "Alvear",
+   "buques": [
     {
-     "mmsi": "352002066",
-     "nombre": "CHIEF SEATTLE",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 190.0,
+     "mmsi": "636018663",
+     "nombre": "TIVOLI PARK",
+     "bandera": "LR",
+     "tipo": "tanquero",
+     "eslora": 145.0,
      "fluvial": false,
-     "calado": 5.5,
-     "destino": "AR SLO",
-     "desde": "2026-12-20T07:20:57Z",
+     "calado": 6.7,
+     "destino": "ARROS",
+     "desde": "2026-12-20T13:20:53Z",
      "desde_antes": false
     }
    ]
@@ -348,6 +317,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006915",
+   "nombre": "EL LIBERTADOR",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 47.0,
+   "fluvial": true,
+   "calado": 6.0,
+   "destino": "KM 352",
+   "desde": "2026-12-19T15:31:15Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "235114799",
    "nombre": "BERGE ANNUPURI",
    "bandera": "GB",
@@ -492,7 +473,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-20",
   "altura": 4.88
