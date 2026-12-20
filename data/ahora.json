@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T06:31:16Z",
+ "actualizado": "2026-12-20T06:41:00Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -293,7 +293,7 @@
      "eslora": 229.0,
      "fluvial": false,
      "calado": 7.7,
-     "destino": "GN KMR",
+     "destino": "ES LPA",
      "desde": "2026-12-18T19:20:58Z",
      "desde_antes": false
     }
@@ -523,9 +523,21 @@
    "destino": "ARROS",
    "desde": "2026-12-20T03:20:56Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
+   "destino": "",
+   "desde": "2026-12-20T06:01:29Z",
+   "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-19",
   "altura": 4.87
