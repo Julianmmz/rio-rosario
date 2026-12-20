@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T08:01:29Z",
+ "actualizado": "2026-12-20T08:11:00Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -395,18 +395,6 @@
    "calado": 2.6,
    "destino": "SAN NICOLASS",
    "desde": "2026-12-19T08:40:54Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "372612000",
-   "nombre": "APOGEE ENDEAVOUR",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 169.0,
-   "fluvial": false,
-   "calado": 5.6,
-   "destino": "ARROS",
-   "desde": "2026-12-19T15:31:15Z",
    "desde_antes": false
   },
   {
