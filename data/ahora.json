@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T12:01:34Z",
+ "actualizado": "2026-12-20T12:10:56Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -319,18 +319,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "311000621",
-   "nombre": "KEDROS",
-   "bandera": "BS",
-   "tipo": "carga",
-   "eslora": 199.0,
-   "fluvial": false,
-   "calado": 10.1,
-   "destino": "AR LPG",
-   "desde": "2026-12-18T19:20:58Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538009583",
    "nombre": "EVER MAJESTY",
    "bandera": "MH",
@@ -388,18 +376,6 @@
    "calado": 5.6,
    "destino": "ARROS",
    "desde": "2026-12-19T15:31:15Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "235114799",
-   "nombre": "BERGE ANNUPURI",
-   "bandera": "GB",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "ARROS",
-   "desde": "2026-12-19T17:21:00Z",
    "desde_antes": false
   },
   {
@@ -475,7 +451,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-19",
   "altura": 4.87
