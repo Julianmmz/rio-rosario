@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T00:10:57Z",
+ "actualizado": "2026-12-20T00:21:05Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -516,9 +516,21 @@
    "destino": "ASUNCION",
    "desde": "2026-12-19T23:21:09Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "477140600",
+   "nombre": "EASTERN JUNIPER",
+   "bandera": "HK",
+   "tipo": "carga",
+   "eslora": 199.0,
+   "fluvial": false,
+   "calado": 6.7,
+   "destino": "ARROS",
+   "desde": "2026-12-19T23:50:54Z",
+   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-19",
   "altura": 4.87
