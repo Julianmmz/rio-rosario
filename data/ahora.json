@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T10:10:53Z",
+ "actualizado": "2026-12-20T10:20:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -395,18 +395,6 @@
    "calado": 5.6,
    "destino": "ARROS",
    "desde": "2026-12-19T15:31:15Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "235114799",
-   "nombre": "BERGE ANNUPURI",
-   "bandera": "GB",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "ARROS",
-   "desde": "2026-12-19T17:21:00Z",
    "desde_antes": false
   },
   {
