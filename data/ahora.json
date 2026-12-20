@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T04:50:55Z",
+ "actualizado": "2026-12-20T05:01:32Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -185,8 +185,8 @@
      "tipo": "carga",
      "eslora": 229.0,
      "fluvial": false,
-     "calado": 7.0,
-     "destino": "SAN LORENZO",
+     "calado": 10.5,
+     "destino": "BAHIA BLANCA",
      "desde": "2026-12-17T16:20:57Z",
      "desde_antes": false
     },
