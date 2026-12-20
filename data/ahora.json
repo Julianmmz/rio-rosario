@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T22:40:56Z",
+ "actualizado": "2026-12-20T22:50:55Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -14,7 +14,7 @@
      "tipo": "carga",
      "eslora": 181.0,
      "fluvial": false,
-     "calado": 6.6,
+     "calado": 10.0,
      "destino": "RECALADA",
      "desde": "2026-12-19T12:51:19Z",
      "desde_antes": false
@@ -407,7 +407,7 @@
    "tipo": "carga",
    "eslora": 225.0,
    "fluvial": false,
-   "calado": 7.6,
+   "calado": 7.1,
    "destino": "AR SLO",
    "desde": "2026-12-20T10:01:27Z",
    "desde_antes": false
@@ -434,18 +434,6 @@
    "calado": 9.2,
    "destino": "ASUNCION",
    "desde": "2026-12-20T12:20:58Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701007072",
-   "nombre": "BASTIANIN",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 41.0,
-   "fluvial": false,
-   "calado": 2.4,
-   "destino": "",
-   "desde": "2026-12-20T14:01:31Z",
    "desde_antes": false
   },
   {
@@ -497,7 +485,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-20",
   "altura": 4.88
