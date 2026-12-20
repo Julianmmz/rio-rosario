@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T12:50:54Z",
+ "actualizado": "2026-12-20T13:01:27Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -324,6 +324,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006245",
+   "nombre": "SAN JOSE V",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 139.0,
+   "fluvial": true,
+   "calado": 2.5,
+   "destino": "KM 238",
+   "desde": "2026-12-19T00:20:58Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "212257000",
    "nombre": "REVENGER",
    "bandera": "CY",
@@ -454,9 +466,33 @@
    "destino": "SAN LORENZO",
    "desde": "2026-12-20T10:20:58Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "755000020",
+   "nombre": "AGUARA",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 331.0,
+   "fluvial": true,
+   "calado": 9.2,
+   "destino": "ASUNCION",
+   "desde": "2026-12-20T12:20:58Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
+   "destino": "",
+   "desde": "2026-12-20T12:31:16Z",
+   "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-19",
   "altura": 4.87
