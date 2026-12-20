@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T11:50:51Z",
+ "actualizado": "2026-12-20T12:01:34Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -412,18 +412,6 @@
    "calado": 6.9,
    "destino": "ARSLO",
    "desde": "2026-12-19T21:51:08Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "636018214",
-   "nombre": "VILLA DESTE",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.0,
-   "destino": "SAN LORENZO  AR",
-   "desde": "2026-12-19T22:01:25Z",
    "desde_antes": false
   },
   {
