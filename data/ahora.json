@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T03:20:56Z",
+ "actualizado": "2026-12-20T03:31:11Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -367,6 +367,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755042000",
+   "nombre": "RE ASUNCION",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 106.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "TRES FRONTERAS",
+   "desde": "2026-12-19T02:13:38Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "212257000",
    "nombre": "REVENGER",
    "bandera": "CY",
@@ -412,6 +424,18 @@
    "calado": 6.5,
    "destino": "ARROS",
    "desde": "2026-12-19T17:21:00Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701006926",
+   "nombre": "FAVORITO SAN ANTONIO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 34.0,
+   "fluvial": true,
+   "calado": 2.8,
+   "destino": "",
+   "desde": "2026-12-19T17:31:15Z",
    "desde_antes": false
   },
   {
