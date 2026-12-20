@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T12:10:56Z",
+ "actualizado": "2026-12-20T12:20:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -319,6 +319,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "311000621",
+   "nombre": "KEDROS",
+   "bandera": "BS",
+   "tipo": "carga",
+   "eslora": 199.0,
+   "fluvial": false,
+   "calado": 10.1,
+   "destino": "AR LPG",
+   "desde": "2026-12-18T19:20:58Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "538009583",
    "nombre": "EVER MAJESTY",
    "bandera": "MH",
@@ -328,18 +340,6 @@
    "calado": 7.5,
    "destino": "AR SLO",
    "desde": "2026-12-18T21:31:13Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701006245",
-   "nombre": "SAN JOSE V",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 139.0,
-   "fluvial": true,
-   "calado": 2.5,
-   "destino": "KM 238",
-   "desde": "2026-12-19T00:20:58Z",
    "desde_antes": false
   },
   {
@@ -376,6 +376,18 @@
    "calado": 5.6,
    "destino": "ARROS",
    "desde": "2026-12-19T15:31:15Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "235114799",
+   "nombre": "BERGE ANNUPURI",
+   "bandera": "GB",
+   "tipo": "carga",
+   "eslora": 180.0,
+   "fluvial": false,
+   "calado": 6.5,
+   "destino": "ARROS",
+   "desde": "2026-12-19T17:21:00Z",
    "desde_antes": false
   },
   {
