@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T02:50:57Z",
+ "actualizado": "2026-12-20T03:01:30Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -434,18 +434,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755024000",
-   "nombre": "CAVALIER XII",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 209.0,
-   "fluvial": true,
-   "calado": 2.7,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-19T17:21:00Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "235114799",
    "nombre": "BERGE ANNUPURI",
    "bandera": "GB",
@@ -542,7 +530,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-19",
   "altura": 4.87
