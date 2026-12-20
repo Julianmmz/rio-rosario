@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T15:20:51Z",
+ "actualizado": "2026-12-20T15:31:16Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -167,25 +167,6 @@
    ]
   },
   {
-   "id": "guide-s-a-villa-gobernador-galvez",
-   "nombre": "Guide S.A.",
-   "localidad": "Villa Gobernador Gálvez",
-   "buques": [
-    {
-     "mmsi": "477035500",
-     "nombre": "TCLC QUANZHOU",
-     "bandera": "HK",
-     "tipo": "carga",
-     "eslora": 199.0,
-     "fluvial": false,
-     "calado": 10.1,
-     "destino": "AR ROS",
-     "desde": "2026-12-18T23:10:56Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "cargill-argentina-alvear",
    "nombre": "Cargill Argentina",
    "localidad": "Alvear",
@@ -263,18 +244,6 @@
   }
  ],
  "fondeados": [
-  {
-   "mmsi": "755056000",
-   "nombre": "RE KYRIOS",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 397.0,
-   "fluvial": true,
-   "calado": 2.9,
-   "destino": "ASUNCION",
-   "desde": "2026-12-14T03:40:55Z",
-   "desde_antes": false
-  },
   {
    "mmsi": "636024349",
    "nombre": "ZY YULONG",
