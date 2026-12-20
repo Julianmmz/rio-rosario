@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T15:31:16Z",
+ "actualizado": "2026-12-20T15:40:55Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -167,6 +167,25 @@
    ]
   },
   {
+   "id": "guide-s-a-villa-gobernador-galvez",
+   "nombre": "Guide S.A.",
+   "localidad": "Villa Gobernador Gálvez",
+   "buques": [
+    {
+     "mmsi": "477035500",
+     "nombre": "TCLC QUANZHOU",
+     "bandera": "HK",
+     "tipo": "carga",
+     "eslora": 199.0,
+     "fluvial": false,
+     "calado": 10.1,
+     "destino": "AR ROS",
+     "desde": "2026-12-18T23:10:56Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "cargill-argentina-alvear",
    "nombre": "Cargill Argentina",
    "localidad": "Alvear",
@@ -244,6 +263,18 @@
   }
  ],
  "fondeados": [
+  {
+   "mmsi": "755056000",
+   "nombre": "RE KYRIOS",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 397.0,
+   "fluvial": true,
+   "calado": 2.9,
+   "destino": "ASUNCION",
+   "desde": "2026-12-14T03:40:55Z",
+   "desde_antes": false
+  },
   {
    "mmsi": "636024349",
    "nombre": "ZY YULONG",
@@ -425,6 +456,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
+   "destino": "",
+   "desde": "2026-12-20T14:01:31Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "538012500",
    "nombre": "STAITHES",
    "bandera": "MH",
@@ -435,9 +478,21 @@
    "destino": "ARLSO",
    "desde": "2026-12-20T14:01:31Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "352006539",
+   "nombre": "ROYAL TOPAZ",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 199.0,
+   "fluvial": false,
+   "calado": 9.5,
+   "destino": "GEN LAGOS ANCH.",
+   "desde": "2026-12-20T14:20:57Z",
+   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-19",
   "altura": 4.87
