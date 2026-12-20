@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T06:50:58Z",
+ "actualizado": "2026-12-20T07:02:03Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -91,7 +91,7 @@
      "eslora": 183.0,
      "fluvial": false,
      "calado": 6.2,
-     "destino": "ARSLO",
+     "destino": "ARDGU",
      "desde": "2026-12-19T04:10:58Z",
      "desde_antes": false
     }
@@ -178,18 +178,6 @@
    "nombre": "Molinos Agro",
    "localidad": "Fray Luis Beltran",
    "buques": [
-    {
-     "mmsi": "636020110",
-     "nombre": "YANGZE 17",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 10.5,
-     "destino": "BAHIA BLANCA",
-     "desde": "2026-12-17T16:20:57Z",
-     "desde_antes": false
-    },
     {
      "mmsi": "311001037",
      "nombre": "STAR DIAMOND",
@@ -518,7 +506,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-19",
   "altura": 4.87
