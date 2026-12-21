@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T14:51:01Z",
+ "actualizado": "2026-12-21T15:01:32Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -143,25 +143,6 @@
      "calado": 7.2,
      "destino": "ARSLO",
      "desde": "2026-12-20T18:47:54Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "352002066",
-     "nombre": "CHIEF SEATTLE",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 190.0,
-     "fluvial": false,
-     "calado": 5.5,
-     "destino": "AR SLO",
-     "desde": "2026-12-20T07:20:57Z",
      "desde_antes": false
     }
    ]
@@ -380,7 +361,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-20",
   "altura": 4.88
