@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T20:50:58Z",
+ "actualizado": "2026-12-21T21:01:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -86,25 +86,6 @@
      "calado": 6.2,
      "destino": "ARLSO",
      "desde": "2026-12-21T07:31:16Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin",
-   "nombre": "CARGILL Argentina S.A. - Terminal Quebracho",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "636017034",
-     "nombre": "INDEPENDENT",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 10.2,
-     "destino": "PESVY",
-     "desde": "2026-12-20T09:10:55Z",
      "desde_antes": false
     }
    ]
@@ -564,7 +545,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-20",
   "altura": 4.88
