@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T22:31:14Z",
+ "actualizado": "2026-12-21T22:40:56Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -110,6 +110,25 @@
    ]
   },
   {
+   "id": "terminal-chacabuco-ypf-argentina-puerto-general-san-martin",
+   "nombre": "Terminal Chacabuco - YPF Argentina",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "701001057",
+     "nombre": "VALENTINA H",
+     "bandera": "AR",
+     "tipo": "tanquero",
+     "eslora": 217.0,
+     "fluvial": false,
+     "calado": 3.5,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-21T16:20:55Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "a-c-a-san-lorenzo-san-lorenzo",
    "nombre": "A.C.A. San Lorenzo",
    "localidad": "San Lorenzo",
@@ -121,7 +140,7 @@
      "tipo": "carga",
      "eslora": 200.0,
      "fluvial": false,
-     "calado": 7.2,
+     "calado": 10.0,
      "destino": "ARSLO",
      "desde": "2026-12-20T18:47:54Z",
      "desde_antes": false
@@ -392,18 +411,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006245",
-   "nombre": "SAN JOSE V",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 154.0,
-   "fluvial": true,
-   "calado": 2.5,
-   "destino": "CAMPANA",
-   "desde": "2026-12-21T19:11:04Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "563348300",
    "nombre": "GINGA PANTHER",
    "bandera": "SG",
@@ -425,6 +432,18 @@
    "calado": 2.7,
    "destino": "SAN LORENZO",
    "desde": "2026-12-21T21:40:56Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
+   "destino": "",
+   "desde": "2026-12-21T22:01:28Z",
    "desde_antes": false
   }
  ],
