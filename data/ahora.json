@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T20:01:34Z",
+ "actualizado": "2026-12-21T20:10:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -136,44 +136,6 @@
    ]
   },
   {
-   "id": "a-c-a-san-lorenzo-san-lorenzo",
-   "nombre": "A.C.A. San Lorenzo",
-   "localidad": "San Lorenzo",
-   "buques": [
-    {
-     "mmsi": "636021197",
-     "nombre": "SYMI",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 200.0,
-     "fluvial": false,
-     "calado": 7.2,
-     "destino": "ARSLO",
-     "desde": "2026-12-20T18:47:54Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "352002066",
-     "nombre": "CHIEF SEATTLE",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 190.0,
-     "fluvial": false,
-     "calado": 5.5,
-     "destino": "AR SLO",
-     "desde": "2026-12-20T07:20:57Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "zona-franca-santafesina-villa-constitucion",
    "nombre": "Zona Franca Santafesina",
    "localidad": "Villa Constitución",
@@ -240,18 +202,6 @@
    "calado": 3.3,
    "destino": "KM 376",
    "desde": "2026-12-19T16:40:55Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "235114799",
-   "nombre": "BERGE ANNUPURI",
-   "bandera": "GB",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "ARROS",
-   "desde": "2026-12-19T17:21:00Z",
    "desde_antes": false
   },
   {
@@ -409,9 +359,33 @@
    "destino": "KM 238",
    "desde": "2026-12-21T19:11:04Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "563348300",
+   "nombre": "GINGA PANTHER",
+   "bandera": "SG",
+   "tipo": "tanquero",
+   "eslora": 161.0,
+   "fluvial": false,
+   "calado": 6.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-21T19:40:57Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701001024",
+   "nombre": "ALBERTO CACHIARELLI",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": null,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-21T19:40:57Z",
+   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-20",
   "altura": 4.88
