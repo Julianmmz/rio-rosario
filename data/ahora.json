@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T23:01:37Z",
+ "actualizado": "2026-12-21T23:10:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,6 +17,18 @@
      "calado": 7.1,
      "destino": "AR SLO",
      "desde": "2026-12-21T00:21:13Z",
+     "desde_antes": false
+    },
+    {
+     "mmsi": "255915589",
+     "nombre": "BOCHEM HOUSTON",
+     "bandera": "PT",
+     "tipo": "tanquero",
+     "eslora": 159.0,
+     "fluvial": false,
+     "calado": 7.1,
+     "destino": "AR SLO",
+     "desde": "2026-12-21T22:40:56Z",
      "desde_antes": false
     }
    ]
@@ -380,7 +392,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-21",
   "altura": 4.87
