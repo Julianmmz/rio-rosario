@@ -142,11 +142,11 @@ mmsi,imo,nombre,bandera,tipo_ais,eslora,fluvial,llegada,llegada_vista,salida,sal
 372612000,9553141,APOGEE ENDEAVOUR,PA,70,169,no,2026-12-19T13:10:57Z,si,,no,carga,dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco,26.8,6.2,5.6,5.6,ARROS
 636018214,9835941,VILLA DESTE,LR,70,229,no,2026-12-19T14:01:31Z,si,,no,espera,,,,7,7,SAN LORENZO  AR
 235114799,9713193,BERGE ANNUPURI,GB,70,180,no,2026-12-19T14:31:27Z,si,,no,espera,,,,6.5,6.5,ARROS
-431254000,9363118,CRYSTAL PIONEER,JP,70,210,no,2026-12-19T15:50:57Z,si,,no,carga,cofco-international-argentina-s-a-timbues,25.2,0.8,6.9,6.9,ARSLO
-255915589,9955428,BOCHEM HOUSTON,PT,80,159,no,2026-12-19T16:21:10Z,si,,no,carga,minera-alumbrera-ltda-timbues,6.3,19.3,7.2,7.2,AR SLO
+431254000,9363118,CRYSTAL PIONEER,JP,70,210,no,2026-12-19T15:50:57Z,si,,no,carga,cofco-international-argentina-s-a-timbues,25.2,0.9,6.9,6.9,ARSLO
+255915589,9955428,BOCHEM HOUSTON,PT,80,159,no,2026-12-19T16:21:10Z,si,,no,carga,minera-alumbrera-ltda-timbues,6.3,19.4,7.2,7.2,AR SLO
 755001631,9034078,DON LUCHO,PY,85,109,no,2026-12-19T19:41:07Z,si,2026-12-20T01:20:55Z,si,transito,,,,1.9,1.9,PUERTO CAMPANA
 636017034,9762895,INDEPENDENT,LR,79,180,no,2026-12-19T20:50:55Z,si,,no,carga,cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin,7.0,15.7,7.4,6.8,ARSLO
-477140600,9922251,EASTERN JUNIPER,HK,70,199,no,2026-12-19T21:10:53Z,si,,no,carga,punta-alvear-cargill-argentina-s-a-pueblo-esther,4.2,19.8,6.7,6.7,ARROS
+477140600,9922251,EASTERN JUNIPER,HK,70,199,no,2026-12-19T21:10:53Z,si,,no,carga,punta-alvear-cargill-argentina-s-a-pueblo-esther,4.2,19.9,6.7,6.7,ARROS
 636018663,9780536,TIVOLI PARK,LR,89,145,no,2026-12-20T00:40:57Z,si,,no,carga,cargill-argentina-alvear,9.0,11.5,6.7,6.7,ARROS
 212432000,9370185,BLUE BOSPORUS,CY,70,225,no,2026-12-20T03:51:09Z,si,,no,carga,renova-oliveros,13.0,0.5,7.6,7.1,AR SLO
 311018000,9488097,POLESIE,BS,70,190,no,2026-12-20T05:31:17Z,si,,no,espera,,,,6.3,6.3,AR ROS
