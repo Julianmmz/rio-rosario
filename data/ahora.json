@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T14:41:13Z",
+ "actualizado": "2026-12-21T14:51:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -102,8 +102,8 @@
      "tipo": "carga",
      "eslora": 180.0,
      "fluvial": false,
-     "calado": 6.8,
-     "destino": "ARSLO",
+     "calado": 10.2,
+     "destino": "PESVY",
      "desde": "2026-12-20T09:10:55Z",
      "desde_antes": false
     }
@@ -356,18 +356,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755175000",
-   "nombre": "DON TOYO",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 119.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "DOCK_SUD_ARG",
-   "desde": "2026-12-21T10:50:53Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "255727000",
    "nombre": "NANJING CONFIDENCE",
    "bandera": "PT",
@@ -377,6 +365,18 @@
    "calado": 6.3,
    "destino": "AR VCN",
    "desde": "2026-12-21T11:40:58Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701001264",
+   "nombre": "TRIUNFOS",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 27.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-21T14:20:58Z",
    "desde_antes": false
   }
  ],
