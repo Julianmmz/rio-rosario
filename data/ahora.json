@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T12:50:56Z",
+ "actualizado": "2026-12-21T13:01:33Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -236,18 +236,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006297",
-   "nombre": "ANTONIO MARIA FERRO",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 45.0,
-   "fluvial": true,
-   "calado": 3.3,
-   "destino": "KM 376",
-   "desde": "2026-12-19T16:40:55Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "563209700",
    "nombre": "MOUNT HOOD",
    "bandera": "SG",
@@ -344,18 +332,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755175000",
-   "nombre": "DON TOYO",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 119.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "DOCK_SUD_ARG",
-   "desde": "2026-12-21T10:50:53Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701006242",
    "nombre": "JILGUERO 1",
    "bandera": "AR",
@@ -380,7 +356,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-20",
   "altura": 4.88
