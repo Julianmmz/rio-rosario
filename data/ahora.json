@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T14:01:34Z",
+ "actualizado": "2026-12-21T14:10:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -229,18 +229,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "235114799",
-   "nombre": "BERGE ANNUPURI",
-   "bandera": "GB",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "ARROS",
-   "desde": "2026-12-19T17:21:00Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "563209700",
    "nombre": "MOUNT HOOD",
    "bandera": "SG",
@@ -322,18 +310,6 @@
    "calado": 7.1,
    "destino": "AR SLO",
    "desde": "2026-12-21T04:37:17Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "219816000",
-   "nombre": "NORD COPENHAGEN",
-   "bandera": "DK",
-   "tipo": "carga",
-   "eslora": 179.0,
-   "fluvial": false,
-   "calado": 6.8,
-   "destino": "ARROS",
-   "desde": "2026-12-21T05:10:56Z",
    "desde_antes": false
   },
   {
