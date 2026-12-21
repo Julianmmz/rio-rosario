@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T16:20:55Z",
+ "actualizado": "2026-12-21T16:31:16Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -55,6 +55,18 @@
      "calado": 6.9,
      "destino": "ARSLO",
      "desde": "2026-12-21T00:02:11Z",
+     "desde_antes": false
+    },
+    {
+     "mmsi": "636018663",
+     "nombre": "TIVOLI PARK",
+     "bandera": "LR",
+     "tipo": "tanquero",
+     "eslora": 145.0,
+     "fluvial": false,
+     "calado": 8.2,
+     "destino": "ARSLO",
+     "desde": "2026-12-21T10:10:59Z",
      "desde_antes": false
     }
    ]
@@ -296,6 +308,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "219816000",
+   "nombre": "NORD COPENHAGEN",
+   "bandera": "DK",
+   "tipo": "carga",
+   "eslora": 179.0,
+   "fluvial": false,
+   "calado": 6.8,
+   "destino": "ARROS",
+   "desde": "2026-12-21T05:10:56Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "255915589",
    "nombre": "BOCHEM HOUSTON",
    "bandera": "PT",
@@ -330,9 +354,21 @@
    "destino": "",
    "desde": "2026-12-21T14:20:58Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "538008584",
+   "nombre": "ND MARITSA",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 200.0,
+   "fluvial": false,
+   "calado": 6.7,
+   "destino": "AR SLO",
+   "desde": "2026-12-21T15:50:57Z",
+   "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-20",
   "altura": 4.88
