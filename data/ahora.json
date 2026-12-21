@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T15:31:32Z",
+ "actualizado": "2026-12-21T15:40:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -236,6 +236,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006297",
+   "nombre": "ANTONIO MARIA FERRO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 45.0,
+   "fluvial": true,
+   "calado": 3.3,
+   "destino": "KM 376",
+   "desde": "2026-12-19T16:40:55Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "563209700",
    "nombre": "MOUNT HOOD",
    "bandera": "SG",
@@ -342,21 +354,9 @@
    "destino": "AR VCN",
    "desde": "2026-12-21T11:40:58Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "701001264",
-   "nombre": "TRIUNFOS",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 27.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-21T14:20:58Z",
-   "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-20",
   "altura": 4.88
