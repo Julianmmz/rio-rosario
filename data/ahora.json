@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T12:10:57Z",
+ "actualizado": "2026-12-21T12:20:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -420,6 +420,18 @@
    "calado": 2.6,
    "destino": "SAN NICOLASS",
    "desde": "2026-12-21T11:10:57Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "255727000",
+   "nombre": "NANJING CONFIDENCE",
+   "bandera": "PT",
+   "tipo": "carga",
+   "eslora": 180.0,
+   "fluvial": false,
+   "calado": 6.3,
+   "destino": "AR VCN",
+   "desde": "2026-12-21T11:40:58Z",
    "desde_antes": false
   }
  ],
