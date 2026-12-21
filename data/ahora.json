@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T09:40:56Z",
+ "actualizado": "2026-12-21T09:50:55Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -60,25 +60,6 @@
    ]
   },
   {
-   "id": "minera-alumbrera-ltda-timbues",
-   "nombre": "Minera Alumbrera Ltda.",
-   "localidad": "Timbúes",
-   "buques": [
-    {
-     "mmsi": "255915589",
-     "nombre": "BOCHEM HOUSTON",
-     "bandera": "PT",
-     "tipo": "tanquero",
-     "eslora": 159.0,
-     "fluvial": false,
-     "calado": 7.1,
-     "destino": "AR SLO",
-     "desde": "2026-12-20T05:31:17Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "terminal-6-s-a-timbues",
    "nombre": "Terminal 6 S.A",
    "localidad": "Timbúes",
@@ -112,6 +93,18 @@
      "calado": 6.8,
      "destino": "ARSLO",
      "desde": "2026-12-20T09:10:55Z",
+     "desde_antes": false
+    },
+    {
+     "mmsi": "755000020",
+     "nombre": "AGUARA",
+     "bandera": "PY",
+     "tipo": "tanquero",
+     "eslora": 331.0,
+     "fluvial": true,
+     "calado": 9.2,
+     "destino": "ASUNCION",
+     "desde": "2026-12-21T05:50:56Z",
      "desde_antes": false
     }
    ]
@@ -492,7 +485,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-20",
   "altura": 4.88
