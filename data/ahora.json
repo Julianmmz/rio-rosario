@@ -1,7 +1,26 @@
 {
- "actualizado": "2026-12-21T00:31:18Z",
+ "actualizado": "2026-12-21T00:41:11Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
+  {
+   "id": "cofco-international-argentina-s-a-timbues",
+   "nombre": "Cofco International Argentina S.A",
+   "localidad": "Timbúes",
+   "buques": [
+    {
+     "mmsi": "431254000",
+     "nombre": "CRYSTAL PIONEER",
+     "bandera": "JP",
+     "tipo": "carga",
+     "eslora": 210.0,
+     "fluvial": false,
+     "calado": 6.9,
+     "destino": "ARSLO",
+     "desde": "2026-12-21T00:02:11Z",
+     "desde_antes": false
+    }
+   ]
+  },
   {
    "id": "minera-alumbrera-ltda-timbues",
    "nombre": "Minera Alumbrera Ltda.",
@@ -430,18 +449,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006915",
-   "nombre": "EL LIBERTADOR",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 47.0,
-   "fluvial": true,
-   "calado": 6.0,
-   "destino": "KM 352",
-   "desde": "2026-12-20T22:47:24Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538011258",
    "nombre": "CHRISEA",
    "bandera": "MH",
@@ -454,7 +461,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-20",
   "altura": 4.88
