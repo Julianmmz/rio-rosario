@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T16:10:58Z",
+ "actualizado": "2026-12-21T16:20:55Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -224,18 +224,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "235114799",
-   "nombre": "BERGE ANNUPURI",
-   "bandera": "GB",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "ARROS",
-   "desde": "2026-12-19T17:21:00Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "563209700",
    "nombre": "MOUNT HOOD",
    "bandera": "SG",
@@ -308,18 +296,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "219816000",
-   "nombre": "NORD COPENHAGEN",
-   "bandera": "DK",
-   "tipo": "carga",
-   "eslora": 179.0,
-   "fluvial": false,
-   "calado": 6.8,
-   "destino": "ARROS",
-   "desde": "2026-12-21T05:10:56Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "255915589",
    "nombre": "BOCHEM HOUSTON",
    "bandera": "PT",
@@ -356,7 +332,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 12,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-20",
   "altura": 4.88
