@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T02:31:13Z",
+ "actualizado": "2026-12-21T02:41:04Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -501,6 +501,18 @@
    "calado": 8.4,
    "destino": "ARSLO",
    "desde": "2026-12-21T00:31:18Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701006915",
+   "nombre": "EL LIBERTADOR",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 47.0,
+   "fluvial": true,
+   "calado": 6.0,
+   "destino": "KM 352",
+   "desde": "2026-12-21T02:01:38Z",
    "desde_antes": false
   }
  ],
