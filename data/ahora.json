@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T07:40:55Z",
+ "actualizado": "2026-12-21T07:51:00Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -112,6 +112,25 @@
      "calado": 6.3,
      "destino": "AR SLO",
      "desde": "2026-12-19T16:50:58Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "ypf-fluvial-san-lorenzo",
+   "nombre": "YPF Fluvial",
+   "localidad": "San Lorenzo",
+   "buques": [
+    {
+     "mmsi": "563349600",
+     "nombre": "FYNBOS GALAXY",
+     "bandera": "SG",
+     "tipo": "tanquero",
+     "eslora": 147.0,
+     "fluvial": false,
+     "calado": 6.4,
+     "destino": "AR SLO",
+     "desde": "2026-12-20T17:40:52Z",
      "desde_antes": false
     }
    ]
@@ -259,6 +278,18 @@
    "calado": 2.5,
    "destino": "KM 238",
    "desde": "2026-12-19T00:20:58Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "755042000",
+   "nombre": "RE ASUNCION",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 106.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "TRES FRONTERAS",
+   "desde": "2026-12-19T02:13:38Z",
    "desde_antes": false
   },
   {
