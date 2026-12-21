@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T03:21:08Z",
+ "actualizado": "2026-12-21T03:31:17Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -300,18 +300,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755042000",
-   "nombre": "RE ASUNCION",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 106.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "TRES FRONTERAS",
-   "desde": "2026-12-19T02:13:38Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "212257000",
    "nombre": "REVENGER",
    "bandera": "CY",
@@ -396,30 +384,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755000020",
-   "nombre": "AGUARA",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 331.0,
-   "fluvial": true,
-   "calado": 9.2,
-   "destino": "ASUNCION",
-   "desde": "2026-12-20T12:20:58Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701007072",
-   "nombre": "BASTIANIN",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 41.0,
-   "fluvial": false,
-   "calado": 2.4,
-   "destino": "",
-   "desde": "2026-12-20T14:01:31Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538012500",
    "nombre": "STAITHES",
    "bandera": "MH",
@@ -490,21 +454,9 @@
    "destino": "ARSLO",
    "desde": "2026-12-21T00:31:18Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "701006915",
-   "nombre": "EL LIBERTADOR",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 47.0,
-   "fluvial": true,
-   "calado": 6.0,
-   "destino": "KM 352",
-   "desde": "2026-12-21T02:01:38Z",
-   "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-20",
   "altura": 4.88
