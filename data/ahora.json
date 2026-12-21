@@ -1,7 +1,26 @@
 {
- "actualizado": "2026-12-21T00:41:11Z",
+ "actualizado": "2026-12-21T00:51:23Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
+  {
+   "id": "renova-oliveros",
+   "nombre": "Renova",
+   "localidad": "Oliveros",
+   "buques": [
+    {
+     "mmsi": "212432000",
+     "nombre": "BLUE BOSPORUS",
+     "bandera": "CY",
+     "tipo": "carga",
+     "eslora": 225.0,
+     "fluvial": false,
+     "calado": 7.1,
+     "destino": "AR SLO",
+     "desde": "2026-12-21T00:21:13Z",
+     "desde_antes": false
+    }
+   ]
+  },
   {
    "id": "cofco-international-argentina-s-a-timbues",
    "nombre": "Cofco International Argentina S.A",
@@ -281,6 +300,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006245",
+   "nombre": "SAN JOSE V",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 139.0,
+   "fluvial": true,
+   "calado": 2.5,
+   "destino": "KM 238",
+   "desde": "2026-12-19T00:20:58Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "755042000",
    "nombre": "RE ASUNCION",
    "bandera": "PY",
@@ -389,18 +420,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701007072",
-   "nombre": "BASTIANIN",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 41.0,
-   "fluvial": false,
-   "calado": 2.4,
-   "destino": "",
-   "desde": "2026-12-20T14:01:31Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538012500",
    "nombre": "STAITHES",
    "bandera": "MH",
@@ -461,7 +480,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-20",
   "altura": 4.88
