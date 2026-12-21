@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T06:31:16Z",
+ "actualizado": "2026-12-21T06:36:55Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -181,25 +181,6 @@
      "calado": 5.5,
      "destino": "AR SLO",
      "desde": "2026-12-20T07:20:57Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cargill-argentina-alvear",
-   "nombre": "Cargill Argentina",
-   "localidad": "Alvear",
-   "buques": [
-    {
-     "mmsi": "636018663",
-     "nombre": "TIVOLI PARK",
-     "bandera": "LR",
-     "tipo": "tanquero",
-     "eslora": 145.0,
-     "fluvial": false,
-     "calado": 8.2,
-     "destino": "ARSLO",
-     "desde": "2026-12-20T13:20:53Z",
      "desde_antes": false
     }
    ]
@@ -396,18 +377,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "538012500",
-   "nombre": "STAITHES",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 6.2,
-   "destino": "ARLSO",
-   "desde": "2026-12-20T14:01:31Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "352006539",
    "nombre": "ROYAL TOPAZ",
    "bandera": "PA",
@@ -502,9 +471,21 @@
    "destino": "ARROS",
    "desde": "2026-12-21T05:10:56Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
+   "destino": "",
+   "desde": "2026-12-21T06:01:33Z",
+   "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-20",
   "altura": 4.88
