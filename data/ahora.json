@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T11:01:38Z",
+ "actualizado": "2026-12-21T11:10:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -217,6 +217,25 @@
    ]
   },
   {
+   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
+   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
+   "localidad": "Puerto Arroyo Seco",
+   "buques": [
+    {
+     "mmsi": "372612000",
+     "nombre": "APOGEE ENDEAVOUR",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 169.0,
+     "fluvial": false,
+     "calado": 5.6,
+     "destino": "ARROS",
+     "desde": "2026-12-20T18:40:54Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "zona-franca-santafesina-villa-constitucion",
    "nombre": "Zona Franca Santafesina",
    "localidad": "Villa Constitución",
@@ -358,6 +377,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "352006539",
+   "nombre": "ROYAL TOPAZ",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 199.0,
+   "fluvial": false,
+   "calado": 9.5,
+   "destino": "GEN LAGOS ANCH.",
+   "desde": "2026-12-20T14:20:57Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636013349",
    "nombre": "OKINAWA",
    "bandera": "LR",
@@ -454,7 +485,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-20",
   "altura": 4.88
