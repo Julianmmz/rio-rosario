@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T03:31:17Z",
+ "actualizado": "2026-12-21T03:41:13Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -454,9 +454,21 @@
    "destino": "ARSLO",
    "desde": "2026-12-21T00:31:18Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701001057",
+   "nombre": "VALENTINA H",
+   "bandera": "AR",
+   "tipo": "tanquero",
+   "eslora": 217.0,
+   "fluvial": false,
+   "calado": 3.5,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-21T03:10:58Z",
+   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-20",
   "altura": 4.88
