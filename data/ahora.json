@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T14:10:57Z",
+ "actualizado": "2026-12-21T14:20:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -313,6 +313,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "219816000",
+   "nombre": "NORD COPENHAGEN",
+   "bandera": "DK",
+   "tipo": "carga",
+   "eslora": 179.0,
+   "fluvial": false,
+   "calado": 6.8,
+   "destino": "ARROS",
+   "desde": "2026-12-21T05:10:56Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "255915589",
    "nombre": "BOCHEM HOUSTON",
    "bandera": "PT",
@@ -322,6 +334,18 @@
    "calado": 7.1,
    "destino": "AR SLO",
    "desde": "2026-12-21T10:10:59Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "755175000",
+   "nombre": "DON TOYO",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 119.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "DOCK_SUD_ARG",
+   "desde": "2026-12-21T10:50:53Z",
    "desde_antes": false
   },
   {
@@ -335,21 +359,9 @@
    "destino": "AR VCN",
    "desde": "2026-12-21T11:40:58Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "755000020",
-   "nombre": "AGUARA",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 331.0,
-   "fluvial": true,
-   "calado": 9.2,
-   "destino": "ASUNCION",
-   "desde": "2026-12-21T12:50:56Z",
-   "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-20",
   "altura": 4.88
