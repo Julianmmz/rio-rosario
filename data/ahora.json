@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T15:20:53Z",
+ "actualizado": "2026-12-21T15:31:32Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -236,18 +236,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006297",
-   "nombre": "ANTONIO MARIA FERRO",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 45.0,
-   "fluvial": true,
-   "calado": 3.3,
-   "destino": "KM 376",
-   "desde": "2026-12-19T16:40:55Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "563209700",
    "nombre": "MOUNT HOOD",
    "bandera": "SG",
@@ -305,18 +293,6 @@
    "calado": 10.2,
    "destino": "AR AVC",
    "desde": "2026-12-20T23:01:50Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701001057",
-   "nombre": "VALENTINA H",
-   "bandera": "AR",
-   "tipo": "tanquero",
-   "eslora": 217.0,
-   "fluvial": false,
-   "calado": 3.5,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-21T03:10:58Z",
    "desde_antes": false
   },
   {
