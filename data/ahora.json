@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T17:01:52Z",
+ "actualizado": "2026-12-21T17:11:13Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -129,25 +129,6 @@
    ]
   },
   {
-   "id": "terminal-chacabuco-ypf-argentina-puerto-general-san-martin",
-   "nombre": "Terminal Chacabuco - YPF Argentina",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "701001057",
-     "nombre": "VALENTINA H",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 217.0,
-     "fluvial": false,
-     "calado": 3.5,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-21T16:20:55Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "ypf-fluvial-san-lorenzo",
    "nombre": "YPF Fluvial",
    "localidad": "San Lorenzo",
@@ -181,6 +162,25 @@
      "calado": 7.2,
      "destino": "ARSLO",
      "desde": "2026-12-20T18:47:54Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "molinos-agro-fray-luis-beltran",
+   "nombre": "Molinos Agro",
+   "localidad": "Fray Luis Beltran",
+   "buques": [
+    {
+     "mmsi": "352002066",
+     "nombre": "CHIEF SEATTLE",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 190.0,
+     "fluvial": false,
+     "calado": 5.5,
+     "destino": "AR SLO",
+     "desde": "2026-12-20T07:20:57Z",
      "desde_antes": false
     }
    ]
@@ -387,6 +387,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701001264",
+   "nombre": "TRIUNFOS",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 27.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-21T14:20:58Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "538008584",
    "nombre": "ND MARITSA",
    "bandera": "MH",
@@ -408,6 +420,18 @@
    "calado": 6.9,
    "destino": "RECALADA PILOT",
    "desde": "2026-12-21T16:31:16Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "538011512",
+   "nombre": "DUBAI NATURE",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 199.0,
+   "fluvial": false,
+   "calado": 7.1,
+   "destino": "AR SLO",
+   "desde": "2026-12-21T16:40:59Z",
    "desde_antes": false
   }
  ],
