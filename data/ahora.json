@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T16:40:59Z",
+ "actualizado": "2026-12-21T16:50:59Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -124,6 +124,25 @@
      "calado": 6.3,
      "destino": "AR SLO",
      "desde": "2026-12-19T16:50:58Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "terminal-chacabuco-ypf-argentina-puerto-general-san-martin",
+   "nombre": "Terminal Chacabuco - YPF Argentina",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "701001057",
+     "nombre": "VALENTINA H",
+     "bandera": "AR",
+     "tipo": "tanquero",
+     "eslora": 217.0,
+     "fluvial": false,
+     "calado": 3.5,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-21T16:20:55Z",
      "desde_antes": false
     }
    ]
