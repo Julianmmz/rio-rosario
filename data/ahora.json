@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T18:31:19Z",
+ "actualizado": "2026-12-21T18:40:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -231,18 +231,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006245",
-   "nombre": "SAN JOSE V",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 139.0,
-   "fluvial": true,
-   "calado": 2.5,
-   "destino": "KM 238",
-   "desde": "2026-12-19T00:20:58Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "212257000",
    "nombre": "REVENGER",
    "bandera": "CY",
@@ -252,18 +240,6 @@
    "calado": 6.1,
    "destino": "AR SLO",
    "desde": "2026-12-19T04:40:55Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701006297",
-   "nombre": "ANTONIO MARIA FERRO",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 45.0,
-   "fluvial": true,
-   "calado": 3.3,
-   "destino": "KM 376",
-   "desde": "2026-12-19T16:40:55Z",
    "desde_antes": false
   },
   {
@@ -363,6 +339,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701001264",
+   "nombre": "TRIUNFOS",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 27.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-21T14:20:58Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "538008584",
    "nombre": "ND MARITSA",
    "bandera": "MH",
@@ -399,7 +387,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-20",
   "altura": 4.88
