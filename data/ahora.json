@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T09:11:02Z",
+ "actualizado": "2026-12-21T09:20:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -348,6 +348,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "636018214",
+   "nombre": "VILLA DESTE",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.0,
+   "destino": "SAN LORENZO  AR",
+   "desde": "2026-12-19T22:01:25Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "563209700",
    "nombre": "MOUNT HOOD",
    "bandera": "SG",
@@ -420,18 +432,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006915",
-   "nombre": "EL LIBERTADOR",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 47.0,
-   "fluvial": true,
-   "calado": 6.0,
-   "destino": "KM 352",
-   "desde": "2026-12-21T02:01:38Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701001057",
    "nombre": "VALENTINA H",
    "bandera": "AR",
@@ -478,21 +478,9 @@
    "destino": "ARROS",
    "desde": "2026-12-21T05:10:56Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "701007072",
-   "nombre": "BASTIANIN",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 41.0,
-   "fluvial": false,
-   "calado": 2.4,
-   "destino": "",
-   "desde": "2026-12-21T06:01:33Z",
-   "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-20",
   "altura": 4.88
