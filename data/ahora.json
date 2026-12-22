@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T06:31:22Z",
+ "actualizado": "2026-12-22T06:41:24Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -67,18 +67,6 @@
      "calado": 6.9,
      "destino": "ARSLO",
      "desde": "2026-12-21T00:02:11Z",
-     "desde_antes": false
-    },
-    {
-     "mmsi": "636018663",
-     "nombre": "TIVOLI PARK",
-     "bandera": "LR",
-     "tipo": "tanquero",
-     "eslora": 145.0,
-     "fluvial": false,
-     "calado": 10.0,
-     "destino": "PECLL",
-     "desde": "2026-12-21T10:10:59Z",
      "desde_antes": false
     }
    ]
@@ -485,9 +473,33 @@
    "destino": "SAN LORENZO  AR",
    "desde": "2026-12-22T03:10:58Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "755175000",
+   "nombre": "DON TOYO",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 119.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "DOCK_SUD_ARG",
+   "desde": "2026-12-22T04:40:59Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701006242",
+   "nombre": "JILGUERO 1",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 60.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "SAN NICOLASS",
+   "desde": "2026-12-22T05:51:03Z",
+   "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-21",
   "altura": 4.87
