@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T19:31:25Z",
+ "actualizado": "2026-12-22T19:40:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -283,6 +283,18 @@
  ],
  "fondeados": [
   {
+   "mmsi": "755056000",
+   "nombre": "RE KYRIOS",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 397.0,
+   "fluvial": true,
+   "calado": 2.9,
+   "destino": "ASUNCION",
+   "desde": "2026-12-14T03:40:55Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636024349",
    "nombre": "ZY YULONG",
    "bandera": "LR",
@@ -424,6 +436,18 @@
    "calado": 10.0,
    "destino": "ARSLO",
    "desde": "2026-12-22T01:10:56Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "311001037",
+   "nombre": "STAR DIAMOND",
+   "bandera": "BS",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.1,
+   "destino": "AR SLO",
+   "desde": "2026-12-22T01:31:24Z",
    "desde_antes": false
   },
   {
