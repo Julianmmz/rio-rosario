@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T12:11:00Z",
+ "actualizado": "2026-12-22T12:21:05Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -198,25 +198,6 @@
    ]
   },
   {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
-   "buques": [
-    {
-     "mmsi": "477140600",
-     "nombre": "EASTERN JUNIPER",
-     "bandera": "HK",
-     "tipo": "carga",
-     "eslora": 199.0,
-     "fluvial": false,
-     "calado": 6.7,
-     "destino": "ARROS",
-     "desde": "2026-12-20T05:01:32Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "zona-franca-santafesina-villa-constitucion",
    "nombre": "Zona Franca Santafesina",
    "localidad": "Villa Constitución",
@@ -237,18 +218,6 @@
   }
  ],
  "fondeados": [
-  {
-   "mmsi": "755056000",
-   "nombre": "RE KYRIOS",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 397.0,
-   "fluvial": true,
-   "calado": 2.9,
-   "destino": "ASUNCION",
-   "desde": "2026-12-14T03:40:55Z",
-   "desde_antes": false
-  },
   {
    "mmsi": "636024349",
    "nombre": "ZY YULONG",
@@ -286,18 +255,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "235114799",
-   "nombre": "BERGE ANNUPURI",
-   "bandera": "GB",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "ARROS",
-   "desde": "2026-12-19T17:21:00Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "563209700",
    "nombre": "MOUNT HOOD",
    "bandera": "SG",
@@ -319,18 +276,6 @@
    "calado": 10.2,
    "destino": "AR AVC",
    "desde": "2026-12-20T23:01:50Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "311018000",
-   "nombre": "POLESIE",
-   "bandera": "BS",
-   "tipo": "carga",
-   "eslora": 190.0,
-   "fluvial": false,
-   "calado": 6.3,
-   "destino": "AR ROS",
-   "desde": "2026-12-21T05:01:33Z",
    "desde_antes": false
   },
   {
@@ -406,18 +351,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "311001037",
-   "nombre": "STAR DIAMOND",
-   "bandera": "BS",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.1,
-   "destino": "AR SLO",
-   "desde": "2026-12-22T01:31:24Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "352002066",
    "nombre": "CHIEF SEATTLE",
    "bandera": "PA",
@@ -439,18 +372,6 @@
    "calado": 9.0,
    "destino": "SAN LORENZO  AR",
    "desde": "2026-12-22T03:10:58Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "755175000",
-   "nombre": "DON TOYO",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 119.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "DOCK_SUD_ARG",
-   "desde": "2026-12-22T04:40:59Z",
    "desde_antes": false
   },
   {
