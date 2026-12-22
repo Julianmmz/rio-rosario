@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T10:31:19Z",
+ "actualizado": "2026-12-22T10:41:13Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -217,6 +217,25 @@
    ]
   },
   {
+   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
+   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
+   "localidad": "Puerto Arroyo Seco",
+   "buques": [
+    {
+     "mmsi": "219816000",
+     "nombre": "NORD COPENHAGEN",
+     "bandera": "DK",
+     "tipo": "carga",
+     "eslora": 179.0,
+     "fluvial": false,
+     "calado": 6.8,
+     "destino": "ARROS",
+     "desde": "2026-12-22T03:01:35Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "zona-franca-santafesina-villa-constitucion",
    "nombre": "Zona Franca Santafesina",
    "localidad": "Villa Constitución",
@@ -237,18 +256,6 @@
   }
  ],
  "fondeados": [
-  {
-   "mmsi": "755056000",
-   "nombre": "RE KYRIOS",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 397.0,
-   "fluvial": true,
-   "calado": 2.9,
-   "destino": "ASUNCION",
-   "desde": "2026-12-14T03:40:55Z",
-   "desde_antes": false
-  },
   {
    "mmsi": "636024349",
    "nombre": "ZY YULONG",
@@ -286,6 +293,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "235114799",
+   "nombre": "BERGE ANNUPURI",
+   "bandera": "GB",
+   "tipo": "carga",
+   "eslora": 180.0,
+   "fluvial": false,
+   "calado": 6.5,
+   "destino": "ARROS",
+   "desde": "2026-12-19T17:21:00Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "563209700",
    "nombre": "MOUNT HOOD",
    "bandera": "SG",
@@ -298,6 +317,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "352006539",
+   "nombre": "ROYAL TOPAZ",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 199.0,
+   "fluvial": false,
+   "calado": 9.5,
+   "destino": "GEN LAGOS ANCH.",
+   "desde": "2026-12-20T14:20:57Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "538011258",
    "nombre": "CHRISEA",
    "bandera": "MH",
@@ -307,18 +338,6 @@
    "calado": 10.2,
    "destino": "AR AVC",
    "desde": "2026-12-20T23:01:50Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "311018000",
-   "nombre": "POLESIE",
-   "bandera": "BS",
-   "tipo": "carga",
-   "eslora": 190.0,
-   "fluvial": false,
-   "calado": 6.3,
-   "destino": "AR ROS",
-   "desde": "2026-12-21T05:01:33Z",
    "desde_antes": false
   },
   {
