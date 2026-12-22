@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T10:01:34Z",
+ "actualizado": "2026-12-22T10:11:14Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -143,25 +143,6 @@
      "calado": 3.5,
      "destino": "SAN LORENZO",
      "desde": "2026-12-21T16:20:55Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "ypf-fluvial-san-lorenzo",
-   "nombre": "YPF Fluvial",
-   "localidad": "San Lorenzo",
-   "buques": [
-    {
-     "mmsi": "563349600",
-     "nombre": "FYNBOS GALAXY",
-     "bandera": "SG",
-     "tipo": "tanquero",
-     "eslora": 147.0,
-     "fluvial": false,
-     "calado": 6.4,
-     "destino": "AR SLO",
-     "desde": "2026-12-20T17:40:52Z",
      "desde_antes": false
     }
    ]
@@ -513,6 +494,18 @@
    "calado": 2.6,
    "destino": "SAN NICOLASS",
    "desde": "2026-12-22T09:21:10Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
+   "destino": "",
+   "desde": "2026-12-22T09:40:56Z",
    "desde_antes": false
   }
  ],
