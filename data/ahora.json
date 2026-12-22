@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T18:31:22Z",
+ "actualizado": "2026-12-22T18:41:00Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -319,6 +319,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "235114799",
+   "nombre": "BERGE ANNUPURI",
+   "bandera": "GB",
+   "tipo": "carga",
+   "eslora": 180.0,
+   "fluvial": false,
+   "calado": 6.5,
+   "destino": "ARROS",
+   "desde": "2026-12-19T17:21:00Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "563209700",
    "nombre": "MOUNT HOOD",
    "bandera": "SG",
@@ -511,14 +523,14 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
+   "mmsi": "701001264",
+   "nombre": "TRIUNFOS",
    "bandera": "AR",
    "tipo": "carga",
-   "eslora": 60.0,
+   "eslora": 27.0,
    "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
+   "calado": null,
+   "destino": "",
    "desde": "2026-12-22T16:51:03Z",
    "desde_antes": false
   }
