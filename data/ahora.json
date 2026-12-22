@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T05:01:37Z",
+ "actualizado": "2026-12-22T05:11:18Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -229,6 +229,25 @@
    ]
   },
   {
+   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
+   "nombre": "Punta Alvear - Cargill Argentina S.A.",
+   "localidad": "Pueblo Esther",
+   "buques": [
+    {
+     "mmsi": "477140600",
+     "nombre": "EASTERN JUNIPER",
+     "bandera": "HK",
+     "tipo": "carga",
+     "eslora": 199.0,
+     "fluvial": false,
+     "calado": 6.7,
+     "destino": "ARROS",
+     "desde": "2026-12-20T05:01:32Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
    "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
    "localidad": "Puerto Arroyo Seco",
@@ -326,6 +345,18 @@
    "calado": 5.9,
    "destino": "ARSLO",
    "desde": "2026-12-20T00:10:57Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "352006539",
+   "nombre": "ROYAL TOPAZ",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 199.0,
+   "fluvial": false,
+   "calado": 9.5,
+   "destino": "GEN LAGOS ANCH.",
+   "desde": "2026-12-20T14:20:57Z",
    "desde_antes": false
   },
   {
@@ -459,9 +490,21 @@
    "destino": "SAN LORENZO  AR",
    "desde": "2026-12-22T03:10:58Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "755175000",
+   "nombre": "DON TOYO",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 119.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "DOCK_SUD_ARG",
+   "desde": "2026-12-22T04:40:59Z",
+   "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-21",
   "altura": 4.87
