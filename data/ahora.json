@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T02:51:04Z",
+ "actualizado": "2026-12-22T03:01:35Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -198,6 +198,25 @@
    ]
   },
   {
+   "id": "cargill-argentina-alvear",
+   "nombre": "Cargill Argentina",
+   "localidad": "Alvear",
+   "buques": [
+    {
+     "mmsi": "538009532",
+     "nombre": "OCTONAUT",
+     "bandera": "MH",
+     "tipo": "tanquero",
+     "eslora": 145.0,
+     "fluvial": false,
+     "calado": 5.7,
+     "destino": "ROSARIO",
+     "desde": "2026-12-22T02:31:21Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "zona-franca-santafesina-villa-constitucion",
    "nombre": "Zona Franca Santafesina",
    "localidad": "Villa Constitución",
@@ -387,7 +406,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-21",
   "altura": 4.87
