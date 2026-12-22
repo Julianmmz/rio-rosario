@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T06:41:24Z",
+ "actualizado": "2026-12-22T06:50:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -143,44 +143,6 @@
      "calado": 3.5,
      "destino": "SAN LORENZO",
      "desde": "2026-12-21T16:20:55Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "axion-terminal-san-lorenzo-puerto-general-san-martin",
-   "nombre": "Axion Terminal San Lorenzo",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "538009801",
-     "nombre": "HELIOS",
-     "bandera": "MH",
-     "tipo": "tanquero",
-     "eslora": 145.0,
-     "fluvial": false,
-     "calado": 9.0,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-22T05:40:59Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "ypf-fluvial-san-lorenzo",
-   "nombre": "YPF Fluvial",
-   "localidad": "San Lorenzo",
-   "buques": [
-    {
-     "mmsi": "563349600",
-     "nombre": "FYNBOS GALAXY",
-     "bandera": "SG",
-     "tipo": "tanquero",
-     "eslora": 147.0,
-     "fluvial": false,
-     "calado": 6.4,
-     "destino": "AR SLO",
-     "desde": "2026-12-20T17:40:52Z",
      "desde_antes": false
     }
    ]
