@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T23:50:56Z",
+ "actualizado": "2026-12-22T00:01:37Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -334,6 +334,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "352006539",
+   "nombre": "ROYAL TOPAZ",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 199.0,
+   "fluvial": false,
+   "calado": 9.5,
+   "destino": "GEN LAGOS ANCH.",
+   "desde": "2026-12-20T14:20:57Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636013349",
    "nombre": "OKINAWA",
    "bandera": "LR",
@@ -418,18 +430,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "255727000",
-   "nombre": "NANJING CONFIDENCE",
-   "bandera": "PT",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 6.3,
-   "destino": "AR VCN",
-   "desde": "2026-12-21T11:40:58Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538008584",
    "nombre": "ND MARITSA",
    "bandera": "MH",
@@ -451,18 +451,6 @@
    "calado": 7.1,
    "destino": "AR SLO",
    "desde": "2026-12-21T16:40:59Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "352001914",
-   "nombre": "ST. OLGA",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 169.0,
-   "fluvial": false,
-   "calado": 5.6,
-   "destino": "AR SLO",
-   "desde": "2026-12-21T18:31:19Z",
    "desde_antes": false
   },
   {
@@ -512,9 +500,33 @@
    "destino": "SAN NICOLASS",
    "desde": "2026-12-21T22:51:03Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701001264",
+   "nombre": "TRIUNFOS",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 27.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-21T23:31:18Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701124000",
+   "nombre": "JULIO A",
+   "bandera": "AR",
+   "tipo": "tanquero",
+   "eslora": 120.0,
+   "fluvial": false,
+   "calado": 8.3,
+   "destino": "ARROYO SECO",
+   "desde": "2026-12-21T23:31:18Z",
+   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-21",
   "altura": 4.87
