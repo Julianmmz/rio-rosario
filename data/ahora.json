@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T11:41:01Z",
+ "actualizado": "2026-12-22T11:51:02Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -198,6 +198,25 @@
    ]
   },
   {
+   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
+   "nombre": "Punta Alvear - Cargill Argentina S.A.",
+   "localidad": "Pueblo Esther",
+   "buques": [
+    {
+     "mmsi": "477140600",
+     "nombre": "EASTERN JUNIPER",
+     "bandera": "HK",
+     "tipo": "carga",
+     "eslora": 199.0,
+     "fluvial": false,
+     "calado": 6.7,
+     "destino": "ARROS",
+     "desde": "2026-12-20T05:01:32Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
    "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
    "localidad": "Puerto Arroyo Seco",
@@ -319,6 +338,18 @@
    "calado": 10.2,
    "destino": "AR AVC",
    "desde": "2026-12-20T23:01:50Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "311018000",
+   "nombre": "POLESIE",
+   "bandera": "BS",
+   "tipo": "carga",
+   "eslora": 190.0,
+   "fluvial": false,
+   "calado": 6.3,
+   "destino": "AR ROS",
+   "desde": "2026-12-21T05:01:33Z",
    "desde_antes": false
   },
   {
@@ -454,7 +485,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 12,
  "rio": {
   "fecha": "2026-12-21",
   "altura": 4.87
