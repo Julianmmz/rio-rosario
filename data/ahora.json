@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T19:40:58Z",
+ "actualizado": "2026-12-22T19:50:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -331,18 +331,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "235114799",
-   "nombre": "BERGE ANNUPURI",
-   "bandera": "GB",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "ARROS",
-   "desde": "2026-12-19T17:21:00Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "563209700",
    "nombre": "MOUNT HOOD",
    "bandera": "SG",
@@ -451,18 +439,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "352002066",
-   "nombre": "CHIEF SEATTLE",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 190.0,
-   "fluvial": false,
-   "calado": 10.7,
-   "destino": "AR SLO",
-   "desde": "2026-12-22T01:50:54Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636018214",
    "nombre": "VILLA DESTE",
    "bandera": "LR",
@@ -475,15 +451,15 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006411",
-   "nombre": "ZONDA I",
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
    "bandera": "AR",
-   "tipo": "tanquero",
-   "eslora": 51.0,
-   "fluvial": true,
-   "calado": 3.2,
-   "destino": "SAN ANTONIO",
-   "desde": "2026-12-22T09:51:02Z",
+   "tipo": "carga",
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
+   "destino": "",
+   "desde": "2026-12-22T09:40:56Z",
    "desde_antes": false
   },
   {
@@ -547,7 +523,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-21",
   "altura": 4.87
