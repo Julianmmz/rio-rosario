@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T04:10:59Z",
+ "actualizado": "2026-12-22T04:21:00Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -210,44 +210,6 @@
    ]
   },
   {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
-   "buques": [
-    {
-     "mmsi": "477140600",
-     "nombre": "EASTERN JUNIPER",
-     "bandera": "HK",
-     "tipo": "carga",
-     "eslora": 199.0,
-     "fluvial": false,
-     "calado": 6.7,
-     "destino": "ARROS",
-     "desde": "2026-12-20T05:01:32Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
-   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
-   "localidad": "Puerto Arroyo Seco",
-   "buques": [
-    {
-     "mmsi": "219816000",
-     "nombre": "NORD COPENHAGEN",
-     "bandera": "DK",
-     "tipo": "carga",
-     "eslora": 179.0,
-     "fluvial": false,
-     "calado": 6.8,
-     "destino": "ARROS",
-     "desde": "2026-12-22T03:01:35Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "zona-franca-santafesina-villa-constitucion",
    "nombre": "Zona Franca Santafesina",
    "localidad": "Villa Constitución",
@@ -302,18 +264,6 @@
    "calado": 6.1,
    "destino": "AR SLO",
    "desde": "2026-12-19T04:40:55Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "235114799",
-   "nombre": "BERGE ANNUPURI",
-   "bandera": "GB",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "ARROS",
-   "desde": "2026-12-19T17:21:00Z",
    "desde_antes": false
   },
   {
@@ -410,18 +360,6 @@
    "calado": 10.0,
    "destino": "ARSLO",
    "desde": "2026-12-22T01:10:56Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "311001037",
-   "nombre": "STAR DIAMOND",
-   "bandera": "BS",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.1,
-   "destino": "AR SLO",
-   "desde": "2026-12-22T01:31:24Z",
    "desde_antes": false
   },
   {
