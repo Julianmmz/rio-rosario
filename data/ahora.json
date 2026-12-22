@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T10:50:59Z",
+ "actualizado": "2026-12-22T11:01:51Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -485,18 +485,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701007072",
-   "nombre": "BASTIANIN",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 41.0,
-   "fluvial": false,
-   "calado": 2.4,
-   "destino": "",
-   "desde": "2026-12-22T09:40:56Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701006411",
    "nombre": "ZONDA I",
    "bandera": "AR",
@@ -507,9 +495,21 @@
    "destino": "SAN ANTONIO",
    "desde": "2026-12-22T09:51:02Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "755125000",
+   "nombre": "DON ARMANDO H",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 43.0,
+   "fluvial": true,
+   "calado": 2.4,
+   "destino": "SL",
+   "desde": "2026-12-22T10:21:01Z",
+   "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-21",
   "altura": 4.87
