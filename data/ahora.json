@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T18:51:17Z",
+ "actualizado": "2026-12-22T19:01:33Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -319,18 +319,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "235114799",
-   "nombre": "BERGE ANNUPURI",
-   "bandera": "GB",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "ARROS",
-   "desde": "2026-12-19T17:21:00Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "563209700",
    "nombre": "MOUNT HOOD",
    "bandera": "SG",
@@ -424,18 +412,6 @@
    "calado": 10.0,
    "destino": "ARSLO",
    "desde": "2026-12-22T01:10:56Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "311001037",
-   "nombre": "STAR DIAMOND",
-   "bandera": "BS",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.1,
-   "destino": "AR SLO",
-   "desde": "2026-12-22T01:31:24Z",
    "desde_antes": false
   },
   {
@@ -533,9 +509,21 @@
    "destino": "",
    "desde": "2026-12-22T16:51:03Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "755125000",
+   "nombre": "DON ARMANDO H",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 43.0,
+   "fluvial": true,
+   "calado": 2.4,
+   "destino": "SL",
+   "desde": "2026-12-22T17:50:57Z",
+   "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 3,
  "rio": {
   "fecha": "2026-12-21",
   "altura": 4.87
