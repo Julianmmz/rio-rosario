@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T04:40:59Z",
+ "actualizado": "2026-12-22T04:50:56Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -160,6 +160,25 @@
    ]
   },
   {
+   "id": "ypf-fluvial-san-lorenzo",
+   "nombre": "YPF Fluvial",
+   "localidad": "San Lorenzo",
+   "buques": [
+    {
+     "mmsi": "563349600",
+     "nombre": "FYNBOS GALAXY",
+     "bandera": "SG",
+     "tipo": "tanquero",
+     "eslora": 147.0,
+     "fluvial": false,
+     "calado": 6.4,
+     "destino": "AR SLO",
+     "desde": "2026-12-20T17:40:52Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "a-c-a-san-lorenzo-san-lorenzo",
    "nombre": "A.C.A. San Lorenzo",
    "localidad": "San Lorenzo",
@@ -205,6 +224,25 @@
      "calado": 7.1,
      "destino": "SAN LORENZO",
      "desde": "2026-12-22T02:41:00Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
+   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
+   "localidad": "Puerto Arroyo Seco",
+   "buques": [
+    {
+     "mmsi": "219816000",
+     "nombre": "NORD COPENHAGEN",
+     "bandera": "DK",
+     "tipo": "carga",
+     "eslora": 179.0,
+     "fluvial": false,
+     "calado": 6.8,
+     "destino": "ARROS",
+     "desde": "2026-12-22T03:01:35Z",
      "desde_antes": false
     }
    ]
@@ -303,6 +341,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "311018000",
+   "nombre": "POLESIE",
+   "bandera": "BS",
+   "tipo": "carga",
+   "eslora": 190.0,
+   "fluvial": false,
+   "calado": 6.3,
+   "destino": "AR ROS",
+   "desde": "2026-12-21T05:01:33Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "255727000",
    "nombre": "NANJING CONFIDENCE",
    "bandera": "PT",
@@ -375,6 +425,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "311001037",
+   "nombre": "STAR DIAMOND",
+   "bandera": "BS",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.1,
+   "destino": "AR SLO",
+   "desde": "2026-12-22T01:31:24Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "352002066",
    "nombre": "CHIEF SEATTLE",
    "bandera": "PA",
@@ -411,7 +473,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-21",
   "altura": 4.87
