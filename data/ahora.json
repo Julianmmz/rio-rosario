@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T03:40:10Z",
+ "actualizado": "2026-12-22T03:41:00Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -224,25 +224,6 @@
      "calado": 7.1,
      "destino": "SAN LORENZO",
      "desde": "2026-12-22T02:41:00Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cargill-argentina-alvear",
-   "nombre": "Cargill Argentina",
-   "localidad": "Alvear",
-   "buques": [
-    {
-     "mmsi": "538009532",
-     "nombre": "OCTONAUT",
-     "bandera": "MH",
-     "tipo": "tanquero",
-     "eslora": 145.0,
-     "fluvial": false,
-     "calado": 5.7,
-     "destino": "ROSARIO",
-     "desde": "2026-12-22T02:31:21Z",
      "desde_antes": false
     }
    ]
@@ -497,9 +478,21 @@
    "destino": "",
    "desde": "2026-12-22T02:51:04Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "636018214",
+   "nombre": "VILLA DESTE",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 9.0,
+   "destino": "SAN LORENZO  AR",
+   "desde": "2026-12-22T03:10:58Z",
+   "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-21",
   "altura": 4.87
