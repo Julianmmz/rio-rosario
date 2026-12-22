@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T23:31:24Z",
+ "actualizado": "2026-12-22T23:41:00Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -143,25 +143,6 @@
      "calado": 6.5,
      "destino": "SAN MARTIN",
      "desde": "2026-12-22T17:50:57Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cofco-international-argentina-s-a-puerto-general-san-martin",
-   "nombre": "Cofco International Argentina S.A.",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "701001024",
-     "nombre": "ALBERTO CACHIARELLI",
-     "bandera": "AR",
-     "tipo": "carga",
-     "eslora": null,
-     "fluvial": true,
-     "calado": null,
-     "destino": "",
-     "desde": "2026-12-22T17:11:01Z",
      "desde_antes": false
     }
    ]
@@ -542,7 +523,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-22",
   "altura": 4.89
