@@ -89,7 +89,7 @@ mmsi,imo,nombre,bandera,tipo_ais,eslora,fluvial,llegada,llegada_vista,salida,sal
 701006242,,JILGUERO 1,AR,79,60,si,2026-12-16T10:10:53Z,si,,no,espera,,,,2.6,2.6,SAN NICOLASS
 701006901,,DON PANCHO GIRALDEZ,AR,70,30,si,2026-12-16T10:20:53Z,si,2026-12-17T11:50:56Z,no,carga,cargill-argentina-alvear,24.0,1.0,,,
 538009031,9575436,ALEXANDROS III,MH,70,180,no,2026-12-16T10:31:20Z,si,2026-12-17T02:21:18Z,si,carga,dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco,0.0,13.5,6.1,6.1,AR ROS
-636023029,9727417,RED AZALEA,LR,70,199,no,2026-12-16T11:20:55Z,si,,no,carga,zona-franca-santafesina-villa-constitucion,0.0,139.2,8.2,8.2,AR VCN
+636023029,9727417,RED AZALEA,LR,70,199,no,2026-12-16T11:20:55Z,si,,no,carga,zona-franca-santafesina-villa-constitucion,0.0,139.3,8.2,8.2,AR VCN
 701007072,2471,BASTIANIN,AR,70,41,no,2026-12-16T13:10:52Z,si,,no,espera,,,,2.4,2.4,
 701001264,,TRIUNFOS,AR,70,27,si,2026-12-16T14:01:34Z,si,2026-12-16T22:10:52Z,no,espera,,,,,,
 755003695,7801881,ISABELLE I,PY,,120,no,2026-12-16T16:10:54Z,si,2026-12-17T03:20:55Z,si,transito,,,,2.6,2.6,MONTEVIDEO
@@ -102,12 +102,12 @@ mmsi,imo,nombre,bandera,tipo_ais,eslora,fluvial,llegada,llegada_vista,salida,sal
 255915644,9673630,NORDCHEETAH,PT,71,170,no,2026-12-17T08:31:14Z,si,2026-12-19T13:40:59Z,si,espera,,,,7.9,8.8,BRSSZ
 636020148,9897573,ADMIRAL REIWA,LR,70,229,no,2026-12-17T09:31:15Z,si,2026-12-19T22:40:53Z,si,carga,renova-oliveros,27.8,21.7,7,7,AR SLO
 755149000,9411862,INNOVADOR,PY,73,139,no,2026-12-17T10:40:52Z,si,2026-12-17T18:11:12Z,si,transito,,,,3.7,3.7,BUENOS AIRES
-755000020,,AGUARA,PY,89,331,si,2026-12-17T11:10:51Z,si,,no,carga,cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin,62.0,5.3,9.2,9.2,ASUNCION
+755000020,,AGUARA,PY,89,331,si,2026-12-17T11:10:51Z,si,2026-12-22T03:10:58Z,si,carga,cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin,62.0,5.3,9.2,9.2,ASUNCION
 755003696,7801855,MADELEINE I,PY,70,120,no,2026-12-17T14:31:16Z,si,2026-12-17T21:31:13Z,si,transito,,,,2.8,2.8,ASUNCION
 755707081,,IB ENCARNACION,PY,79,399,si,2026-12-17T15:10:55Z,si,2026-12-18T03:40:55Z,si,transito,,,,2.9,2.9,NUEVA PALMIRA
 701006915,,EL LIBERTADOR,AR,70,47,si,2026-12-17T17:20:51Z,si,2026-12-17T17:40:52Z,si,transito,,,,6,6,KM 352
 701153000,9436410,PAULINO C,AR,80,144,no,2026-12-17T17:31:15Z,si,2026-12-21T02:21:01Z,si,carga,terminal-chacabuco-ypf-argentina-puerto-general-san-martin,0.0,70.5,8.2,5.2,RADA LA PLATA
-538004750,9658903,FEDERAL TYNE,MH,70,190,no,2026-12-17T19:59:46Z,si,,no,carga,bunge-argentina-s-a-terminal-muelle-pampa-puerto-general-san-martin,38.8,64.2,6.7,6.3,AR SLO
+538004750,9658903,FEDERAL TYNE,MH,70,190,no,2026-12-17T19:59:46Z,si,,no,carga,bunge-argentina-s-a-terminal-muelle-pampa-puerto-general-san-martin,38.8,64.3,6.7,6.3,AR SLO
 538008274,9839791,CAPTAIN HADDOCK,MH,79,199,no,2026-12-17T21:31:13Z,si,2026-12-19T23:21:09Z,si,espera,,,,7.6,10.2,ZONZ CUMON
 314542000,9299460,LADY SACHA,BB,70,183,no,2026-12-18T00:20:51Z,si,2026-12-20T02:01:48Z,si,carga,aceitera-vicentin-fray-luis-beltran,6.0,31.2,6,10,RECALDA
 314690000,9316921,KARAMEL,BB,70,176,no,2026-12-18T01:41:18Z,si,2026-12-21T12:20:58Z,si,carga,terminal-6-s-a-timbues,38.2,31.8,6,10.5,AR SLO
@@ -142,25 +142,25 @@ mmsi,imo,nombre,bandera,tipo_ais,eslora,fluvial,llegada,llegada_vista,salida,sal
 372612000,9553141,APOGEE ENDEAVOUR,PA,70,169,no,2026-12-19T13:10:57Z,si,,no,carga,dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco,26.8,31.0,5.6,9.5,BR RIG
 636018214,9835941,VILLA DESTE,LR,70,229,no,2026-12-19T14:01:31Z,si,,no,espera,,,,7,9,SAN LORENZO  AR
 235114799,9713193,BERGE ANNUPURI,GB,70,180,no,2026-12-19T14:31:27Z,si,,no,espera,,,,6.5,6.5,ARROS
-431254000,9363118,CRYSTAL PIONEER,JP,70,210,no,2026-12-19T15:50:57Z,si,,no,carga,cofco-international-argentina-s-a-timbues,25.2,33.0,6.9,6.9,ARSLO
-255915589,9955428,BOCHEM HOUSTON,PT,80,159,no,2026-12-19T16:21:10Z,si,,no,carga,minera-alumbrera-ltda-timbues|renova-oliveros,6.3,38.5,7.2,7.1,AR SLO
+431254000,9363118,CRYSTAL PIONEER,JP,70,210,no,2026-12-19T15:50:57Z,si,,no,carga,cofco-international-argentina-s-a-timbues,25.2,33.1,6.9,6.9,ARSLO
+255915589,9955428,BOCHEM HOUSTON,PT,80,159,no,2026-12-19T16:21:10Z,si,,no,carga,minera-alumbrera-ltda-timbues|renova-oliveros,6.3,38.7,7.2,7.1,AR SLO
 755001631,9034078,DON LUCHO,PY,85,109,no,2026-12-19T19:41:07Z,si,2026-12-20T01:20:55Z,si,transito,,,,1.9,1.9,PUERTO CAMPANA
 636017034,9762895,INDEPENDENT,LR,79,180,no,2026-12-19T20:50:55Z,si,2026-12-22T02:11:02Z,si,carga,cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin,7.0,35.7,7.4,10.2,PESVY
-477140600,9922251,EASTERN JUNIPER,HK,70,199,no,2026-12-19T21:10:53Z,si,,no,carga,punta-alvear-cargill-argentina-s-a-pueblo-esther,4.2,52.0,6.7,6.7,ARROS
+477140600,9922251,EASTERN JUNIPER,HK,70,199,no,2026-12-19T21:10:53Z,si,,no,carga,punta-alvear-cargill-argentina-s-a-pueblo-esther,4.2,52.2,6.7,6.7,ARROS
 636018663,9780536,TIVOLI PARK,LR,89,145,no,2026-12-20T00:40:57Z,si,,no,carga,cargill-argentina-alvear|cofco-international-argentina-s-a-timbues,9.0,37.5,6.7,10,PECLL
-212432000,9370185,BLUE BOSPORUS,CY,70,225,no,2026-12-20T03:51:09Z,si,,no,carga,renova-oliveros,13.0,32.7,7.6,7.1,AR SLO
+212432000,9370185,BLUE BOSPORUS,CY,70,225,no,2026-12-20T03:51:09Z,si,,no,carga,renova-oliveros,13.0,32.8,7.6,7.1,AR SLO
 311018000,9488097,POLESIE,BS,70,190,no,2026-12-20T05:31:17Z,si,,no,espera,,,,6.3,6.3,AR ROS
-538012500,9682760,STAITHES,MH,70,180,no,2026-12-20T08:11:00Z,si,,no,carga,terminal-6-s-a-timbues,16.5,25.5,6.4,6.2,ARLSO
+538012500,9682760,STAITHES,MH,70,180,no,2026-12-20T08:11:00Z,si,,no,carga,terminal-6-s-a-timbues,16.5,25.7,6.4,6.2,ARLSO
 755002724,,SANTA MARIA,PY,89,286,si,2026-12-20T10:20:58Z,si,2026-12-21T08:01:32Z,si,transito,,,,2.9,2.9,SAN ANTONIO - PY
 563349600,9914292,FYNBOS GALAXY,SG,80,147,no,2026-12-20T12:20:58Z,si,,no,carga,ypf-fluvial-san-lorenzo,0.0,37.7,6.4,6.4,AR SLO
-538007659,9577886,DISCOVERER,MH,70,180,no,2026-12-20T14:01:31Z,si,,no,carga,a-c-a-san-lorenzo-san-lorenzo,29.2,7.7,7.6,7.7,ARSLO
-636013349,9376361,OKINAWA,LR,70,225,no,2026-12-20T14:01:31Z,si,,no,carga,molinos-agro-fray-luis-beltran,30.9,6.3,7.1,7.1,SAN LORENZO
+538007659,9577886,DISCOVERER,MH,70,180,no,2026-12-20T14:01:31Z,si,,no,carga,a-c-a-san-lorenzo-san-lorenzo,29.2,7.8,7.6,7.7,ARSLO
+636013349,9376361,OKINAWA,LR,70,225,no,2026-12-20T14:01:31Z,si,,no,carga,molinos-agro-fray-luis-beltran,30.9,6.5,7.1,7.1,SAN LORENZO
 701006876,,RIO BARADERO,AR,70,21,si,2026-12-20T17:20:55Z,si,2026-12-20T20:50:57Z,no,espera,,,,,,
-563169600,9856115,CRYSTAL,SG,70,210,no,2026-12-20T17:40:52Z,si,,no,carga,louis-dreyfus-commodities-oliveros,5.5,26.0,8.4,8.4,ARSLO
+563169600,9856115,CRYSTAL,SG,70,210,no,2026-12-20T17:40:52Z,si,,no,carga,louis-dreyfus-commodities-oliveros,5.5,26.2,8.4,8.4,ARSLO
 701006760,9813319,ALBERTO V,AR,80,114,no,2026-12-20T21:10:55Z,si,2026-12-21T02:41:04Z,si,transito,,,,2.8,2.8,DOCK SUD
 538011258,9650755,CHRISEA,MH,70,225,no,2026-12-20T21:57:52Z,si,,no,espera,,,,10.2,10.2,AR AVC
-701001057,8348006,VALENTINA H,AR,80,217,no,2026-12-21T01:51:01Z,si,,no,carga,terminal-chacabuco-ypf-argentina-puerto-general-san-martin,12.2,16.7,3.5,3.5,SAN LORENZO
-219816000,9979486,NORD COPENHAGEN,DK,70,179,no,2026-12-21T02:41:04Z,si,,no,carga,dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco,20.9,6.0,6.8,6.8,ARROS
+701001057,8348006,VALENTINA H,AR,80,217,no,2026-12-21T01:51:01Z,si,,no,carga,terminal-chacabuco-ypf-argentina-puerto-general-san-martin,12.2,16.8,3.5,3.5,SAN LORENZO
+219816000,9979486,NORD COPENHAGEN,DK,70,179,no,2026-12-21T02:41:04Z,si,,no,carga,dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco,20.9,6.2,6.8,6.8,ARROS
 755054000,9314662,ANABISETIA S,PY,79,187,no,2026-12-21T05:01:33Z,si,2026-12-21T22:31:14Z,si,transito,,,,3.5,3.5,CAACUPEMI ASUNCION
 755175000,,DON TOYO,PY,70,119,si,2026-12-21T07:51:00Z,si,,no,espera,,,,,,DOCK_SUD_ARG
 755125000,,DON ARMANDO H,PY,79,43,si,2026-12-21T08:50:56Z,si,,no,espera,,,,2.4,2.4,SL
@@ -169,8 +169,8 @@ mmsi,imo,nombre,bandera,tipo_ais,eslora,fluvial,llegada,llegada_vista,salida,sal
 755075000,,IMPALA CAMPANA.,PY,89,296,si,2026-12-21T10:01:35Z,si,2026-12-21T17:11:13Z,si,transito,,,,2.8,2.8,SAN PEDRO KM 238
 538011512,1043619,DUBAI NATURE,MH,71,199,no,2026-12-21T10:20:55Z,si,,no,espera,,,,7.1,7.1,AR SLO
 255727000,9769697,NANJING CONFIDENCE,PT,70,180,no,2026-12-21T11:01:38Z,si,,no,espera,,,,6.3,6.3,AR VCN
-249191000,1050155,TOINY,MT,70,229,no,2026-12-21T11:50:57Z,si,,no,carga,molinos-agro-fray-luis-beltran,5.5,10.1,6.9,6.9,RECALADA PILOT
-352001914,9493224,ST. OLGA,PA,79,169,no,2026-12-21T12:31:17Z,si,,no,carga,cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin,5.3,8.5,5.6,5.6,AR SLO
+249191000,1050155,TOINY,MT,70,229,no,2026-12-21T11:50:57Z,si,,no,carga,molinos-agro-fray-luis-beltran,5.5,10.2,6.9,6.9,RECALADA PILOT
+352001914,9493224,ST. OLGA,PA,79,169,no,2026-12-21T12:31:17Z,si,,no,carga,cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin,5.3,8.7,5.6,5.6,AR SLO
 563348300,9379985,GINGA PANTHER,SG,89,161,no,2026-12-21T14:20:58Z,si,,no,espera,,,,6.5,6.7,SAN LORENZO
 755004318,,NAUTIC TWIN,PY,,120,si,2026-12-21T15:01:32Z,si,2026-12-21T20:31:34Z,si,transito,,,,2.8,2.8,ASUNCION
 701006949,,LULYCA S.,AR,70,25,si,2026-12-21T17:11:13Z,si,2026-12-21T17:40:58Z,si,transito,,,,,,
@@ -181,3 +181,4 @@ mmsi,imo,nombre,bandera,tipo_ais,eslora,fluvial,llegada,llegada_vista,salida,sal
 538009532,9340477,OCTONAUT,MH,80,145,no,2026-12-21T23:21:02Z,si,,no,carga,cargill-argentina-alvear,0.0,1.1,5.7,5.7,ROSARIO
 219382000,9786217,MAERSK CYPRUS,DK,80,183,no,2026-12-22T00:41:02Z,si,,no,espera,,,,7.3,7.3,ARSLO
 311002071,9230141,SENTOSA 66,BS,79,225,no,2026-12-22T08:31:19Z,si,,no,transito,,,,6.4,6.4,AR SLO
+538008100,9494096,DIAMANTI,MH,70,229,no,2026-12-22T09:11:08Z,si,,no,transito,,,,6.8,6.8,RECALADA
