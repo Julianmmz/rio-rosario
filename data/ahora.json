@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T01:01:34Z",
+ "actualizado": "2026-12-22T01:10:56Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -190,7 +190,7 @@
      "tipo": "carga",
      "eslora": 190.0,
      "fluvial": false,
-     "calado": 10.8,
+     "calado": 10.7,
      "destino": "AR SLO",
      "desde": "2026-12-20T07:20:57Z",
      "desde_antes": false
@@ -353,18 +353,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "538007659",
-   "nombre": "DISCOVERER",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 7.7,
-   "destino": "ARSLO",
-   "desde": "2026-12-20T19:50:56Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538011258",
    "nombre": "CHRISEA",
    "bandera": "MH",
@@ -485,7 +473,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 12,
+ "navegando": 15,
  "rio": {
   "fecha": "2026-12-21",
   "altura": 4.87
