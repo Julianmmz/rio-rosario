@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T22:11:06Z",
+ "actualizado": "2026-12-22T22:21:04Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -143,25 +143,6 @@
      "calado": 6.5,
      "destino": "SAN MARTIN",
      "desde": "2026-12-22T17:50:57Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cofco-international-argentina-s-a-puerto-general-san-martin",
-   "nombre": "Cofco International Argentina S.A.",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "701001024",
-     "nombre": "ALBERTO CACHIARELLI",
-     "bandera": "AR",
-     "tipo": "carga",
-     "eslora": null,
-     "fluvial": true,
-     "calado": null,
-     "destino": "",
-     "desde": "2026-12-22T17:11:01Z",
      "desde_antes": false
     }
    ]
@@ -434,18 +415,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "311001037",
-   "nombre": "STAR DIAMOND",
-   "bandera": "BS",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.1,
-   "destino": "AR SLO",
-   "desde": "2026-12-22T01:31:24Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "352002066",
    "nombre": "CHIEF SEATTLE",
    "bandera": "PA",
@@ -515,6 +484,18 @@
    "calado": 3.2,
    "destino": "SAN ANTONIO",
    "desde": "2026-12-22T20:31:27Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "563349600",
+   "nombre": "FYNBOS GALAXY",
+   "bandera": "SG",
+   "tipo": "tanquero",
+   "eslora": 147.0,
+   "fluvial": false,
+   "calado": 8.0,
+   "destino": "AR SLO",
+   "desde": "2026-12-22T21:51:00Z",
    "desde_antes": false
   }
  ],
