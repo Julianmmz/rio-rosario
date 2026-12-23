@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T01:31:20Z",
+ "actualizado": "2026-12-23T01:40:59Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -186,6 +186,25 @@
    ]
   },
   {
+   "id": "ypf-fluvial-san-lorenzo",
+   "nombre": "YPF Fluvial",
+   "localidad": "San Lorenzo",
+   "buques": [
+    {
+     "mmsi": "755125000",
+     "nombre": "DON ARMANDO H",
+     "bandera": "PY",
+     "tipo": "carga",
+     "eslora": 43.0,
+     "fluvial": true,
+     "calado": 2.4,
+     "destino": "SL",
+     "desde": "2026-12-22T21:41:01Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "a-c-a-san-lorenzo-san-lorenzo",
    "nombre": "A.C.A. San Lorenzo",
    "localidad": "San Lorenzo",
@@ -238,25 +257,6 @@
      "calado": 7.1,
      "destino": "SAN LORENZO",
      "desde": "2026-12-22T02:41:00Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
-   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
-   "localidad": "Puerto Arroyo Seco",
-   "buques": [
-    {
-     "mmsi": "219816000",
-     "nombre": "NORD COPENHAGEN",
-     "bandera": "DK",
-     "tipo": "carga",
-     "eslora": 179.0,
-     "fluvial": false,
-     "calado": 6.8,
-     "destino": "ARBHI",
-     "desde": "2026-12-22T03:01:35Z",
      "desde_antes": false
     }
    ]
