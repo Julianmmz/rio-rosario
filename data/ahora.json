@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T20:21:05Z",
+ "actualizado": "2026-12-23T20:31:20Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -465,6 +465,18 @@
    "calado": 6.8,
    "destino": "ARSLO",
    "desde": "2026-12-23T11:41:10Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "352246000",
+   "nombre": "NEW ENDEAVOR",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 6.3,
+   "destino": "RECALADA PS",
+   "desde": "2026-12-23T12:41:01Z",
    "desde_antes": false
   },
   {
