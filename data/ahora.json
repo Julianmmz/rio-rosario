@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T03:31:21Z",
+ "actualizado": "2026-12-23T03:41:05Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -415,18 +415,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "311001037",
-   "nombre": "STAR DIAMOND",
-   "bandera": "BS",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.1,
-   "destino": "AR SLO",
-   "desde": "2026-12-22T01:31:24Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "352002066",
    "nombre": "CHIEF SEATTLE",
    "bandera": "PA",
@@ -544,18 +532,6 @@
    "calado": 7.4,
    "destino": "AR.ROS",
    "desde": "2026-12-23T02:41:04Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701007072",
-   "nombre": "BASTIANIN",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 41.0,
-   "fluvial": false,
-   "calado": 2.4,
-   "destino": "",
-   "desde": "2026-12-23T02:51:02Z",
    "desde_antes": false
   }
  ],
