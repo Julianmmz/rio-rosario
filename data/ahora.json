@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T12:51:04Z",
+ "actualizado": "2026-12-23T13:01:45Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -217,6 +217,25 @@
    ]
   },
   {
+   "id": "ypf-fluvial-san-lorenzo",
+   "nombre": "YPF Fluvial",
+   "localidad": "San Lorenzo",
+   "buques": [
+    {
+     "mmsi": "755125000",
+     "nombre": "DON ARMANDO H",
+     "bandera": "PY",
+     "tipo": "carga",
+     "eslora": 43.0,
+     "fluvial": true,
+     "calado": 2.4,
+     "destino": "SL",
+     "desde": "2026-12-23T10:11:05Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "a-c-a-san-lorenzo-san-lorenzo",
    "nombre": "A.C.A. San Lorenzo",
    "localidad": "San Lorenzo",
@@ -379,6 +398,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "fluvial": true,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-21T21:40:56Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636021197",
    "nombre": "SYMI",
    "bandera": "LR",
@@ -388,6 +419,18 @@
    "calado": 10.0,
    "destino": "ARSLO",
    "desde": "2026-12-22T01:10:56Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "311001037",
+   "nombre": "STAR DIAMOND",
+   "bandera": "BS",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.1,
+   "destino": "AR SLO",
+   "desde": "2026-12-22T01:31:24Z",
    "desde_antes": false
   },
   {
@@ -451,18 +494,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "538005964",
-   "nombre": "MERCHIA",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 200.0,
-   "fluvial": false,
-   "calado": 7.4,
-   "destino": "AR.ROS",
-   "desde": "2026-12-23T02:41:04Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636023029",
    "nombre": "RED AZALEA",
    "bandera": "LR",
@@ -499,7 +530,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-22",
   "altura": 4.89
