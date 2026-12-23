@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T06:41:06Z",
+ "actualizado": "2026-12-23T06:51:03Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -205,25 +205,6 @@
    ]
   },
   {
-   "id": "ypf-fluvial-san-lorenzo",
-   "nombre": "YPF Fluvial",
-   "localidad": "San Lorenzo",
-   "buques": [
-    {
-     "mmsi": "755125000",
-     "nombre": "DON ARMANDO H",
-     "bandera": "PY",
-     "tipo": "carga",
-     "eslora": 43.0,
-     "fluvial": true,
-     "calado": 2.4,
-     "destino": "SL",
-     "desde": "2026-12-23T06:11:02Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "a-c-a-san-lorenzo-san-lorenzo",
    "nombre": "A.C.A. San Lorenzo",
    "localidad": "San Lorenzo",
@@ -279,9 +260,59 @@
      "desde_antes": false
     }
    ]
+  },
+  {
+   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
+   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
+   "localidad": "Puerto Arroyo Seco",
+   "buques": [
+    {
+     "mmsi": "219816000",
+     "nombre": "NORD COPENHAGEN",
+     "bandera": "DK",
+     "tipo": "carga",
+     "eslora": 179.0,
+     "fluvial": false,
+     "calado": 6.8,
+     "destino": "ARBHI",
+     "desde": "2026-12-22T03:01:35Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "zona-franca-santafesina-villa-constitucion",
+   "nombre": "Zona Franca Santafesina",
+   "localidad": "Villa Constitución",
+   "buques": [
+    {
+     "mmsi": "255727000",
+     "nombre": "NANJING CONFIDENCE",
+     "bandera": "PT",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.3,
+     "destino": "AR VCN",
+     "desde": "2026-12-23T01:11:02Z",
+     "desde_antes": false
+    }
+   ]
   }
  ],
  "fondeados": [
+  {
+   "mmsi": "755056000",
+   "nombre": "RE KYRIOS",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 397.0,
+   "fluvial": true,
+   "calado": 2.9,
+   "destino": "ASUNCION",
+   "desde": "2026-12-14T03:40:55Z",
+   "desde_antes": false
+  },
   {
    "mmsi": "636024349",
    "nombre": "ZY YULONG",
@@ -403,6 +434,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "311001037",
+   "nombre": "STAR DIAMOND",
+   "bandera": "BS",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.1,
+   "destino": "AR SLO",
+   "desde": "2026-12-22T01:31:24Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "352002066",
    "nombre": "CHIEF SEATTLE",
    "bandera": "PA",
@@ -520,6 +563,18 @@
    "calado": 6.8,
    "destino": "AR_SLO",
    "desde": "2026-12-23T04:01:37Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701006242",
+   "nombre": "JILGUERO 1",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 60.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "SAN NICOLASS",
+   "desde": "2026-12-23T05:01:39Z",
    "desde_antes": false
   },
   {
