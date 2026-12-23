@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T02:01:43Z",
+ "actualizado": "2026-12-23T02:11:03Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -326,6 +326,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "235114799",
+   "nombre": "BERGE ANNUPURI",
+   "bandera": "GB",
+   "tipo": "carga",
+   "eslora": 180.0,
+   "fluvial": false,
+   "calado": 6.5,
+   "destino": "ARROS",
+   "desde": "2026-12-19T17:21:00Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "563209700",
    "nombre": "MOUNT HOOD",
    "bandera": "SG",
@@ -347,6 +359,18 @@
    "calado": 10.2,
    "destino": "AR AVC",
    "desde": "2026-12-20T23:01:50Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "311018000",
+   "nombre": "POLESIE",
+   "bandera": "BS",
+   "tipo": "carga",
+   "eslora": 190.0,
+   "fluvial": false,
+   "calado": 6.3,
+   "destino": "AR ROS",
+   "desde": "2026-12-21T05:01:33Z",
    "desde_antes": false
   },
   {
@@ -491,6 +515,18 @@
    "calado": 8.0,
    "destino": "AR SLO",
    "desde": "2026-12-22T21:51:00Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "636025361",
+   "nombre": "MSC RUTH F",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 159.0,
+   "fluvial": false,
+   "calado": 7.2,
+   "destino": "ARROS",
+   "desde": "2026-12-22T22:41:01Z",
    "desde_antes": false
   },
   {
