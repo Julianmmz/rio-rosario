@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T08:11:03Z",
+ "actualizado": "2026-12-23T08:21:10Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -496,6 +496,18 @@
    "calado": 3.5,
    "destino": "SAN LORENZO",
    "desde": "2026-12-23T00:31:22Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "538005964",
+   "nombre": "MERCHIA",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 200.0,
+   "fluvial": false,
+   "calado": 7.4,
+   "destino": "AR.ROS",
+   "desde": "2026-12-23T02:41:04Z",
    "desde_antes": false
   },
   {
