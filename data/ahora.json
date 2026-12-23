@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T14:01:38Z",
+ "actualizado": "2026-12-23T14:11:05Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -391,18 +391,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "311001037",
-   "nombre": "STAR DIAMOND",
-   "bandera": "BS",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.1,
-   "destino": "AR SLO",
-   "desde": "2026-12-22T01:31:24Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636018214",
    "nombre": "VILLA DESTE",
    "bandera": "LR",
@@ -511,15 +499,15 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701007072",
-   "nombre": "BASTIANIN",
-   "bandera": "AR",
+   "mmsi": "352246000",
+   "nombre": "NEW ENDEAVOR",
+   "bandera": "PA",
    "tipo": "carga",
-   "eslora": 41.0,
+   "eslora": 229.0,
    "fluvial": false,
-   "calado": 2.4,
-   "destino": "",
-   "desde": "2026-12-23T13:21:17Z",
+   "calado": 6.3,
+   "destino": "RECALADA PS",
+   "desde": "2026-12-23T12:41:01Z",
    "desde_antes": false
   },
   {
@@ -535,7 +523,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-22",
   "altura": 4.89
