@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T16:41:18Z",
+ "actualizado": "2026-12-23T16:51:02Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -497,21 +497,9 @@
    "destino": "ARSLO",
    "desde": "2026-12-23T15:21:00Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "701007072",
-   "nombre": "BASTIANIN",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 41.0,
-   "fluvial": false,
-   "calado": 2.4,
-   "destino": "",
-   "desde": "2026-12-23T16:11:04Z",
-   "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-22",
   "altura": 4.89
