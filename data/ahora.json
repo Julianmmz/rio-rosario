@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T06:01:37Z",
+ "actualizado": "2026-12-23T06:11:02Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -281,6 +281,25 @@
    ]
   },
   {
+   "id": "muelle-sin-identificar-puerto-arroyo-seco",
+   "nombre": "Muelle sin identificar",
+   "localidad": "Puerto Arroyo Seco",
+   "buques": [
+    {
+     "mmsi": "701124000",
+     "nombre": "JULIO A",
+     "bandera": "AR",
+     "tipo": "tanquero",
+     "eslora": 120.0,
+     "fluvial": false,
+     "calado": 8.3,
+     "destino": "ARROYO SECO",
+     "desde": "2026-12-23T05:40:57Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "zona-franca-santafesina-villa-constitucion",
    "nombre": "Zona Franca Santafesina",
    "localidad": "Villa Constitución",
@@ -465,7 +484,7 @@
    "eslora": 225.0,
    "fluvial": false,
    "calado": 6.4,
-   "destino": "AR SLO",
+   "destino": "AR SLO..",
    "desde": "2026-12-22T14:01:42Z",
    "desde_antes": false
   },
@@ -503,6 +522,18 @@
    "calado": 8.0,
    "destino": "AR SLO",
    "desde": "2026-12-22T21:51:00Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "636025361",
+   "nombre": "MSC RUTH F",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 159.0,
+   "fluvial": false,
+   "calado": 7.2,
+   "destino": "ARROS",
+   "desde": "2026-12-22T22:41:01Z",
    "desde_antes": false
   },
   {
@@ -578,7 +609,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-22",
   "altura": 4.89
