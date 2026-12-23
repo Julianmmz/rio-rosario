@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T07:21:03Z",
+ "actualizado": "2026-12-23T07:31:26Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -260,25 +260,6 @@
      "desde_antes": false
     }
    ]
-  },
-  {
-   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
-   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
-   "localidad": "Puerto Arroyo Seco",
-   "buques": [
-    {
-     "mmsi": "219816000",
-     "nombre": "NORD COPENHAGEN",
-     "bandera": "DK",
-     "tipo": "carga",
-     "eslora": 179.0,
-     "fluvial": false,
-     "calado": 6.8,
-     "destino": "ARBHI",
-     "desde": "2026-12-22T03:01:35Z",
-     "desde_antes": false
-    }
-   ]
   }
  ],
  "fondeados": [
@@ -292,6 +273,18 @@
    "calado": 7.0,
    "destino": "GHTKD>ARSLO",
    "desde": "2026-12-14T16:50:53Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "755042000",
+   "nombre": "RE ASUNCION",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 106.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "TRES FRONTERAS",
+   "desde": "2026-12-19T02:13:38Z",
    "desde_antes": false
   },
   {
@@ -343,18 +336,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "311018000",
-   "nombre": "POLESIE",
-   "bandera": "BS",
-   "tipo": "carga",
-   "eslora": 190.0,
-   "fluvial": false,
-   "calado": 6.3,
-   "destino": "AR ROS",
-   "desde": "2026-12-21T05:01:33Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538008584",
    "nombre": "ND MARITSA",
    "bandera": "MH",
@@ -400,6 +381,18 @@
    "calado": 10.0,
    "destino": "ARSLO",
    "desde": "2026-12-22T01:10:56Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "311001037",
+   "nombre": "STAR DIAMOND",
+   "bandera": "BS",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.1,
+   "destino": "AR SLO",
+   "desde": "2026-12-22T01:31:24Z",
    "desde_antes": false
   },
   {
@@ -508,30 +501,6 @@
    "calado": 7.4,
    "destino": "AR.ROS",
    "desde": "2026-12-23T02:41:04Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "353321000",
-   "nombre": "GHALA",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 183.0,
-   "fluvial": false,
-   "calado": 6.8,
-   "destino": "AR_SLO",
-   "desde": "2026-12-23T04:01:37Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 60.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-23T05:01:39Z",
    "desde_antes": false
   },
   {
