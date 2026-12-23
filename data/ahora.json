@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T09:01:35Z",
+ "actualizado": "2026-12-23T09:09:13Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -272,25 +272,6 @@
      "desde_antes": false
     }
    ]
-  },
-  {
-   "id": "zona-franca-santafesina-villa-constitucion",
-   "nombre": "Zona Franca Santafesina",
-   "localidad": "Villa Constitución",
-   "buques": [
-    {
-     "mmsi": "255727000",
-     "nombre": "NANJING CONFIDENCE",
-     "bandera": "PT",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.3,
-     "destino": "AR VCN",
-     "desde": "2026-12-23T01:11:02Z",
-     "desde_antes": false
-    }
-   ]
   }
  ],
  "fondeados": [
@@ -316,18 +297,6 @@
    "calado": 6.1,
    "destino": "AR SLO",
    "desde": "2026-12-19T04:40:55Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "235114799",
-   "nombre": "BERGE ANNUPURI",
-   "bandera": "GB",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "ARROS",
-   "desde": "2026-12-19T17:21:00Z",
    "desde_antes": false
   },
   {
@@ -484,30 +453,6 @@
    "calado": 3.5,
    "destino": "SAN LORENZO",
    "desde": "2026-12-23T00:31:22Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "353321000",
-   "nombre": "GHALA",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 183.0,
-   "fluvial": false,
-   "calado": 6.8,
-   "destino": "AR_SLO",
-   "desde": "2026-12-23T04:01:37Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 60.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-23T05:01:39Z",
    "desde_antes": false
   },
   {
