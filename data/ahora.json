@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T07:11:09Z",
+ "actualizado": "2026-12-23T07:21:03Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -400,18 +400,6 @@
    "calado": 10.0,
    "destino": "ARSLO",
    "desde": "2026-12-22T01:10:56Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "311001037",
-   "nombre": "STAR DIAMOND",
-   "bandera": "BS",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.1,
-   "destino": "AR SLO",
-   "desde": "2026-12-22T01:31:24Z",
    "desde_antes": false
   },
   {
