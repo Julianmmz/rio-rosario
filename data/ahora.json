@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T19:51:05Z",
+ "actualizado": "2026-12-23T20:01:38Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -420,6 +420,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "538005964",
+   "nombre": "MERCHIA",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 200.0,
+   "fluvial": false,
+   "calado": 7.4,
+   "destino": "AR.ROS",
+   "desde": "2026-12-23T02:41:04Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636023029",
    "nombre": "RED AZALEA",
    "bandera": "LR",
@@ -468,18 +480,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006297",
-   "nombre": "ANTONIO MARIA FERRO",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 45.0,
-   "fluvial": true,
-   "calado": 3.3,
-   "destino": "KM 376",
-   "desde": "2026-12-23T17:01:49Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "755024000",
    "nombre": "CAVALIER XII",
    "bandera": "PY",
@@ -492,9 +492,9 @@
    "desde_antes": false
   }
  ],
- "navegando": 3,
+ "navegando": 5,
  "rio": {
-  "fecha": "2026-12-22",
+  "fecha": "2026-12-23",
   "altura": 4.89
  }
 }
