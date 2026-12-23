@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T18:51:03Z",
+ "actualizado": "2026-12-23T19:01:34Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -181,6 +181,25 @@
      "calado": 3.5,
      "destino": "SAN LORENZO",
      "desde": "2026-12-21T16:20:55Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "axion-terminal-san-lorenzo-puerto-general-san-martin",
+   "nombre": "Axion Terminal San Lorenzo",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "538009801",
+     "nombre": "HELIOS",
+     "bandera": "MH",
+     "tipo": "tanquero",
+     "eslora": 145.0,
+     "fluvial": false,
+     "calado": 9.0,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-22T05:40:59Z",
      "desde_antes": false
     }
    ]
@@ -478,9 +497,21 @@
    "destino": "KM 376",
    "desde": "2026-12-23T17:01:49Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "fluvial": true,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-23T17:41:00Z",
+   "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-22",
   "altura": 4.89
