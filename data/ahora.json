@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T22:01:37Z",
+ "actualizado": "2026-12-23T22:11:02Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -86,25 +86,6 @@
      "calado": 6.2,
      "destino": "ARLSO",
      "desde": "2026-12-21T07:31:16Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin",
-   "nombre": "CARGILL Argentina S.A. - Terminal Quebracho",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "352001914",
-     "nombre": "ST. OLGA",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 169.0,
-     "fluvial": false,
-     "calado": 5.6,
-     "destino": "AR SLO",
-     "desde": "2026-12-22T00:31:18Z",
      "desde_antes": false
     }
    ]
