@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T21:40:59Z",
+ "actualizado": "2026-12-23T21:51:13Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -243,6 +243,25 @@
    ]
   },
   {
+   "id": "cargill-argentina-alvear",
+   "nombre": "Cargill Argentina",
+   "localidad": "Alvear",
+   "buques": [
+    {
+     "mmsi": "235114799",
+     "nombre": "BERGE ANNUPURI",
+     "bandera": "GB",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.5,
+     "destino": "ARROS",
+     "desde": "2026-12-23T21:11:06Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "zona-franca-santafesina-villa-constitucion",
    "nombre": "Zona Franca Santafesina",
    "localidad": "Villa Constitución",
@@ -444,18 +463,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006297",
-   "nombre": "ANTONIO MARIA FERRO",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 45.0,
-   "fluvial": true,
-   "calado": 3.3,
-   "destino": "KM 376",
-   "desde": "2026-12-23T17:01:49Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "755024000",
    "nombre": "CAVALIER XII",
    "bandera": "PY",
@@ -468,7 +475,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-23",
   "altura": 4.89
