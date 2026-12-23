@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T16:31:21Z",
+ "actualizado": "2026-12-23T16:41:18Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -379,6 +379,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "636018214",
+   "nombre": "VILLA DESTE",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 9.0,
+   "destino": "SAN LORENZO  AR",
+   "desde": "2026-12-22T03:10:58Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "311002071",
    "nombre": "SENTOSA 66",
    "bandera": "BS",
@@ -485,9 +497,21 @@
    "destino": "ARSLO",
    "desde": "2026-12-23T15:21:00Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
+   "destino": "",
+   "desde": "2026-12-23T16:11:04Z",
+   "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-22",
   "altura": 4.89
