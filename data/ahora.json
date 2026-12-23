@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T10:21:06Z",
+ "actualizado": "2026-12-23T10:31:26Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -272,25 +272,6 @@
      "desde_antes": false
     }
    ]
-  },
-  {
-   "id": "zona-franca-santafesina-villa-constitucion",
-   "nombre": "Zona Franca Santafesina",
-   "localidad": "Villa Constitución",
-   "buques": [
-    {
-     "mmsi": "255727000",
-     "nombre": "NANJING CONFIDENCE",
-     "bandera": "PT",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.3,
-     "destino": "AR VCN",
-     "desde": "2026-12-23T01:11:02Z",
-     "desde_antes": false
-    }
-   ]
   }
  ],
  "fondeados": [
@@ -316,18 +297,6 @@
    "calado": 6.1,
    "destino": "AR SLO",
    "desde": "2026-12-19T04:40:55Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "235114799",
-   "nombre": "BERGE ANNUPURI",
-   "bandera": "GB",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "ARROS",
-   "desde": "2026-12-19T17:21:00Z",
    "desde_antes": false
   },
   {
@@ -499,18 +468,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701007072",
-   "nombre": "BASTIANIN",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 41.0,
-   "fluvial": false,
-   "calado": 2.4,
-   "destino": "",
-   "desde": "2026-12-23T09:01:35Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "352006836",
    "nombre": "SANDPIPER",
    "bandera": "PA",
@@ -523,7 +480,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-22",
   "altura": 4.89
