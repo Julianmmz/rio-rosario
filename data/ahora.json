@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T09:31:31Z",
+ "actualizado": "2026-12-23T09:41:04Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -487,18 +487,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "353321000",
-   "nombre": "GHALA",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 183.0,
-   "fluvial": false,
-   "calado": 6.8,
-   "destino": "AR_SLO",
-   "desde": "2026-12-23T04:01:37Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636023029",
    "nombre": "RED AZALEA",
    "bandera": "LR",
@@ -509,9 +497,21 @@
    "destino": "AR SLO",
    "desde": "2026-12-23T06:11:02Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
+   "destino": "",
+   "desde": "2026-12-23T09:01:35Z",
+   "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-22",
   "altura": 4.89
