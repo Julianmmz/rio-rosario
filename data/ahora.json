@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T07:01:43Z",
+ "actualizado": "2026-12-23T07:11:09Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -153,18 +153,6 @@
    "localidad": "Puerto General San Martín",
    "buques": [
     {
-     "mmsi": "701001024",
-     "nombre": "ALBERTO CACHIARELLI",
-     "bandera": "AR",
-     "tipo": "carga",
-     "eslora": null,
-     "fluvial": true,
-     "calado": null,
-     "destino": "",
-     "desde": "2026-12-22T17:11:01Z",
-     "desde_antes": false
-    },
-    {
      "mmsi": "431254000",
      "nombre": "CRYSTAL PIONEER",
      "bandera": "JP",
@@ -291,40 +279,9 @@
      "desde_antes": false
     }
    ]
-  },
-  {
-   "id": "zona-franca-santafesina-villa-constitucion",
-   "nombre": "Zona Franca Santafesina",
-   "localidad": "Villa Constitución",
-   "buques": [
-    {
-     "mmsi": "255727000",
-     "nombre": "NANJING CONFIDENCE",
-     "bandera": "PT",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.3,
-     "destino": "AR VCN",
-     "desde": "2026-12-23T01:11:02Z",
-     "desde_antes": false
-    }
-   ]
   }
  ],
  "fondeados": [
-  {
-   "mmsi": "755056000",
-   "nombre": "RE KYRIOS",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 397.0,
-   "fluvial": true,
-   "calado": 2.9,
-   "destino": "ASUNCION",
-   "desde": "2026-12-14T03:40:55Z",
-   "desde_antes": false
-  },
   {
    "mmsi": "636024349",
    "nombre": "ZY YULONG",
@@ -335,18 +292,6 @@
    "calado": 7.0,
    "destino": "GHTKD>ARSLO",
    "desde": "2026-12-14T16:50:53Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "755042000",
-   "nombre": "RE ASUNCION",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 106.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "TRES FRONTERAS",
-   "desde": "2026-12-19T02:13:38Z",
    "desde_antes": false
   },
   {
@@ -614,7 +559,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 3,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-22",
   "altura": 4.89
