@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T04:31:24Z",
+ "actualizado": "2026-12-23T04:41:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -295,6 +295,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755042000",
+   "nombre": "RE ASUNCION",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 106.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "TRES FRONTERAS",
+   "desde": "2026-12-19T02:13:38Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "212257000",
    "nombre": "REVENGER",
    "bandera": "CY",
@@ -304,18 +316,6 @@
    "calado": 6.1,
    "destino": "AR SLO",
    "desde": "2026-12-19T04:40:55Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "563209700",
-   "nombre": "MOUNT HOOD",
-   "bandera": "SG",
-   "tipo": "carga",
-   "eslora": 183.0,
-   "fluvial": false,
-   "calado": 5.9,
-   "destino": "ARSLO",
-   "desde": "2026-12-20T00:10:57Z",
    "desde_antes": false
   },
   {
@@ -403,18 +403,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "538008100",
-   "nombre": "DIAMANTI",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 6.8,
-   "destino": "RECALADA",
-   "desde": "2026-12-22T15:01:46Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "710071000",
    "nombre": "MARCOS DIAS",
    "bandera": "BR",
@@ -485,9 +473,21 @@
    "destino": "AR.ROS",
    "desde": "2026-12-23T02:41:04Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "353321000",
+   "nombre": "GHALA",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 183.0,
+   "fluvial": false,
+   "calado": 6.8,
+   "destino": "AR_SLO",
+   "desde": "2026-12-23T04:01:37Z",
+   "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-22",
   "altura": 4.89
