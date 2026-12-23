@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T01:01:37Z",
+ "actualizado": "2026-12-23T01:11:02Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -260,25 +260,6 @@
      "desde_antes": false
     }
    ]
-  },
-  {
-   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
-   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
-   "localidad": "Puerto Arroyo Seco",
-   "buques": [
-    {
-     "mmsi": "219816000",
-     "nombre": "NORD COPENHAGEN",
-     "bandera": "DK",
-     "tipo": "carga",
-     "eslora": 179.0,
-     "fluvial": false,
-     "calado": 6.8,
-     "destino": "ARBHI",
-     "desde": "2026-12-22T03:01:35Z",
-     "desde_antes": false
-    }
-   ]
   }
  ],
  "fondeados": [
@@ -316,18 +297,6 @@
    "calado": 6.1,
    "destino": "AR SLO",
    "desde": "2026-12-19T04:40:55Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "235114799",
-   "nombre": "BERGE ANNUPURI",
-   "bandera": "GB",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "ARROS",
-   "desde": "2026-12-19T17:21:00Z",
    "desde_antes": false
   },
   {
@@ -535,7 +504,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-22",
   "altura": 4.89
