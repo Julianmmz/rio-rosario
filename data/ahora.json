@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T22:51:09Z",
+ "actualizado": "2026-12-23T23:01:40Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -86,6 +86,25 @@
      "calado": 6.2,
      "destino": "ARLSO",
      "desde": "2026-12-21T07:31:16Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin",
+   "nombre": "CARGILL Argentina S.A. - Terminal Quebracho",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "352001914",
+     "nombre": "ST. OLGA",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 169.0,
+     "fluvial": false,
+     "calado": 5.6,
+     "destino": "AR SLO",
+     "desde": "2026-12-22T00:31:18Z",
      "desde_antes": false
     }
    ]
@@ -298,6 +317,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "311001037",
+   "nombre": "STAR DIAMOND",
+   "bandera": "BS",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.1,
+   "destino": "AR SLO",
+   "desde": "2026-12-22T01:31:24Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636018214",
    "nombre": "VILLA DESTE",
    "bandera": "LR",
@@ -358,6 +389,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "353321000",
+   "nombre": "GHALA",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 183.0,
+   "fluvial": false,
+   "calado": 6.8,
+   "destino": "AR_SLO",
+   "desde": "2026-12-23T04:01:37Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636023029",
    "nombre": "RED AZALEA",
    "bandera": "LR",
@@ -394,18 +437,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "219382000",
-   "nombre": "MAERSK CYPRUS",
-   "bandera": "DK",
-   "tipo": "tanquero",
-   "eslora": 183.0,
-   "fluvial": false,
-   "calado": 7.6,
-   "destino": "ARSLO",
-   "desde": "2026-12-23T15:21:00Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "755024000",
    "nombre": "CAVALIER XII",
    "bandera": "PY",
@@ -415,6 +446,18 @@
    "calado": 2.7,
    "destino": "SAN LORENZO",
    "desde": "2026-12-23T17:41:00Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "755125000",
+   "nombre": "DON ARMANDO H",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 43.0,
+   "fluvial": true,
+   "calado": 2.4,
+   "destino": "SL",
+   "desde": "2026-12-23T22:31:22Z",
    "desde_antes": false
   }
  ],
