@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T15:21:00Z",
+ "actualizado": "2026-12-23T15:31:23Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -143,18 +143,6 @@
      "calado": 8.8,
      "destino": "ARSLO",
      "desde": "2026-12-23T06:31:28Z",
-     "desde_antes": false
-    },
-    {
-     "mmsi": "701001024",
-     "nombre": "ALBERTO CACHIARELLI",
-     "bandera": "AR",
-     "tipo": "carga",
-     "eslora": null,
-     "fluvial": true,
-     "calado": null,
-     "destino": "",
-     "desde": "2026-12-23T08:01:36Z",
      "desde_antes": false
     }
    ]
@@ -480,18 +468,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "352246000",
-   "nombre": "NEW ENDEAVOR",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 6.3,
-   "destino": "RECALADA PS",
-   "desde": "2026-12-23T12:41:01Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "755024000",
    "nombre": "CAVALIER XII",
    "bandera": "PY",
@@ -504,7 +480,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-22",
   "altura": 4.89
