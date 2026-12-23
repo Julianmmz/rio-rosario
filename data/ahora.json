@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T22:31:22Z",
+ "actualizado": "2026-12-23T22:40:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -222,6 +222,25 @@
      "desde_antes": false
     }
    ]
+  },
+  {
+   "id": "zona-franca-santafesina-villa-constitucion",
+   "nombre": "Zona Franca Santafesina",
+   "localidad": "Villa Constitución",
+   "buques": [
+    {
+     "mmsi": "255727000",
+     "nombre": "NANJING CONFIDENCE",
+     "bandera": "PT",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.3,
+     "destino": "AR VCN",
+     "desde": "2026-12-23T01:11:02Z",
+     "desde_antes": false
+    }
+   ]
   }
  ],
  "fondeados": [
@@ -235,18 +254,6 @@
    "calado": 7.0,
    "destino": "GHTKD>ARSLO",
    "desde": "2026-12-14T16:50:53Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "212257000",
-   "nombre": "REVENGER",
-   "bandera": "CY",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 6.1,
-   "destino": "AR SLO",
-   "desde": "2026-12-19T04:40:55Z",
    "desde_antes": false
   },
   {
@@ -358,6 +365,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "538005964",
+   "nombre": "MERCHIA",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 200.0,
+   "fluvial": false,
+   "calado": 7.4,
+   "destino": "AR.ROS",
+   "desde": "2026-12-23T02:41:04Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636023029",
    "nombre": "RED AZALEA",
    "bandera": "LR",
@@ -418,7 +437,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-23",
   "altura": 4.89
