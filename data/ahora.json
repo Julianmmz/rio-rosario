@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T10:21:22Z",
+ "actualizado": "2026-12-24T10:31:23Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -296,18 +296,6 @@
      "destino": "ARROS",
      "desde": "2026-12-23T21:11:06Z",
      "desde_antes": false
-    },
-    {
-     "mmsi": "755042000",
-     "nombre": "RE ASUNCION",
-     "bandera": "PY",
-     "tipo": "tanquero",
-     "eslora": 106.0,
-     "fluvial": true,
-     "calado": 2.6,
-     "destino": "TRES FRONTERAS",
-     "desde": "2026-12-24T09:31:25Z",
-     "desde_antes": false
     }
    ]
   },
@@ -370,18 +358,6 @@
   }
  ],
  "fondeados": [
-  {
-   "mmsi": "755056000",
-   "nombre": "RE KYRIOS",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 397.0,
-   "fluvial": true,
-   "calado": 2.9,
-   "destino": "ASUNCION",
-   "desde": "2026-12-14T03:40:55Z",
-   "desde_antes": false
-  },
   {
    "mmsi": "636024349",
    "nombre": "ZY YULONG",
@@ -512,18 +488,6 @@
    "calado": 6.8,
    "destino": "AR_SLO",
    "desde": "2026-12-23T04:01:37Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 60.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-23T05:01:39Z",
    "desde_antes": false
   },
   {
