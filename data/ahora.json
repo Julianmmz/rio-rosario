@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T18:11:00Z",
+ "actualizado": "2026-12-24T18:20:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -167,6 +167,25 @@
    ]
   },
   {
+   "id": "ypf-fluvial-san-lorenzo",
+   "nombre": "YPF Fluvial",
+   "localidad": "San Lorenzo",
+   "buques": [
+    {
+     "mmsi": "755125000",
+     "nombre": "DON ARMANDO H",
+     "bandera": "PY",
+     "tipo": "carga",
+     "eslora": 43.0,
+     "fluvial": true,
+     "calado": 2.4,
+     "destino": "SL",
+     "desde": "2026-12-24T17:50:57Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "a-c-a-san-lorenzo-san-lorenzo",
    "nombre": "A.C.A. San Lorenzo",
    "localidad": "San Lorenzo",
@@ -259,6 +278,18 @@
    "calado": 10.2,
    "destino": "AR AVC",
    "desde": "2026-12-20T23:01:50Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "311018000",
+   "nombre": "POLESIE",
+   "bandera": "BS",
+   "tipo": "carga",
+   "eslora": 190.0,
+   "fluvial": false,
+   "calado": 6.3,
+   "destino": "AR ROS",
+   "desde": "2026-12-21T05:01:33Z",
    "desde_antes": false
   },
   {
@@ -394,7 +425,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-23",
   "altura": 4.89
