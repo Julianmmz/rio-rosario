@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T21:11:02Z",
+ "actualizado": "2026-12-24T21:21:10Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -178,7 +178,7 @@
      "tipo": "carga",
      "eslora": 180.0,
      "fluvial": false,
-     "calado": 7.7,
+     "calado": 6.0,
      "destino": "ARSLO",
      "desde": "2026-12-22T01:21:08Z",
      "desde_antes": false
@@ -389,15 +389,15 @@
    "desde_antes": false
   },
   {
-   "mmsi": "710001270",
-   "nombre": "MERCOSUL SANTOS",
-   "bandera": "BR",
+   "mmsi": "636018214",
+   "nombre": "VILLA DESTE",
+   "bandera": "LR",
    "tipo": "carga",
-   "eslora": 210.0,
+   "eslora": 229.0,
    "fluvial": false,
-   "calado": 9.1,
-   "destino": "BRSSZ>ARROS",
-   "desde": "2026-12-24T05:01:36Z",
+   "calado": 9.0,
+   "destino": "SAN LORENZO  AR",
+   "desde": "2026-12-24T06:11:02Z",
    "desde_antes": false
   },
   {
@@ -437,7 +437,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-24",
   "altura": 4.95
