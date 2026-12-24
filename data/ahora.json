@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T11:11:19Z",
+ "actualizado": "2026-12-24T11:21:00Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -300,25 +300,6 @@
    ]
   },
   {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
-   "buques": [
-    {
-     "mmsi": "352006539",
-     "nombre": "ROYAL TOPAZ",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 199.0,
-     "fluvial": false,
-     "calado": 9.5,
-     "destino": "GEN LAGOS ANCH.",
-     "desde": "2026-12-22T23:41:00Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
    "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
    "localidad": "Puerto Arroyo Seco",
@@ -359,18 +340,6 @@
  ],
  "fondeados": [
   {
-   "mmsi": "755056000",
-   "nombre": "RE KYRIOS",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 397.0,
-   "fluvial": true,
-   "calado": 2.9,
-   "destino": "ASUNCION",
-   "desde": "2026-12-14T03:40:55Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636024349",
    "nombre": "ZY YULONG",
    "bandera": "LR",
@@ -404,18 +373,6 @@
    "calado": 10.2,
    "destino": "AR AVC",
    "desde": "2026-12-20T23:01:50Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "311018000",
-   "nombre": "POLESIE",
-   "bandera": "BS",
-   "tipo": "carga",
-   "eslora": 190.0,
-   "fluvial": false,
-   "calado": 6.3,
-   "destino": "AR ROS",
-   "desde": "2026-12-21T05:01:33Z",
    "desde_antes": false
   },
   {
@@ -500,18 +457,6 @@
    "calado": 6.8,
    "destino": "AR_SLO",
    "desde": "2026-12-23T04:01:37Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 60.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-23T05:01:39Z",
    "desde_antes": false
   },
   {
@@ -611,7 +556,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 2,
+ "navegando": 1,
  "rio": {
   "fecha": "2026-12-23",
   "altura": 4.89
