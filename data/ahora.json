@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T06:11:02Z",
+ "actualizado": "2026-12-24T06:21:08Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -148,25 +148,6 @@
    ]
   },
   {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "636013349",
-     "nombre": "OKINAWA",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 225.0,
-     "fluvial": false,
-     "calado": 7.1,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-22T02:41:00Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "zona-franca-santafesina-villa-constitucion",
    "nombre": "Zona Franca Santafesina",
    "localidad": "Villa Constitución",
@@ -284,18 +265,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "636023029",
-   "nombre": "RED AZALEA",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 199.0,
-   "fluvial": false,
-   "calado": 6.9,
-   "destino": "AR SLO",
-   "desde": "2026-12-23T06:11:02Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "352006836",
    "nombre": "SANDPIPER",
    "bandera": "PA",
@@ -320,7 +289,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-23",
   "altura": 4.89
