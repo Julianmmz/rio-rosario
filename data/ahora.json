@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T06:21:08Z",
+ "actualizado": "2026-12-24T06:31:20Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -72,6 +72,25 @@
    ]
   },
   {
+   "id": "minera-alumbrera-ltda-timbues",
+   "nombre": "Minera Alumbrera Ltda.",
+   "localidad": "Timbúes",
+   "buques": [
+    {
+     "mmsi": "563349600",
+     "nombre": "FYNBOS GALAXY",
+     "bandera": "SG",
+     "tipo": "tanquero",
+     "eslora": 147.0,
+     "fluvial": false,
+     "calado": 8.1,
+     "destino": "AR SLO",
+     "desde": "2026-12-24T01:40:57Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "terminal-6-s-a-timbues",
    "nombre": "Terminal 6 S.A",
    "localidad": "Timbúes",
@@ -86,6 +105,25 @@
      "calado": 6.2,
      "destino": "ARLSO",
      "desde": "2026-12-21T07:31:16Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin",
+   "nombre": "CARGILL Argentina S.A. - Terminal Quebracho",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "352001914",
+     "nombre": "ST. OLGA",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 169.0,
+     "fluvial": false,
+     "calado": 5.6,
+     "destino": "AR SLO",
+     "desde": "2026-12-22T00:31:18Z",
      "desde_antes": false
     }
    ]
@@ -143,6 +181,44 @@
      "calado": 3.5,
      "destino": "SAN LORENZO",
      "desde": "2026-12-21T16:20:55Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "a-c-a-san-lorenzo-san-lorenzo",
+   "nombre": "A.C.A. San Lorenzo",
+   "localidad": "San Lorenzo",
+   "buques": [
+    {
+     "mmsi": "538007659",
+     "nombre": "DISCOVERER",
+     "bandera": "MH",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 7.7,
+     "destino": "ARSLO",
+     "desde": "2026-12-22T01:21:08Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "molinos-agro-fray-luis-beltran",
+   "nombre": "Molinos Agro",
+   "localidad": "Fray Luis Beltran",
+   "buques": [
+    {
+     "mmsi": "636013349",
+     "nombre": "OKINAWA",
+     "bandera": "LR",
+     "tipo": "carga",
+     "eslora": 225.0,
+     "fluvial": false,
+     "calado": 7.1,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-22T02:41:00Z",
      "desde_antes": false
     }
    ]
@@ -265,6 +341,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "636023029",
+   "nombre": "RED AZALEA",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 199.0,
+   "fluvial": false,
+   "calado": 6.9,
+   "destino": "AR SLO",
+   "desde": "2026-12-23T06:11:02Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "352006836",
    "nombre": "SANDPIPER",
    "bandera": "PA",
@@ -286,6 +374,18 @@
    "calado": 6.8,
    "destino": "ARSLO",
    "desde": "2026-12-23T11:41:10Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "fluvial": true,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-23T17:41:00Z",
    "desde_antes": false
   }
  ],
