@@ -1,26 +1,7 @@
 {
- "actualizado": "2026-12-24T17:01:36Z",
+ "actualizado": "2026-12-24T17:10:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
-  {
-   "id": "renova-oliveros",
-   "nombre": "Renova",
-   "localidad": "Oliveros",
-   "buques": [
-    {
-     "mmsi": "212432000",
-     "nombre": "BLUE BOSPORUS",
-     "bandera": "CY",
-     "tipo": "carga",
-     "eslora": 225.0,
-     "fluvial": false,
-     "calado": 10.5,
-     "destino": "RECALADA PSTN",
-     "desde": "2026-12-21T00:21:13Z",
-     "desde_antes": false
-    }
-   ]
-  },
   {
    "id": "louis-dreyfus-commodities-oliveros",
    "nombre": "Louis Dreyfus Commodities",
@@ -444,7 +425,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-23",
   "altura": 4.89
