@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T09:31:25Z",
+ "actualizado": "2026-12-24T09:41:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -281,6 +281,25 @@
    ]
   },
   {
+   "id": "cargill-argentina-alvear",
+   "nombre": "Cargill Argentina",
+   "localidad": "Alvear",
+   "buques": [
+    {
+     "mmsi": "235114799",
+     "nombre": "BERGE ANNUPURI",
+     "bandera": "GB",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.5,
+     "destino": "ARROS",
+     "desde": "2026-12-23T21:11:06Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
    "nombre": "Punta Alvear - Cargill Argentina S.A.",
    "localidad": "Pueblo Esther",
@@ -484,6 +503,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006242",
+   "nombre": "JILGUERO 1",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 60.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "SAN NICOLASS",
+   "desde": "2026-12-23T05:01:39Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636023029",
    "nombre": "RED AZALEA",
    "bandera": "LR",
@@ -568,7 +599,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-23",
   "altura": 4.89
