@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T19:31:25Z",
+ "actualizado": "2026-12-24T19:40:59Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -148,25 +148,6 @@
    ]
   },
   {
-   "id": "terminal-chacabuco-ypf-argentina-puerto-general-san-martin",
-   "nombre": "Terminal Chacabuco - YPF Argentina",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "701001057",
-     "nombre": "VALENTINA H",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 217.0,
-     "fluvial": false,
-     "calado": 3.5,
-     "destino": "BARRANQUERAS",
-     "desde": "2026-12-21T16:20:55Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "a-c-a-san-lorenzo-san-lorenzo",
    "nombre": "A.C.A. San Lorenzo",
    "localidad": "San Lorenzo",
@@ -310,18 +291,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "538005964",
-   "nombre": "MERCHIA",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 200.0,
-   "fluvial": false,
-   "calado": 7.4,
-   "destino": "AR.ROS",
-   "desde": "2026-12-23T02:41:04Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636023029",
    "nombre": "RED AZALEA",
    "bandera": "LR",
@@ -367,6 +336,18 @@
    "calado": 2.7,
    "destino": "SAN LORENZO",
    "desde": "2026-12-23T17:41:00Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "636018214",
+   "nombre": "VILLA DESTE",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 9.0,
+   "destino": "SAN LORENZO  AR",
+   "desde": "2026-12-24T06:11:02Z",
    "desde_antes": false
   },
   {
