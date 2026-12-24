@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T08:40:58Z",
+ "actualizado": "2026-12-24T08:50:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -262,6 +262,25 @@
    ]
   },
   {
+   "id": "cargill-argentina-alvear",
+   "nombre": "Cargill Argentina",
+   "localidad": "Alvear",
+   "buques": [
+    {
+     "mmsi": "235114799",
+     "nombre": "BERGE ANNUPURI",
+     "bandera": "GB",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.5,
+     "destino": "ARROS",
+     "desde": "2026-12-23T21:11:06Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
    "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
    "localidad": "Puerto Arroyo Seco",
@@ -276,25 +295,6 @@
      "calado": 6.3,
      "destino": "RECALADA PS",
      "desde": "2026-12-24T03:31:19Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "zona-franca-santafesina-villa-constitucion",
-   "nombre": "Zona Franca Santafesina",
-   "localidad": "Villa Constitución",
-   "buques": [
-    {
-     "mmsi": "255727000",
-     "nombre": "NANJING CONFIDENCE",
-     "bandera": "PT",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.3,
-     "destino": "AR VCN",
-     "desde": "2026-12-23T01:11:02Z",
      "desde_antes": false
     }
    ]
@@ -323,6 +323,18 @@
    "calado": 7.0,
    "destino": "GHTKD>ARSLO",
    "desde": "2026-12-14T16:50:53Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "563209700",
+   "nombre": "MOUNT HOOD",
+   "bandera": "SG",
+   "tipo": "carga",
+   "eslora": 183.0,
+   "fluvial": false,
+   "calado": 5.9,
+   "destino": "ARSLO",
+   "desde": "2026-12-20T00:10:57Z",
    "desde_antes": false
   },
   {
@@ -434,18 +446,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 60.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-23T05:01:39Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636023029",
    "nombre": "RED AZALEA",
    "bandera": "LR",
@@ -530,7 +530,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-23",
   "altura": 4.89
