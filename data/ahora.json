@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T05:31:20Z",
+ "actualizado": "2026-12-24T05:40:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -205,25 +205,6 @@
    ]
   },
   {
-   "id": "axion-terminal-san-lorenzo-puerto-general-san-martin",
-   "nombre": "Axion Terminal San Lorenzo",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "538009801",
-     "nombre": "HELIOS",
-     "bandera": "MH",
-     "tipo": "tanquero",
-     "eslora": 145.0,
-     "fluvial": false,
-     "calado": 9.0,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-22T05:40:59Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "a-c-a-san-lorenzo-san-lorenzo",
    "nombre": "A.C.A. San Lorenzo",
    "localidad": "San Lorenzo",
@@ -317,6 +298,25 @@
      "desde_antes": false
     }
    ]
+  },
+  {
+   "id": "zona-franca-santafesina-villa-constitucion",
+   "nombre": "Zona Franca Santafesina",
+   "localidad": "Villa Constitución",
+   "buques": [
+    {
+     "mmsi": "255727000",
+     "nombre": "NANJING CONFIDENCE",
+     "bandera": "PT",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.3,
+     "destino": "AR VCN",
+     "desde": "2026-12-23T01:11:02Z",
+     "desde_antes": false
+    }
+   ]
   }
  ],
  "fondeados": [
@@ -390,6 +390,18 @@
    "calado": 10.0,
    "destino": "ARSLO",
    "desde": "2026-12-22T01:10:56Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "311001037",
+   "nombre": "STAR DIAMOND",
+   "bandera": "BS",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.1,
+   "destino": "AR SLO",
+   "desde": "2026-12-22T01:31:24Z",
    "desde_antes": false
   },
   {
@@ -487,9 +499,21 @@
    "destino": "SAN LORENZO",
    "desde": "2026-12-23T17:41:00Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "710001270",
+   "nombre": "MERCOSUL SANTOS",
+   "bandera": "BR",
+   "tipo": "carga",
+   "eslora": 210.0,
+   "fluvial": false,
+   "calado": 9.1,
+   "destino": "BRSSZ>ARROS",
+   "desde": "2026-12-24T05:01:36Z",
+   "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-23",
   "altura": 4.89
