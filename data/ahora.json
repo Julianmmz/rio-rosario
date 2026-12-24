@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T10:11:00Z",
+ "actualizado": "2026-12-24T10:21:22Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -587,6 +587,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "636018214",
+   "nombre": "VILLA DESTE",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 9.0,
+   "destino": "SAN LORENZO  AR",
+   "desde": "2026-12-24T06:11:02Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "538008100",
    "nombre": "DIAMANTI",
    "bandera": "MH",
@@ -611,7 +623,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 3,
+ "navegando": 2,
  "rio": {
   "fecha": "2026-12-23",
   "altura": 4.89
