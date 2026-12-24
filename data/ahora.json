@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T09:51:02Z",
+ "actualizado": "2026-12-24T10:01:50Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -296,6 +296,18 @@
      "destino": "ARROS",
      "desde": "2026-12-23T21:11:06Z",
      "desde_antes": false
+    },
+    {
+     "mmsi": "755042000",
+     "nombre": "RE ASUNCION",
+     "bandera": "PY",
+     "tipo": "tanquero",
+     "eslora": 106.0,
+     "fluvial": true,
+     "calado": 2.6,
+     "destino": "TRES FRONTERAS",
+     "desde": "2026-12-24T09:31:25Z",
+     "desde_antes": false
     }
    ]
   },
@@ -585,9 +597,21 @@
    "destino": "RECALADA",
    "desde": "2026-12-24T06:50:59Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "352002033",
+   "nombre": "COOL BREEZE",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 177.0,
+   "fluvial": false,
+   "calado": 6.5,
+   "destino": "ARSLO",
+   "desde": "2026-12-24T09:21:03Z",
+   "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 3,
  "rio": {
   "fecha": "2026-12-23",
   "altura": 4.89
