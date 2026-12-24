@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T13:40:57Z",
+ "actualizado": "2026-12-24T13:51:02Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -102,7 +102,7 @@
      "tipo": "carga",
      "eslora": 180.0,
      "fluvial": false,
-     "calado": 6.2,
+     "calado": 10.1,
      "destino": "DZBJA",
      "desde": "2026-12-21T07:31:16Z",
      "desde_antes": false
@@ -239,6 +239,37 @@
      "destino": "SAN LORENZO",
      "desde": "2026-12-22T02:41:00Z",
      "desde_antes": false
+    },
+    {
+     "mmsi": "249191000",
+     "nombre": "TOINY",
+     "bandera": "MT",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "fluvial": false,
+     "calado": 6.9,
+     "destino": "RECALADA PILOT",
+     "desde": "2026-12-24T13:11:00Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "cargill-argentina-alvear",
+   "nombre": "Cargill Argentina",
+   "localidad": "Alvear",
+   "buques": [
+    {
+     "mmsi": "235114799",
+     "nombre": "BERGE ANNUPURI",
+     "bandera": "GB",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.5,
+     "destino": "ARROS",
+     "desde": "2026-12-23T21:11:06Z",
+     "desde_antes": false
     }
    ]
   },
@@ -364,6 +395,18 @@
    "calado": 6.3,
    "destino": "BR RIO X AR SLO",
    "desde": "2026-12-22T16:01:40Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "353321000",
+   "nombre": "GHALA",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 183.0,
+   "fluvial": false,
+   "calado": 6.8,
+   "destino": "AR_SLO",
+   "desde": "2026-12-23T04:01:37Z",
    "desde_antes": false
   },
   {
