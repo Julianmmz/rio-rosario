@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T00:51:00Z",
+ "actualizado": "2026-12-24T01:01:32Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,18 +17,6 @@
      "calado": 7.1,
      "destino": "AR SLO",
      "desde": "2026-12-21T00:21:13Z",
-     "desde_antes": false
-    },
-    {
-     "mmsi": "563349600",
-     "nombre": "FYNBOS GALAXY",
-     "bandera": "SG",
-     "tipo": "tanquero",
-     "eslora": 147.0,
-     "fluvial": false,
-     "calado": 8.1,
-     "destino": "AR SLO",
-     "desde": "2026-12-23T12:21:03Z",
      "desde_antes": false
     }
    ]
@@ -444,7 +432,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 3,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-23",
   "altura": 4.89
