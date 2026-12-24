@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T15:10:58Z",
+ "actualizado": "2026-12-24T15:12:50Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -236,25 +236,6 @@
    ]
   },
   {
-   "id": "cargill-argentina-alvear",
-   "nombre": "Cargill Argentina",
-   "localidad": "Alvear",
-   "buques": [
-    {
-     "mmsi": "235114799",
-     "nombre": "BERGE ANNUPURI",
-     "bandera": "GB",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.5,
-     "destino": "ARROS",
-     "desde": "2026-12-23T21:11:06Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
    "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
    "localidad": "Puerto Arroyo Seco",
@@ -269,6 +250,25 @@
      "calado": 6.3,
      "destino": "RECALADA PS",
      "desde": "2026-12-24T03:31:19Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "zona-franca-santafesina-villa-constitucion",
+   "nombre": "Zona Franca Santafesina",
+   "localidad": "Villa Constitución",
+   "buques": [
+    {
+     "mmsi": "255727000",
+     "nombre": "NANJING CONFIDENCE",
+     "bandera": "PT",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.3,
+     "destino": "AR VCN",
+     "desde": "2026-12-23T01:11:02Z",
      "desde_antes": false
     }
    ]
