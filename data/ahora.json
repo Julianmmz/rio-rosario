@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T20:41:01Z",
+ "actualizado": "2026-12-24T20:50:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -178,7 +178,7 @@
      "tipo": "carga",
      "eslora": 225.0,
      "fluvial": false,
-     "calado": 10.5,
+     "calado": 10.6,
      "destino": "ARBHI",
      "desde": "2026-12-22T02:41:00Z",
      "desde_antes": false
