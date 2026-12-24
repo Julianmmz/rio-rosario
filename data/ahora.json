@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T05:40:58Z",
+ "actualizado": "2026-12-24T05:51:00Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -67,25 +67,6 @@
      "calado": 7.6,
      "destino": "ARSLO",
      "desde": "2026-12-23T23:31:20Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "minera-alumbrera-ltda-timbues",
-   "nombre": "Minera Alumbrera Ltda.",
-   "localidad": "Timbúes",
-   "buques": [
-    {
-     "mmsi": "563349600",
-     "nombre": "FYNBOS GALAXY",
-     "bandera": "SG",
-     "tipo": "tanquero",
-     "eslora": 147.0,
-     "fluvial": false,
-     "calado": 8.1,
-     "destino": "AR SLO",
-     "desde": "2026-12-24T01:40:57Z",
      "desde_antes": false
     }
    ]
@@ -393,18 +374,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "311001037",
-   "nombre": "STAR DIAMOND",
-   "bandera": "BS",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.1,
-   "destino": "AR SLO",
-   "desde": "2026-12-22T01:31:24Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "311002071",
    "nombre": "SENTOSA 66",
    "bandera": "BS",
@@ -498,18 +467,6 @@
    "calado": 2.7,
    "destino": "SAN LORENZO",
    "desde": "2026-12-23T17:41:00Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "710001270",
-   "nombre": "MERCOSUL SANTOS",
-   "bandera": "BR",
-   "tipo": "carga",
-   "eslora": 210.0,
-   "fluvial": false,
-   "calado": 9.1,
-   "destino": "BRSSZ>ARROS",
-   "desde": "2026-12-24T05:01:36Z",
    "desde_antes": false
   }
  ],
