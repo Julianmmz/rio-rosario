@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T08:31:21Z",
+ "actualizado": "2026-12-24T08:40:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -262,25 +262,6 @@
    ]
   },
   {
-   "id": "cargill-argentina-alvear",
-   "nombre": "Cargill Argentina",
-   "localidad": "Alvear",
-   "buques": [
-    {
-     "mmsi": "235114799",
-     "nombre": "BERGE ANNUPURI",
-     "bandera": "GB",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.5,
-     "destino": "ARROS",
-     "desde": "2026-12-23T21:11:06Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
    "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
    "localidad": "Puerto Arroyo Seco",
@@ -321,6 +302,18 @@
  ],
  "fondeados": [
   {
+   "mmsi": "755056000",
+   "nombre": "RE KYRIOS",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 397.0,
+   "fluvial": true,
+   "calado": 2.9,
+   "destino": "ASUNCION",
+   "desde": "2026-12-14T03:40:55Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636024349",
    "nombre": "ZY YULONG",
    "bandera": "LR",
@@ -342,6 +335,18 @@
    "calado": 10.2,
    "destino": "AR AVC",
    "desde": "2026-12-20T23:01:50Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "311018000",
+   "nombre": "POLESIE",
+   "bandera": "BS",
+   "tipo": "carga",
+   "eslora": 190.0,
+   "fluvial": false,
+   "calado": 6.3,
+   "destino": "AR ROS",
+   "desde": "2026-12-21T05:01:33Z",
    "desde_antes": false
   },
   {
