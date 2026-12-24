@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T06:01:41Z",
+ "actualizado": "2026-12-24T06:11:02Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -91,25 +91,6 @@
    ]
   },
   {
-   "id": "cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin",
-   "nombre": "CARGILL Argentina S.A. - Terminal Quebracho",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "352001914",
-     "nombre": "ST. OLGA",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 169.0,
-     "fluvial": false,
-     "calado": 5.6,
-     "destino": "AR SLO",
-     "desde": "2026-12-22T00:31:18Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "cofco-international-argentina-s-a-puerto-general-san-martin",
    "nombre": "Cofco International Argentina S.A.",
    "localidad": "Puerto General San Martín",
@@ -167,44 +148,6 @@
    ]
   },
   {
-   "id": "a-c-a-san-lorenzo-san-lorenzo",
-   "nombre": "A.C.A. San Lorenzo",
-   "localidad": "San Lorenzo",
-   "buques": [
-    {
-     "mmsi": "538007659",
-     "nombre": "DISCOVERER",
-     "bandera": "MH",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 7.7,
-     "destino": "ARSLO",
-     "desde": "2026-12-22T01:21:08Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "aceitera-vicentin-fray-luis-beltran",
-   "nombre": "Aceitera Vicentín",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "249191000",
-     "nombre": "TOINY",
-     "bandera": "MT",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 6.9,
-     "destino": "RECALADA PILOT",
-     "desde": "2026-12-22T14:01:42Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "molinos-agro-fray-luis-beltran",
    "nombre": "Molinos Agro",
    "localidad": "Fray Luis Beltran",
@@ -219,25 +162,6 @@
      "calado": 7.1,
      "destino": "SAN LORENZO",
      "desde": "2026-12-22T02:41:00Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
-   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
-   "localidad": "Puerto Arroyo Seco",
-   "buques": [
-    {
-     "mmsi": "352246000",
-     "nombre": "NEW ENDEAVOR",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 6.3,
-     "destino": "RECALADA PS",
-     "desde": "2026-12-24T03:31:19Z",
      "desde_antes": false
     }
    ]
@@ -348,18 +272,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "538008100",
-   "nombre": "DIAMANTI",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 6.7,
-   "destino": "RECALADA",
-   "desde": "2026-12-22T15:01:46Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "710071000",
    "nombre": "MARCOS DIAS",
    "bandera": "BR",
@@ -406,21 +318,9 @@
    "destino": "ARSLO",
    "desde": "2026-12-23T11:41:10Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "755024000",
-   "nombre": "CAVALIER XII",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 209.0,
-   "fluvial": true,
-   "calado": 2.7,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-23T17:41:00Z",
-   "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-23",
   "altura": 4.89
