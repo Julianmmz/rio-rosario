@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T05:20:59Z",
+ "actualizado": "2026-12-24T05:31:20Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -281,6 +281,25 @@
    ]
   },
   {
+   "id": "cargill-argentina-alvear",
+   "nombre": "Cargill Argentina",
+   "localidad": "Alvear",
+   "buques": [
+    {
+     "mmsi": "235114799",
+     "nombre": "BERGE ANNUPURI",
+     "bandera": "GB",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.5,
+     "destino": "ARROS",
+     "desde": "2026-12-23T21:11:06Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
    "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
    "localidad": "Puerto Arroyo Seco",
@@ -374,18 +393,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "311001037",
-   "nombre": "STAR DIAMOND",
-   "bandera": "BS",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.1,
-   "destino": "AR SLO",
-   "desde": "2026-12-22T01:31:24Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "311002071",
    "nombre": "SENTOSA 66",
    "bandera": "BS",
@@ -419,6 +426,18 @@
    "calado": 6.3,
    "destino": "BR RIO X AR SLO",
    "desde": "2026-12-22T16:01:40Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "538005964",
+   "nombre": "MERCHIA",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 200.0,
+   "fluvial": false,
+   "calado": 7.4,
+   "destino": "AR.ROS",
+   "desde": "2026-12-23T02:41:04Z",
    "desde_antes": false
   },
   {
@@ -470,7 +489,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-23",
   "altura": 4.89
