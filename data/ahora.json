@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T09:21:03Z",
+ "actualizado": "2026-12-24T09:31:25Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -340,6 +340,18 @@
  ],
  "fondeados": [
   {
+   "mmsi": "755056000",
+   "nombre": "RE KYRIOS",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 397.0,
+   "fluvial": true,
+   "calado": 2.9,
+   "destino": "ASUNCION",
+   "desde": "2026-12-14T03:40:55Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636024349",
    "nombre": "ZY YULONG",
    "bandera": "LR",
@@ -457,6 +469,18 @@
    "calado": 7.4,
    "destino": "AR.ROS",
    "desde": "2026-12-23T02:41:04Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "353321000",
+   "nombre": "GHALA",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 183.0,
+   "fluvial": false,
+   "calado": 6.8,
+   "destino": "AR_SLO",
+   "desde": "2026-12-23T04:01:37Z",
    "desde_antes": false
   },
   {
