@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T13:11:00Z",
+ "actualizado": "2026-12-24T13:21:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -224,25 +224,6 @@
    ]
   },
   {
-   "id": "aceitera-vicentin-fray-luis-beltran",
-   "nombre": "Aceitera Vicentín",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "249191000",
-     "nombre": "TOINY",
-     "bandera": "MT",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 6.9,
-     "destino": "RECALADA PILOT",
-     "desde": "2026-12-22T14:01:42Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "molinos-agro-fray-luis-beltran",
    "nombre": "Molinos Agro",
    "localidad": "Fray Luis Beltran",
@@ -257,25 +238,6 @@
      "calado": 7.1,
      "destino": "SAN LORENZO",
      "desde": "2026-12-22T02:41:00Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cargill-argentina-alvear",
-   "nombre": "Cargill Argentina",
-   "localidad": "Alvear",
-   "buques": [
-    {
-     "mmsi": "235114799",
-     "nombre": "BERGE ANNUPURI",
-     "bandera": "GB",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.5,
-     "destino": "ARROS",
-     "desde": "2026-12-23T21:11:06Z",
      "desde_antes": false
     }
    ]
@@ -453,18 +415,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "710001270",
-   "nombre": "MERCOSUL SANTOS",
-   "bandera": "BR",
-   "tipo": "carga",
-   "eslora": 210.0,
-   "fluvial": false,
-   "calado": 9.1,
-   "destino": "BRSSZ>ARROS",
-   "desde": "2026-12-24T05:01:36Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636018214",
    "nombre": "VILLA DESTE",
    "bandera": "LR",
@@ -501,7 +451,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 3,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-23",
   "altura": 4.89
