@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T04:21:03Z",
+ "actualizado": "2026-12-24T04:31:21Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -110,25 +110,6 @@
    ]
   },
   {
-   "id": "cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin",
-   "nombre": "CARGILL Argentina S.A. - Terminal Quebracho",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "352001914",
-     "nombre": "ST. OLGA",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 169.0,
-     "fluvial": false,
-     "calado": 5.6,
-     "destino": "AR SLO",
-     "desde": "2026-12-22T00:31:18Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "cofco-international-argentina-s-a-puerto-general-san-martin",
    "nombre": "Cofco International Argentina S.A.",
    "localidad": "Puerto General San Martín",
@@ -167,25 +148,6 @@
    ]
   },
   {
-   "id": "terminal-chacabuco-ypf-argentina-puerto-general-san-martin",
-   "nombre": "Terminal Chacabuco - YPF Argentina",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "701001057",
-     "nombre": "VALENTINA H",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 217.0,
-     "fluvial": false,
-     "calado": 3.5,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-21T16:20:55Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "axion-terminal-san-lorenzo-puerto-general-san-martin",
    "nombre": "Axion Terminal San Lorenzo",
    "localidad": "Puerto General San Martín",
@@ -200,25 +162,6 @@
      "calado": 9.0,
      "destino": "SAN LORENZO",
      "desde": "2026-12-22T05:40:59Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "a-c-a-san-lorenzo-san-lorenzo",
-   "nombre": "A.C.A. San Lorenzo",
-   "localidad": "San Lorenzo",
-   "buques": [
-    {
-     "mmsi": "538007659",
-     "nombre": "DISCOVERER",
-     "bandera": "MH",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 7.7,
-     "destino": "ARSLO",
-     "desde": "2026-12-22T01:21:08Z",
      "desde_antes": false
     }
    ]
@@ -331,18 +274,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "563348300",
-   "nombre": "GINGA PANTHER",
-   "bandera": "SG",
-   "tipo": "tanquero",
-   "eslora": 161.0,
-   "fluvial": false,
-   "calado": 6.7,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-21T19:40:57Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636021197",
    "nombre": "SYMI",
    "bandera": "LR",
@@ -376,18 +307,6 @@
    "calado": 6.4,
    "destino": "AR SLO..",
    "desde": "2026-12-22T14:01:42Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "538008100",
-   "nombre": "DIAMANTI",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 6.7,
-   "destino": "RECALADA",
-   "desde": "2026-12-22T15:01:46Z",
    "desde_antes": false
   },
   {
