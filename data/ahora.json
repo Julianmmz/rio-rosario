@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T21:01:36Z",
+ "actualizado": "2026-12-24T21:11:02Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -143,6 +143,25 @@
      "calado": 6.1,
      "destino": "AR SLO",
      "desde": "2026-12-23T23:31:20Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "terminal-chacabuco-ypf-argentina-puerto-general-san-martin",
+   "nombre": "Terminal Chacabuco - YPF Argentina",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "701170000",
+     "nombre": "MAKENITA H",
+     "bandera": "AR",
+     "tipo": "tanquero",
+     "eslora": 151.0,
+     "fluvial": false,
+     "calado": 8.1,
+     "destino": "ZONA COMUN",
+     "desde": "2026-12-24T20:40:02Z",
      "desde_antes": false
     }
    ]
