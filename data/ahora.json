@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T04:40:55Z",
+ "actualizado": "2026-12-24T04:50:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -55,6 +55,37 @@
      "calado": 7.1,
      "destino": "AR SLO",
      "desde": "2026-12-23T04:21:00Z",
+     "desde_antes": false
+    },
+    {
+     "mmsi": "219382000",
+     "nombre": "MAERSK CYPRUS",
+     "bandera": "DK",
+     "tipo": "tanquero",
+     "eslora": 183.0,
+     "fluvial": false,
+     "calado": 7.6,
+     "destino": "ARSLO",
+     "desde": "2026-12-23T23:31:20Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "terminal-6-s-a-timbues",
+   "nombre": "Terminal 6 S.A",
+   "localidad": "Timbúes",
+   "buques": [
+    {
+     "mmsi": "538012500",
+     "nombre": "STAITHES",
+     "bandera": "MH",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.2,
+     "destino": "ARLSO",
+     "desde": "2026-12-21T07:31:16Z",
      "desde_antes": false
     }
    ]
@@ -136,6 +167,25 @@
    ]
   },
   {
+   "id": "a-c-a-san-lorenzo-san-lorenzo",
+   "nombre": "A.C.A. San Lorenzo",
+   "localidad": "San Lorenzo",
+   "buques": [
+    {
+     "mmsi": "538007659",
+     "nombre": "DISCOVERER",
+     "bandera": "MH",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 7.7,
+     "destino": "ARSLO",
+     "desde": "2026-12-22T01:21:08Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "aceitera-vicentin-fray-luis-beltran",
    "nombre": "Aceitera Vicentín",
    "localidad": "Fray Luis Beltran",
@@ -169,6 +219,25 @@
      "calado": 7.1,
      "destino": "SAN LORENZO",
      "desde": "2026-12-22T02:41:00Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
+   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
+   "localidad": "Puerto Arroyo Seco",
+   "buques": [
+    {
+     "mmsi": "352246000",
+     "nombre": "NEW ENDEAVOR",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "fluvial": false,
+     "calado": 6.3,
+     "destino": "RECALADA PS",
+     "desde": "2026-12-24T03:31:19Z",
      "desde_antes": false
     }
    ]
@@ -318,9 +387,21 @@
    "destino": "ARSLO",
    "desde": "2026-12-23T11:41:10Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "755024000",
+   "nombre": "CAVALIER XII",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 209.0,
+   "fluvial": true,
+   "calado": 2.7,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-23T17:41:00Z",
+   "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-23",
   "altura": 4.89
