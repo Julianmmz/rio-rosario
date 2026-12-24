@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T15:01:34Z",
+ "actualizado": "2026-12-24T15:10:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -86,25 +86,6 @@
      "calado": 8.1,
      "destino": "AR SLO",
      "desde": "2026-12-24T01:40:57Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "terminal-6-s-a-timbues",
-   "nombre": "Terminal 6 S.A",
-   "localidad": "Timbúes",
-   "buques": [
-    {
-     "mmsi": "538012500",
-     "nombre": "STAITHES",
-     "bandera": "MH",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 10.1,
-     "destino": "DZBJA",
-     "desde": "2026-12-21T07:31:16Z",
      "desde_antes": false
     }
    ]
@@ -291,25 +272,6 @@
      "desde_antes": false
     }
    ]
-  },
-  {
-   "id": "zona-franca-santafesina-villa-constitucion",
-   "nombre": "Zona Franca Santafesina",
-   "localidad": "Villa Constitución",
-   "buques": [
-    {
-     "mmsi": "255727000",
-     "nombre": "NANJING CONFIDENCE",
-     "bandera": "PT",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.3,
-     "destino": "AR VCN",
-     "desde": "2026-12-23T01:11:02Z",
-     "desde_antes": false
-    }
-   ]
   }
  ],
  "fondeados": [
@@ -482,7 +444,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-23",
   "altura": 4.89
