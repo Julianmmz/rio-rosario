@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T05:51:00Z",
+ "actualizado": "2026-12-25T06:01:34Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -346,18 +346,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "710001270",
-   "nombre": "MERCOSUL SANTOS",
-   "bandera": "BR",
-   "tipo": "carga",
-   "eslora": 210.0,
-   "fluvial": false,
-   "calado": 9.1,
-   "destino": "BRSSZ>ARROS",
-   "desde": "2026-12-24T05:01:36Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636018214",
    "nombre": "VILLA DESTE",
    "bandera": "LR",
@@ -488,9 +476,21 @@
    "destino": "AR SLO",
    "desde": "2026-12-25T04:51:01Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "215658000",
+   "nombre": "PS FRAMURA",
+   "bandera": "MT",
+   "tipo": "carga",
+   "eslora": 223.0,
+   "fluvial": false,
+   "calado": 6.4,
+   "destino": "RECALADA",
+   "desde": "2026-12-25T05:31:22Z",
+   "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 3,
  "rio": {
   "fecha": "2026-12-24",
   "altura": 4.95
