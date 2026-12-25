@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T23:51:01Z",
+ "actualizado": "2026-12-25T00:01:41Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -181,18 +181,6 @@
      "calado": 6.9,
      "destino": "RECALADA PILOT",
      "desde": "2026-12-24T13:11:00Z",
-     "desde_antes": false
-    },
-    {
-     "mmsi": "563348300",
-     "nombre": "GINGA PANTHER",
-     "bandera": "SG",
-     "tipo": "tanquero",
-     "eslora": 161.0,
-     "fluvial": false,
-     "calado": 6.7,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-24T22:50:57Z",
      "desde_antes": false
     }
    ]
@@ -513,15 +501,27 @@
    "nombre": "DON ARMANDO H",
    "bandera": "PY",
    "tipo": "carga",
-   "eslora": 43.0,
+   "eslora": 233.0,
    "fluvial": true,
    "calado": 2.4,
-   "destino": "SL",
+   "destino": "ASUNCION",
    "desde": "2026-12-24T23:20:58Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "538007659",
+   "nombre": "DISCOVERER",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 180.0,
+   "fluvial": false,
+   "calado": 6.0,
+   "destino": "ARSLO",
+   "desde": "2026-12-24T23:31:19Z",
    "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-24",
   "altura": 4.95
