@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T19:11:02Z",
+ "actualizado": "2026-12-25T19:21:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -181,6 +181,18 @@
      "calado": 10.5,
      "destino": "RIO GRANDE",
      "desde": "2026-12-24T13:11:00Z",
+     "desde_antes": false
+    },
+    {
+     "mmsi": "563348300",
+     "nombre": "GINGA PANTHER",
+     "bandera": "SG",
+     "tipo": "tanquero",
+     "eslora": 161.0,
+     "fluvial": false,
+     "calado": 6.7,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-24T22:50:57Z",
      "desde_antes": false
     }
    ]
@@ -382,6 +394,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "477410900",
+   "nombre": "BBG BEIHAI",
+   "bandera": "HK",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.0,
+   "destino": "AR ASO",
+   "desde": "2026-12-24T22:21:16Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "355174000",
    "nombre": "APOGEE SPIRIT",
    "bandera": "PA",
@@ -478,7 +502,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 3,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-24",
   "altura": 4.95
