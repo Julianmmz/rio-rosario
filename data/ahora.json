@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T18:10:56Z",
+ "actualizado": "2026-12-25T18:21:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -143,6 +143,25 @@
      "calado": 8.1,
      "destino": "ZONA COMUN",
      "desde": "2026-12-24T20:40:02Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "ypf-fluvial-san-lorenzo",
+   "nombre": "YPF Fluvial",
+   "localidad": "San Lorenzo",
+   "buques": [
+    {
+     "mmsi": "701123000",
+     "nombre": "EDUARDO V",
+     "bandera": "AR",
+     "tipo": "tanquero",
+     "eslora": 127.0,
+     "fluvial": false,
+     "calado": 7.9,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-25T17:41:03Z",
      "desde_antes": false
     }
    ]
@@ -471,7 +490,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 3,
+ "navegando": 2,
  "rio": {
   "fecha": "2026-12-24",
   "altura": 4.95
