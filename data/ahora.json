@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T01:31:20Z",
+ "actualizado": "2026-12-25T01:40:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -181,18 +181,6 @@
      "calado": 6.9,
      "destino": "RECALADA PILOT",
      "desde": "2026-12-24T13:11:00Z",
-     "desde_antes": false
-    },
-    {
-     "mmsi": "563348300",
-     "nombre": "GINGA PANTHER",
-     "bandera": "SG",
-     "tipo": "tanquero",
-     "eslora": 161.0,
-     "fluvial": false,
-     "calado": 6.7,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-24T22:50:57Z",
      "desde_antes": false
     }
    ]
@@ -398,6 +386,18 @@
    "calado": 9.1,
    "destino": "BRSSZ>ARROS",
    "desde": "2026-12-24T05:01:36Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "636018214",
+   "nombre": "VILLA DESTE",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 9.0,
+   "destino": "SAN LORENZO  AR",
+   "desde": "2026-12-24T06:11:02Z",
    "desde_antes": false
   },
   {
