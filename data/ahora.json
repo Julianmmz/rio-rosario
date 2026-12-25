@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T10:11:21Z",
+ "actualizado": "2026-12-25T10:21:05Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -286,18 +286,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "538005964",
-   "nombre": "MERCHIA",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 200.0,
-   "fluvial": false,
-   "calado": 7.4,
-   "destino": "AR.ROS",
-   "desde": "2026-12-23T02:41:04Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636023029",
    "nombre": "RED AZALEA",
    "bandera": "LR",
@@ -343,18 +331,6 @@
    "calado": 2.7,
    "destino": "SAN LORENZO",
    "desde": "2026-12-23T17:41:00Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "710001270",
-   "nombre": "MERCOSUL SANTOS",
-   "bandera": "BR",
-   "tipo": "carga",
-   "eslora": 210.0,
-   "fluvial": false,
-   "calado": 9.1,
-   "destino": "BRSSZ>ARROS",
-   "desde": "2026-12-24T05:01:36Z",
    "desde_antes": false
   },
   {
@@ -415,18 +391,6 @@
    "calado": 6.5,
    "destino": "AR SLO",
    "desde": "2026-12-24T21:11:02Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "477410900",
-   "nombre": "BBG BEIHAI",
-   "bandera": "HK",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.0,
-   "destino": "AR ASO",
-   "desde": "2026-12-24T22:21:16Z",
    "desde_antes": false
   },
   {
