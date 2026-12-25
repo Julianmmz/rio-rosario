@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T06:20:57Z",
+ "actualizado": "2026-12-25T06:31:32Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -286,6 +286,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006242",
+   "nombre": "JILGUERO 1",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 60.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "SAN NICOLASS",
+   "desde": "2026-12-23T05:01:39Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636023029",
    "nombre": "RED AZALEA",
    "bandera": "LR",
@@ -331,6 +343,18 @@
    "calado": 2.7,
    "destino": "SAN LORENZO",
    "desde": "2026-12-23T17:41:00Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "710001270",
+   "nombre": "MERCOSUL SANTOS",
+   "bandera": "BR",
+   "tipo": "carga",
+   "eslora": 210.0,
+   "fluvial": false,
+   "calado": 9.1,
+   "destino": "BRSSZ>ARROS",
+   "desde": "2026-12-24T05:01:36Z",
    "desde_antes": false
   },
   {
@@ -466,7 +490,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 2,
+ "navegando": 3,
  "rio": {
   "fecha": "2026-12-24",
   "altura": 4.95
