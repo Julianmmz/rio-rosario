@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T20:41:14Z",
+ "actualizado": "2026-12-25T20:51:13Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -319,6 +319,18 @@
    "calado": 6.8,
    "destino": "ARSLO",
    "desde": "2026-12-23T11:41:10Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "710001270",
+   "nombre": "MERCOSUL SANTOS",
+   "bandera": "BR",
+   "tipo": "carga",
+   "eslora": 210.0,
+   "fluvial": false,
+   "calado": 9.1,
+   "destino": "BRSSZ>ARROS",
+   "desde": "2026-12-24T05:01:36Z",
    "desde_antes": false
   },
   {
