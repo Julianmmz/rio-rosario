@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T00:10:57Z",
+ "actualizado": "2026-12-25T00:20:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -509,18 +509,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755125000",
-   "nombre": "DON ARMANDO H",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 233.0,
-   "fluvial": true,
-   "calado": 2.4,
-   "destino": "ASUNCION",
-   "desde": "2026-12-24T23:20:58Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538007659",
    "nombre": "DISCOVERER",
    "bandera": "MH",
@@ -533,7 +521,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-24",
   "altura": 4.95
