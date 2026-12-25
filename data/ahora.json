@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T00:01:41Z",
+ "actualizado": "2026-12-25T00:10:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -181,6 +181,18 @@
      "calado": 6.9,
      "destino": "RECALADA PILOT",
      "desde": "2026-12-24T13:11:00Z",
+     "desde_antes": false
+    },
+    {
+     "mmsi": "563348300",
+     "nombre": "GINGA PANTHER",
+     "bandera": "SG",
+     "tipo": "tanquero",
+     "eslora": 161.0,
+     "fluvial": false,
+     "calado": 6.7,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-24T22:50:57Z",
      "desde_antes": false
     }
    ]
