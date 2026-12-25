@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T16:31:29Z",
+ "actualizado": "2026-12-25T16:41:03Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -91,25 +91,6 @@
    ]
   },
   {
-   "id": "oil-combustibles-puerto-general-san-martin",
-   "nombre": "Oil Combustibles",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "248791000",
-     "nombre": "AYANE",
-     "bandera": "MT",
-     "tipo": "tanquero",
-     "eslora": 144.0,
-     "fluvial": false,
-     "calado": 6.5,
-     "destino": "CAMPANA",
-     "desde": "2026-12-22T17:50:57Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "cofco-international-argentina-s-a-puerto-general-san-martin",
    "nombre": "Cofco International Argentina S.A.",
    "localidad": "Puerto General San Martín",
@@ -181,25 +162,6 @@
      "calado": 6.9,
      "destino": "RECALADA PILOT",
      "desde": "2026-12-24T13:11:00Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cargill-argentina-alvear",
-   "nombre": "Cargill Argentina",
-   "localidad": "Alvear",
-   "buques": [
-    {
-     "mmsi": "235114799",
-     "nombre": "BERGE ANNUPURI",
-     "bandera": "GB",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.5,
-     "destino": "ARROS",
-     "desde": "2026-12-23T21:11:06Z",
      "desde_antes": false
     }
    ]
