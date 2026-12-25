@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T02:11:01Z",
+ "actualizado": "2026-12-25T02:21:13Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -182,18 +182,6 @@
      "destino": "RECALADA PILOT",
      "desde": "2026-12-24T13:11:00Z",
      "desde_antes": false
-    },
-    {
-     "mmsi": "563348300",
-     "nombre": "GINGA PANTHER",
-     "bandera": "SG",
-     "tipo": "tanquero",
-     "eslora": 161.0,
-     "fluvial": false,
-     "calado": 6.7,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-24T22:50:57Z",
-     "desde_antes": false
     }
    ]
   },
@@ -212,25 +200,6 @@
      "calado": 6.5,
      "destino": "ARROS",
      "desde": "2026-12-23T21:11:06Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
-   "buques": [
-    {
-     "mmsi": "353321000",
-     "nombre": "GHALA",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 183.0,
-     "fluvial": false,
-     "calado": 6.8,
-     "destino": "AR_SLO",
-     "desde": "2026-12-24T17:01:36Z",
      "desde_antes": false
     }
    ]
