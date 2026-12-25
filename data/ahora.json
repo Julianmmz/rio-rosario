@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T11:11:13Z",
+ "actualizado": "2026-12-25T11:21:04Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -286,6 +286,30 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006242",
+   "nombre": "JILGUERO 1",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 60.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "SAN NICOLASS",
+   "desde": "2026-12-23T05:01:39Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "636023029",
+   "nombre": "RED AZALEA",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 199.0,
+   "fluvial": false,
+   "calado": 6.9,
+   "destino": "AR SLO",
+   "desde": "2026-12-23T06:11:02Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "352006836",
    "nombre": "SANDPIPER",
    "bandera": "PA",
@@ -490,7 +514,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 2,
+ "navegando": 3,
  "rio": {
   "fecha": "2026-12-24",
   "altura": 4.95
