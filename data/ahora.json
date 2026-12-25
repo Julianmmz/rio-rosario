@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T01:51:10Z",
+ "actualizado": "2026-12-25T02:01:42Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -212,6 +212,25 @@
      "calado": 6.5,
      "destino": "ARROS",
      "desde": "2026-12-23T21:11:06Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
+   "nombre": "Punta Alvear - Cargill Argentina S.A.",
+   "localidad": "Pueblo Esther",
+   "buques": [
+    {
+     "mmsi": "353321000",
+     "nombre": "GHALA",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 183.0,
+     "fluvial": false,
+     "calado": 6.8,
+     "destino": "AR_SLO",
+     "desde": "2026-12-24T17:01:36Z",
      "desde_antes": false
     }
    ]
