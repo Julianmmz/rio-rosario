@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T23:10:59Z",
+ "actualizado": "2026-12-25T23:21:00Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -387,6 +387,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "477410900",
+   "nombre": "BBG BEIHAI",
+   "bandera": "HK",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.0,
+   "destino": "AR ASO",
+   "desde": "2026-12-24T22:21:16Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "355174000",
    "nombre": "APOGEE SPIRIT",
    "bandera": "PA",
@@ -432,6 +444,18 @@
    "calado": 6.8,
    "destino": "ARSLO",
    "desde": "2026-12-25T03:21:04Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "636020763",
+   "nombre": "STAR ELIZABETH",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.2,
+   "destino": "AR SLO",
+   "desde": "2026-12-25T04:51:01Z",
    "desde_antes": false
   },
   {
