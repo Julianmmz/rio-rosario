@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T07:41:00Z",
+ "actualizado": "2026-12-25T07:51:10Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -488,9 +488,21 @@
    "destino": "RECALADA",
    "desde": "2026-12-25T05:31:22Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "352006561",
+   "nombre": "UM KANDA",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.4,
+   "destino": "ARROS",
+   "desde": "2026-12-25T07:21:05Z",
+   "desde_antes": false
   }
  ],
- "navegando": 3,
+ "navegando": 2,
  "rio": {
   "fecha": "2026-12-24",
   "altura": 4.95
