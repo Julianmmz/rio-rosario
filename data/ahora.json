@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T09:21:00Z",
+ "actualizado": "2026-12-25T09:31:25Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -186,25 +186,6 @@
    ]
   },
   {
-   "id": "cargill-argentina-alvear",
-   "nombre": "Cargill Argentina",
-   "localidad": "Alvear",
-   "buques": [
-    {
-     "mmsi": "235114799",
-     "nombre": "BERGE ANNUPURI",
-     "bandera": "GB",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.5,
-     "destino": "ARROS",
-     "desde": "2026-12-23T21:11:06Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
    "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
    "localidad": "Puerto Arroyo Seco",
@@ -346,18 +327,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "710001270",
-   "nombre": "MERCOSUL SANTOS",
-   "bandera": "BR",
-   "tipo": "carga",
-   "eslora": 210.0,
-   "fluvial": false,
-   "calado": 9.1,
-   "destino": "BRSSZ>ARROS",
-   "desde": "2026-12-24T05:01:36Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636018214",
    "nombre": "VILLA DESTE",
    "bandera": "LR",
@@ -415,18 +384,6 @@
    "calado": 6.5,
    "destino": "AR SLO",
    "desde": "2026-12-24T21:11:02Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "477410900",
-   "nombre": "BBG BEIHAI",
-   "bandera": "HK",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.0,
-   "destino": "AR ASO",
-   "desde": "2026-12-24T22:21:16Z",
    "desde_antes": false
   },
   {
