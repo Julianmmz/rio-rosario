@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T20:01:33Z",
+ "actualizado": "2026-12-26T20:11:11Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -184,25 +184,6 @@
      "desde_antes": false
     }
    ]
-  },
-  {
-   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
-   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
-   "localidad": "Puerto Arroyo Seco",
-   "buques": [
-    {
-     "mmsi": "352246000",
-     "nombre": "NEW ENDEAVOR",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 6.3,
-     "destino": "RECALADA PS",
-     "desde": "2026-12-24T03:31:19Z",
-     "desde_antes": false
-    }
-   ]
   }
  ],
  "fondeados": [
@@ -315,6 +296,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "355174000",
+   "nombre": "APOGEE SPIRIT",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 171.0,
+   "fluvial": false,
+   "calado": 5.1,
+   "destino": "ARROS",
+   "desde": "2026-12-24T22:50:57Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "538010590",
    "nombre": "PACIFIC ETERNITY",
    "bandera": "MH",
@@ -363,18 +356,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "255915951",
-   "nombre": "TRUE PRESTIGE",
-   "bandera": "PT",
-   "tipo": "carga",
-   "eslora": 175.0,
-   "fluvial": false,
-   "calado": 6.0,
-   "destino": "ROSARIO",
-   "desde": "2026-12-26T13:41:00Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701001056",
    "nombre": "ENRICO H",
    "bandera": "AR",
@@ -399,7 +380,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-26",
   "altura": 5.01
