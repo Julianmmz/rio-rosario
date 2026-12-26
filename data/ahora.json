@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T08:41:01Z",
+ "actualizado": "2026-12-26T08:50:59Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -167,25 +167,6 @@
    ]
   },
   {
-   "id": "ypf-fluvial-san-lorenzo",
-   "nombre": "YPF Fluvial",
-   "localidad": "San Lorenzo",
-   "buques": [
-    {
-     "mmsi": "701123000",
-     "nombre": "EDUARDO V",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 127.0,
-     "fluvial": false,
-     "calado": 7.9,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-25T17:41:03Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "a-c-a-san-lorenzo-san-lorenzo",
    "nombre": "A.C.A. San Lorenzo",
    "localidad": "San Lorenzo",
@@ -200,25 +181,6 @@
      "calado": 7.0,
      "destino": "GHTKD>ARSLO",
      "desde": "2026-12-26T03:01:39Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
-   "buques": [
-    {
-     "mmsi": "353321000",
-     "nombre": "GHALA",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 183.0,
-     "fluvial": false,
-     "calado": 6.8,
-     "destino": "AR_SLO",
-     "desde": "2026-12-24T17:01:36Z",
      "desde_antes": false
     }
    ]
@@ -492,7 +454,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 3,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-24",
   "altura": 4.95
