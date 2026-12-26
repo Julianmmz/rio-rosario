@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T11:31:22Z",
+ "actualizado": "2026-12-26T11:41:02Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -224,25 +224,6 @@
    ]
   },
   {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
-   "buques": [
-    {
-     "mmsi": "353321000",
-     "nombre": "GHALA",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 183.0,
-     "fluvial": false,
-     "calado": 6.8,
-     "destino": "AR_SLO",
-     "desde": "2026-12-24T17:01:36Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
    "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
    "localidad": "Puerto Arroyo Seco",
@@ -260,28 +241,21 @@
      "desde_antes": false
     }
    ]
-  },
-  {
-   "id": "zona-franca-santafesina-villa-constitucion",
-   "nombre": "Zona Franca Santafesina",
-   "localidad": "Villa Constitución",
-   "buques": [
-    {
-     "mmsi": "255727000",
-     "nombre": "NANJING CONFIDENCE",
-     "bandera": "PT",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.3,
-     "destino": "AR VCN",
-     "desde": "2026-12-23T01:11:02Z",
-     "desde_antes": false
-    }
-   ]
   }
  ],
  "fondeados": [
+  {
+   "mmsi": "755056000",
+   "nombre": "RE KYRIOS",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 397.0,
+   "fluvial": true,
+   "calado": 2.9,
+   "destino": "ASUNCION",
+   "desde": "2026-12-14T03:40:55Z",
+   "desde_antes": false
+  },
   {
    "mmsi": "538011258",
    "nombre": "CHRISEA",
@@ -460,18 +434,6 @@
    "calado": 5.1,
    "destino": "ARROS",
    "desde": "2026-12-24T22:50:57Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "725001045",
-   "nombre": "SPL ATACAMA",
-   "bandera": "CL",
-   "tipo": "carga",
-   "eslora": 180.0,
-   "fluvial": false,
-   "calado": 6.0,
-   "destino": "ROSARIO",
-   "desde": "2026-12-24T23:01:50Z",
    "desde_antes": false
   },
   {
