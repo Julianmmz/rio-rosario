@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T02:01:41Z",
+ "actualizado": "2026-12-26T02:10:59Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -293,6 +293,18 @@
    "calado": 9.0,
    "destino": "SAN LORENZO  AR",
    "desde": "2026-12-24T06:11:02Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "538008100",
+   "nombre": "DIAMANTI",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 6.7,
+   "destino": "RECALADA",
+   "desde": "2026-12-24T06:50:59Z",
    "desde_antes": false
   },
   {
