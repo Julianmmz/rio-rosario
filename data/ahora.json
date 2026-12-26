@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T09:41:05Z",
+ "actualizado": "2026-12-26T09:51:05Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -167,25 +167,6 @@
    ]
   },
   {
-   "id": "ypf-fluvial-san-lorenzo",
-   "nombre": "YPF Fluvial",
-   "localidad": "San Lorenzo",
-   "buques": [
-    {
-     "mmsi": "701123000",
-     "nombre": "EDUARDO V",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 127.0,
-     "fluvial": false,
-     "calado": 7.9,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-25T17:41:03Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "a-c-a-san-lorenzo-san-lorenzo",
    "nombre": "A.C.A. San Lorenzo",
    "localidad": "San Lorenzo",
@@ -219,6 +200,25 @@
      "calado": 7.0,
      "destino": "SAN LORENJO",
      "desde": "2026-12-26T03:41:05Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "cargill-argentina-alvear",
+   "nombre": "Cargill Argentina",
+   "localidad": "Alvear",
+   "buques": [
+    {
+     "mmsi": "755042000",
+     "nombre": "RE ASUNCION",
+     "bandera": "PY",
+     "tipo": "tanquero",
+     "eslora": 106.0,
+     "fluvial": true,
+     "calado": 2.6,
+     "destino": "TRES FRONTERAS",
+     "desde": "2026-12-26T09:21:01Z",
      "desde_antes": false
     }
    ]
@@ -559,7 +559,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 3,
  "rio": {
   "fecha": "2026-12-24",
   "altura": 4.95
