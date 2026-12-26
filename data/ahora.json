@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T11:41:02Z",
+ "actualizado": "2026-12-26T11:51:10Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -86,25 +86,6 @@
      "calado": 6.3,
      "destino": "BR RIO X AR SLO",
      "desde": "2026-12-24T15:31:22Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin",
-   "nombre": "CARGILL Argentina S.A. - Terminal Quebracho",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "352001914",
-     "nombre": "ST. OLGA",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 169.0,
-     "fluvial": false,
-     "calado": 5.6,
-     "destino": "AR SLO",
-     "desde": "2026-12-22T00:31:18Z",
      "desde_antes": false
     }
    ]
@@ -238,6 +219,25 @@
      "calado": 6.3,
      "destino": "RECALADA PS",
      "desde": "2026-12-24T03:31:19Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "zona-franca-santafesina-villa-constitucion",
+   "nombre": "Zona Franca Santafesina",
+   "localidad": "Villa Constitución",
+   "buques": [
+    {
+     "mmsi": "255727000",
+     "nombre": "NANJING CONFIDENCE",
+     "bandera": "PT",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.3,
+     "destino": "AR VCN",
+     "desde": "2026-12-23T01:11:02Z",
      "desde_antes": false
     }
    ]
@@ -443,7 +443,7 @@
    "tipo": "carga",
    "eslora": 180.0,
    "fluvial": false,
-   "calado": 6.0,
+   "calado": 6.2,
    "destino": "ARSLO",
    "desde": "2026-12-24T23:31:19Z",
    "desde_antes": false
@@ -506,18 +506,6 @@
    "calado": 3.3,
    "destino": "KM 376",
    "desde": "2026-12-26T10:01:33Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "477754600",
-   "nombre": "MAERSK VENEZIA",
-   "bandera": "HK",
-   "tipo": "carga",
-   "eslora": 187.0,
-   "fluvial": false,
-   "calado": 9.2,
-   "destino": "ARROS",
-   "desde": "2026-12-26T10:21:01Z",
    "desde_antes": false
   }
  ],
