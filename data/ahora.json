@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T06:11:00Z",
+ "actualizado": "2026-12-26T06:20:59Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -205,20 +205,20 @@
    ]
   },
   {
-   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
-   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
-   "localidad": "Puerto Arroyo Seco",
+   "id": "zona-franca-santafesina-villa-constitucion",
+   "nombre": "Zona Franca Santafesina",
+   "localidad": "Villa Constitución",
    "buques": [
     {
-     "mmsi": "352246000",
-     "nombre": "NEW ENDEAVOR",
-     "bandera": "PA",
+     "mmsi": "255727000",
+     "nombre": "NANJING CONFIDENCE",
+     "bandera": "PT",
      "tipo": "carga",
-     "eslora": 229.0,
+     "eslora": 180.0,
      "fluvial": false,
      "calado": 6.3,
-     "destino": "RECALADA PS",
-     "desde": "2026-12-24T03:31:19Z",
+     "destino": "AR VCN",
+     "desde": "2026-12-23T01:11:02Z",
      "desde_antes": false
     }
    ]
@@ -307,18 +307,6 @@
    "calado": 6.8,
    "destino": "ARSLO",
    "desde": "2026-12-23T11:41:10Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "538008100",
-   "nombre": "DIAMANTI",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 6.7,
-   "destino": "RECALADA",
-   "desde": "2026-12-24T06:50:59Z",
    "desde_antes": false
   },
   {
