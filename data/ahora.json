@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T02:50:58Z",
+ "actualizado": "2026-12-26T03:01:39Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -143,25 +143,6 @@
      "calado": 8.1,
      "destino": "ZONA COMUN",
      "desde": "2026-12-24T20:40:02Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "249191000",
-     "nombre": "TOINY",
-     "bandera": "MT",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 10.5,
-     "destino": "RIO GRANDE",
-     "desde": "2026-12-24T13:11:00Z",
      "desde_antes": false
     }
    ]
@@ -404,7 +385,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 3,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-24",
   "altura": 4.95
