@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T00:51:08Z",
+ "actualizado": "2026-12-26T01:01:36Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -267,18 +267,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "538005964",
-   "nombre": "MERCHIA",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 200.0,
-   "fluvial": false,
-   "calado": 7.4,
-   "destino": "AR.ROS",
-   "desde": "2026-12-23T02:41:04Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636023029",
    "nombre": "RED AZALEA",
    "bandera": "LR",
@@ -324,18 +312,6 @@
    "calado": 9.0,
    "destino": "SAN LORENZO  AR",
    "desde": "2026-12-24T06:11:02Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "538008100",
-   "nombre": "DIAMANTI",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 6.7,
-   "destino": "RECALADA",
-   "desde": "2026-12-24T06:50:59Z",
    "desde_antes": false
   },
   {
