@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T04:40:59Z",
+ "actualizado": "2026-12-26T04:51:02Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -410,6 +410,18 @@
    "calado": 6.8,
    "destino": "ARSLO",
    "desde": "2026-12-25T03:21:04Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "636020763",
+   "nombre": "STAR ELIZABETH",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.2,
+   "destino": "AR SLO",
+   "desde": "2026-12-25T04:51:01Z",
    "desde_antes": false
   },
   {
