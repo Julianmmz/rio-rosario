@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T09:11:03Z",
+ "actualizado": "2026-12-26T09:21:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -86,6 +86,25 @@
      "calado": 6.3,
      "destino": "BR RIO X AR SLO",
      "desde": "2026-12-24T15:31:22Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin",
+   "nombre": "CARGILL Argentina S.A. - Terminal Quebracho",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "352001914",
+     "nombre": "ST. OLGA",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 169.0,
+     "fluvial": false,
+     "calado": 5.6,
+     "destino": "AR SLO",
+     "desde": "2026-12-22T00:31:18Z",
      "desde_antes": false
     }
    ]
@@ -394,6 +413,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "725001045",
+   "nombre": "SPL ATACAMA",
+   "bandera": "CL",
+   "tipo": "carga",
+   "eslora": 180.0,
+   "fluvial": false,
+   "calado": 6.0,
+   "destino": "ROSARIO",
+   "desde": "2026-12-24T23:01:50Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "538007659",
    "nombre": "DISCOVERER",
    "bandera": "MH",
@@ -451,18 +482,6 @@
    "calado": 7.4,
    "destino": "ARROS",
    "desde": "2026-12-25T07:21:05Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "538013332",
-   "nombre": "LIMA TRADER",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 190.0,
-   "fluvial": false,
-   "calado": 6.2,
-   "destino": "ROSARIO",
-   "desde": "2026-12-26T08:41:01Z",
    "desde_antes": false
   }
  ],
