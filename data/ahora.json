@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T17:31:23Z",
+ "actualizado": "2026-12-26T17:41:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -444,6 +444,18 @@
    "calado": 2.5,
    "destino": "SAN LORENZO",
    "desde": "2026-12-26T14:11:03Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701138000",
+   "nombre": "POLARIS",
+   "bandera": "AR",
+   "tipo": "tanquero",
+   "eslora": 128.0,
+   "fluvial": false,
+   "calado": 7.2,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-26T17:01:40Z",
    "desde_antes": false
   }
  ],
