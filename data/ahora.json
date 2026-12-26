@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T20:47:19Z",
+ "actualizado": "2026-12-26T20:51:02Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -301,18 +301,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "352006561",
-   "nombre": "UM KANDA",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.4,
-   "destino": "ARROS",
-   "desde": "2026-12-25T07:21:05Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538012927",
    "nombre": "DELIGHT DIVA",
    "bandera": "MH",
@@ -359,9 +347,21 @@
    "destino": "SAN LORENZO",
    "desde": "2026-12-26T14:11:03Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "219382000",
+   "nombre": "MAERSK CYPRUS",
+   "bandera": "DK",
+   "tipo": "tanquero",
+   "eslora": 183.0,
+   "fluvial": false,
+   "calado": 9.2,
+   "destino": "ARSLO",
+   "desde": "2026-12-26T20:21:02Z",
+   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-26",
   "altura": 5.01
