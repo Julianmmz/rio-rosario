@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T00:31:24Z",
+ "actualizado": "2026-12-26T00:41:03Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -72,6 +72,25 @@
    ]
   },
   {
+   "id": "cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin",
+   "nombre": "CARGILL Argentina S.A. - Terminal Quebracho",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "352001914",
+     "nombre": "ST. OLGA",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 169.0,
+     "fluvial": false,
+     "calado": 5.6,
+     "destino": "AR SLO",
+     "desde": "2026-12-22T00:31:18Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "cofco-international-argentina-s-a-puerto-general-san-martin",
    "nombre": "Cofco International Argentina S.A.",
    "localidad": "Puerto General San Martín",
@@ -129,6 +148,25 @@
    ]
   },
   {
+   "id": "ypf-fluvial-san-lorenzo",
+   "nombre": "YPF Fluvial",
+   "localidad": "San Lorenzo",
+   "buques": [
+    {
+     "mmsi": "701123000",
+     "nombre": "EDUARDO V",
+     "bandera": "AR",
+     "tipo": "tanquero",
+     "eslora": 127.0,
+     "fluvial": false,
+     "calado": 7.9,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-25T17:41:03Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "molinos-agro-fray-luis-beltran",
    "nombre": "Molinos Agro",
    "localidad": "Fray Luis Beltran",
@@ -162,25 +200,6 @@
      "calado": 6.3,
      "destino": "RECALADA PS",
      "desde": "2026-12-24T03:31:19Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "zona-franca-santafesina-villa-constitucion",
-   "nombre": "Zona Franca Santafesina",
-   "localidad": "Villa Constitución",
-   "buques": [
-    {
-     "mmsi": "255727000",
-     "nombre": "NANJING CONFIDENCE",
-     "bandera": "PT",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.3,
-     "destino": "AR VCN",
-     "desde": "2026-12-23T01:11:02Z",
      "desde_antes": false
     }
    ]
@@ -248,6 +267,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "538005964",
+   "nombre": "MERCHIA",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 200.0,
+   "fluvial": false,
+   "calado": 7.4,
+   "destino": "AR.ROS",
+   "desde": "2026-12-23T02:41:04Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636023029",
    "nombre": "RED AZALEA",
    "bandera": "LR",
@@ -293,6 +324,18 @@
    "calado": 9.0,
    "destino": "SAN LORENZO  AR",
    "desde": "2026-12-24T06:11:02Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "538008100",
+   "nombre": "DIAMANTI",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 6.7,
+   "destino": "RECALADA",
+   "desde": "2026-12-24T06:50:59Z",
    "desde_antes": false
   },
   {
