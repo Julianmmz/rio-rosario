@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T17:21:04Z",
+ "actualizado": "2026-12-26T17:31:23Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -419,6 +419,18 @@
    "fluvial": false,
    "calado": 6.4,
    "destino": "AR SLO",
+   "desde": "2026-12-26T13:41:00Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "255915951",
+   "nombre": "TRUE PRESTIGE",
+   "bandera": "PT",
+   "tipo": "carga",
+   "eslora": 175.0,
+   "fluvial": false,
+   "calado": 6.0,
+   "destino": "ROSARIO",
    "desde": "2026-12-26T13:41:00Z",
    "desde_antes": false
   },
