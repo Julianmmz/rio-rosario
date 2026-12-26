@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T08:50:59Z",
+ "actualizado": "2026-12-26T09:01:36Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -91,25 +91,6 @@
    ]
   },
   {
-   "id": "cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin",
-   "nombre": "CARGILL Argentina S.A. - Terminal Quebracho",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "352001914",
-     "nombre": "ST. OLGA",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 169.0,
-     "fluvial": false,
-     "calado": 5.6,
-     "destino": "AR SLO",
-     "desde": "2026-12-22T00:31:18Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "cofco-international-argentina-s-a-puerto-general-san-martin",
    "nombre": "Cofco International Argentina S.A.",
    "localidad": "Puerto General San Martín",
@@ -162,6 +143,25 @@
      "calado": 8.1,
      "destino": "ZONA COMUN",
      "desde": "2026-12-24T20:40:02Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "ypf-fluvial-san-lorenzo",
+   "nombre": "YPF Fluvial",
+   "localidad": "San Lorenzo",
+   "buques": [
+    {
+     "mmsi": "701123000",
+     "nombre": "EDUARDO V",
+     "bandera": "AR",
+     "tipo": "tanquero",
+     "eslora": 127.0,
+     "fluvial": false,
+     "calado": 7.9,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-25T17:41:03Z",
      "desde_antes": false
     }
    ]
