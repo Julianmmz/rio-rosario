@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T18:41:00Z",
+ "actualizado": "2026-12-26T18:51:11Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -243,18 +243,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "636023029",
-   "nombre": "RED AZALEA",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 199.0,
-   "fluvial": false,
-   "calado": 6.9,
-   "destino": "AR ROS",
-   "desde": "2026-12-23T06:11:02Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "311001182",
    "nombre": "AFRICAN ROADRUNNER",
    "bandera": "BS",
@@ -276,6 +264,18 @@
    "calado": 9.0,
    "destino": "SAN LORENZO  AR",
    "desde": "2026-12-24T06:11:02Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "538008100",
+   "nombre": "DIAMANTI",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 6.7,
+   "destino": "RECALADA",
+   "desde": "2026-12-24T06:50:59Z",
    "desde_antes": false
   },
   {
@@ -375,6 +375,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006297",
+   "nombre": "ANTONIO MARIA FERRO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 45.0,
+   "fluvial": true,
+   "calado": 3.3,
+   "destino": "KM 376",
+   "desde": "2026-12-26T10:01:33Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636022366",
    "nombre": "NEW LEADER",
    "bandera": "LR",
@@ -383,6 +395,18 @@
    "fluvial": false,
    "calado": 6.4,
    "destino": "AR SLO",
+   "desde": "2026-12-26T13:41:00Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "255915951",
+   "nombre": "TRUE PRESTIGE",
+   "bandera": "PT",
+   "tipo": "carga",
+   "eslora": 175.0,
+   "fluvial": false,
+   "calado": 6.0,
+   "destino": "ROSARIO",
    "desde": "2026-12-26T13:41:00Z",
    "desde_antes": false
   },
@@ -425,7 +449,7 @@
  ],
  "navegando": 3,
  "rio": {
-  "fecha": "2026-12-24",
-  "altura": 4.95
+  "fecha": "2026-12-26",
+  "altura": 5.01
  }
 }
