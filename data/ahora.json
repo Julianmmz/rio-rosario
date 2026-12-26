@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T19:40:59Z",
+ "actualizado": "2026-12-26T19:51:00Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -162,6 +162,25 @@
      "calado": 5.5,
      "destino": "LA PLATA",
      "desde": "2026-12-24T20:40:02Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "ypf-fluvial-san-lorenzo",
+   "nombre": "YPF Fluvial",
+   "localidad": "San Lorenzo",
+   "buques": [
+    {
+     "mmsi": "701123000",
+     "nombre": "EDUARDO V",
+     "bandera": "AR",
+     "tipo": "tanquero",
+     "eslora": 127.0,
+     "fluvial": false,
+     "calado": 7.9,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-25T17:41:03Z",
      "desde_antes": false
     }
    ]
@@ -363,18 +382,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006297",
-   "nombre": "ANTONIO MARIA FERRO",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 45.0,
-   "fluvial": true,
-   "calado": 3.3,
-   "destino": "KM 376",
-   "desde": "2026-12-26T10:01:33Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636022366",
    "nombre": "NEW LEADER",
    "bandera": "LR",
@@ -421,21 +428,9 @@
    "destino": "SAN LORENZO",
    "desde": "2026-12-26T17:01:40Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 60.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-26T17:41:01Z",
-   "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-26",
   "altura": 5.01
