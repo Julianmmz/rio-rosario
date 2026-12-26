@@ -128,7 +128,7 @@ mmsi,imo,nombre,bandera,tipo_ais,eslora,fluvial,llegada,llegada_vista,salida,sal
 755707081,,IB ENCARNACION,PY,79,399,si,2026-12-18T13:01:37Z,si,2026-12-19T15:20:57Z,si,espera,,,,2.9,2.9,NUEVA PALMIRA
 701124000,9452816,JULIO A,AR,89,120,no,2026-12-18T17:20:56Z,si,2026-12-18T22:01:30Z,si,transito,,,,5.2,5.2,DOCK SUD
 701006915,,EL LIBERTADOR,AR,70,47,si,2026-12-18T19:50:57Z,si,2026-12-18T20:31:14Z,no,espera,,,,6,6,KM 352
-755024000,,CAVALIER XII,PY,88,209,si,2026-12-18T19:50:57Z,si,,no,espera,,,,2.7,2.7,SAN LORENZO
+755024000,,CAVALIER XII,PY,88,209,si,2026-12-18T19:50:57Z,si,2026-12-25T18:01:38Z,si,espera,,,,2.7,2.7,SAN LORENZO
 755004433,,SHEILA J,PY,,320,si,2026-12-18T20:31:14Z,si,2026-12-19T13:10:57Z,si,transito,,,,10.9,10.9,SAN_ANTONIO Y ESC.
 755154000,9051997,TEHIA,PY,71,,no,2026-12-18T20:51:03Z,si,2026-12-19T04:40:55Z,si,transito,,,,3.2,3.2,ASUNCION
 701006760,9813319,ALBERTO V,AR,80,114,no,2026-12-18T21:01:35Z,si,2026-12-19T06:50:58Z,si,transito,,,,3.4,3.4,SANTA FE
@@ -170,7 +170,7 @@ mmsi,imo,nombre,bandera,tipo_ais,eslora,fluvial,llegada,llegada_vista,salida,sal
 755075000,,IMPALA CAMPANA.,PY,89,296,si,2026-12-21T10:01:35Z,si,2026-12-21T17:11:13Z,si,transito,,,,2.8,2.8,SAN PEDRO KM 238
 538011512,1043619,DUBAI NATURE,MH,71,199,no,2026-12-21T10:20:55Z,si,,no,carga,cofco-international-argentina-s-a-timbues,34.7,67.7,7.1,7.1,AR SLO
 255727000,9769697,NANJING CONFIDENCE,PT,70,180,no,2026-12-21T11:01:38Z,si,,no,carga,zona-franca-santafesina-villa-constitucion,36.5,70.8,6.3,6.3,AR VCN
-249191000,1050155,TOINY,MT,70,229,no,2026-12-21T11:50:57Z,si,,no,carga,molinos-agro-fray-luis-beltran|aceitera-vicentin-fray-luis-beltran,5.5,97.0,6.9,10.5,RIO GRANDE
+249191000,1050155,TOINY,MT,70,229,no,2026-12-21T11:50:57Z,si,,no,carga,molinos-agro-fray-luis-beltran|aceitera-vicentin-fray-luis-beltran,5.5,97.1,6.9,10.5,RIO GRANDE
 352001914,9493224,ST. OLGA,PA,79,169,no,2026-12-21T12:31:17Z,si,,no,carga,cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin,5.3,95.5,5.6,5.6,AR SLO
 563348300,9379985,GINGA PANTHER,SG,89,161,no,2026-12-21T14:20:58Z,si,,no,carga,molinos-agro-fray-luis-beltran,74.8,25.2,6.5,6.7,SAN LORENZO
 755004318,,NAUTIC TWIN,PY,,120,si,2026-12-21T15:01:32Z,si,2026-12-21T20:31:34Z,si,transito,,,,2.8,2.8,ASUNCION
@@ -207,7 +207,7 @@ mmsi,imo,nombre,bandera,tipo_ais,eslora,fluvial,llegada,llegada_vista,salida,sal
 755042000,,RE ASUNCION,PY,82,106,si,2026-12-24T09:31:25Z,si,2026-12-24T10:21:22Z,no,carga,cargill-argentina-alvear,0.0,0.8,2.6,2.6,TRES FRONTERAS
 477410900,9847396,BBG BEIHAI,HK,70,229,no,2026-12-24T13:40:57Z,si,,no,espera,,,,7,7,AR ASO
 725001045,9580156,SPL ATACAMA,CL,70,180,no,2026-12-24T14:31:19Z,si,2026-12-24T16:10:57Z,si,transito,,,,6.3,6,ROSARIO
-701170000,9477775,MAKENITA H,AR,85,151,no,2026-12-24T14:41:01Z,si,,no,carga,terminal-chacabuco-ypf-argentina-puerto-general-san-martin,0.0,27.3,8.1,8.1,ZONA COMUN
+701170000,9477775,MAKENITA H,AR,85,151,no,2026-12-24T14:41:01Z,si,,no,carga,terminal-chacabuco-ypf-argentina-puerto-general-san-martin,0.0,27.4,8.1,8.1,ZONA COMUN
 636015849,9491240,MYKONOS SEAS,LR,70,190,no,2026-12-24T16:31:17Z,si,,no,espera,,,,6.5,6.5,AR SLO
 355174000,9561875,APOGEE SPIRIT,PA,70,171,no,2026-12-24T16:50:59Z,si,,no,espera,,,,5.6,5.1,ARROS
 755004432,7922324,VICKY B,PY,72,103,no,2026-12-24T17:40:59Z,si,2026-12-25T08:31:33Z,si,transito,,,,3.2,3.2,ASUNCION
