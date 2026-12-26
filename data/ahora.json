@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T07:51:00Z",
+ "actualizado": "2026-12-26T08:01:33Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -377,6 +377,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "563209700",
+   "nombre": "MOUNT HOOD",
+   "bandera": "SG",
+   "tipo": "carga",
+   "eslora": 183.0,
+   "fluvial": false,
+   "calado": 5.9,
+   "destino": "ARSLO",
+   "desde": "2026-12-24T13:01:38Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "636015849",
    "nombre": "MYKONOS SEAS",
    "bandera": "LR",
@@ -410,6 +422,18 @@
    "calado": 5.1,
    "destino": "ARROS",
    "desde": "2026-12-24T22:50:57Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "725001045",
+   "nombre": "SPL ATACAMA",
+   "bandera": "CL",
+   "tipo": "carga",
+   "eslora": 180.0,
+   "fluvial": false,
+   "calado": 6.0,
+   "destino": "ROSARIO",
+   "desde": "2026-12-24T23:01:50Z",
    "desde_antes": false
   },
   {
@@ -473,7 +497,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 3,
+ "navegando": 2,
  "rio": {
   "fecha": "2026-12-24",
   "altura": 4.95
