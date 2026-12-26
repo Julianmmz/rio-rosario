@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T12:31:22Z",
+ "actualizado": "2026-12-26T12:41:02Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -440,9 +440,33 @@
    "destino": "ARSLO",
    "desde": "2026-12-26T09:11:03Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006297",
+   "nombre": "ANTONIO MARIA FERRO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 45.0,
+   "fluvial": true,
+   "calado": 3.3,
+   "destino": "KM 376",
+   "desde": "2026-12-26T10:01:33Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "215658000",
+   "nombre": "PS FRAMURA",
+   "bandera": "MT",
+   "tipo": "carga",
+   "eslora": 223.0,
+   "fluvial": false,
+   "calado": 6.4,
+   "destino": "ARROS",
+   "desde": "2026-12-26T12:01:47Z",
+   "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-24",
   "altura": 4.95
