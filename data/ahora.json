@@ -1,7 +1,26 @@
 {
- "actualizado": "2026-12-26T04:31:26Z",
+ "actualizado": "2026-12-26T04:40:59Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
+  {
+   "id": "renova-oliveros",
+   "nombre": "Renova",
+   "localidad": "Oliveros",
+   "buques": [
+    {
+     "mmsi": "538010447",
+     "nombre": "ATLANTIC PRESTIGE",
+     "bandera": "MH",
+     "tipo": "carga",
+     "eslora": 200.0,
+     "fluvial": false,
+     "calado": 7.1,
+     "destino": "AR SLO",
+     "desde": "2026-12-26T04:01:37Z",
+     "desde_antes": false
+    }
+   ]
+  },
   {
    "id": "louis-dreyfus-commodities-oliveros",
    "nombre": "Louis Dreyfus Commodities",
@@ -310,6 +329,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "538008100",
+   "nombre": "DIAMANTI",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 6.7,
+   "destino": "RECALADA",
+   "desde": "2026-12-24T06:50:59Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "352002033",
    "nombre": "COOL BREEZE",
    "bandera": "PA",
@@ -394,7 +425,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-24",
   "altura": 4.95
