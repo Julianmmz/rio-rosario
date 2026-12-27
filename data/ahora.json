@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T08:31:20Z",
+ "actualizado": "2026-12-27T08:41:03Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -143,25 +143,6 @@
      "calado": 7.0,
      "destino": "GHTKD>ARSLO",
      "desde": "2026-12-26T03:01:39Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "aceitera-vicentin-fray-luis-beltran",
-   "nombre": "Aceitera Vicentín",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "352006836",
-     "nombre": "SANDPIPER",
-     "bandera": "PA",
-     "tipo": "tanquero",
-     "eslora": 159.0,
-     "fluvial": false,
-     "calado": 7.0,
-     "destino": "SAN LORENJO",
-     "desde": "2026-12-26T03:41:05Z",
      "desde_antes": false
     }
    ]
@@ -394,6 +375,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "353321000",
+   "nombre": "GHALA",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 183.0,
+   "fluvial": false,
+   "calado": 6.8,
+   "destino": "AR_SLO",
+   "desde": "2026-12-27T03:51:00Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "755075000",
    "nombre": "IMPALA CAMPANA.",
    "bandera": "PY",
@@ -418,7 +411,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-26",
   "altura": 5.01
