@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T22:01:35Z",
+ "actualizado": "2026-12-27T22:10:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -136,6 +136,25 @@
    ]
   },
   {
+   "id": "axion-terminal-san-lorenzo-puerto-general-san-martin",
+   "nombre": "Axion Terminal San Lorenzo",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "538009801",
+     "nombre": "HELIOS",
+     "bandera": "MH",
+     "tipo": "tanquero",
+     "eslora": 145.0,
+     "fluvial": false,
+     "calado": 9.0,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-27T05:11:03Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "a-c-a-san-lorenzo-san-lorenzo",
    "nombre": "A.C.A. San Lorenzo",
    "localidad": "San Lorenzo",
@@ -216,18 +235,6 @@
    "calado": 6.4,
    "destino": "AR SLO..",
    "desde": "2026-12-22T14:01:42Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "538005964",
-   "nombre": "MERCHIA",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 200.0,
-   "fluvial": false,
-   "calado": 7.4,
-   "destino": "AR.ROS",
-   "desde": "2026-12-23T02:41:04Z",
    "desde_antes": false
   },
   {
@@ -399,7 +406,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 3,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-27",
   "altura": 5.0
