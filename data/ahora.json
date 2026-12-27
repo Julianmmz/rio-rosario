@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T15:21:03Z",
+ "actualizado": "2026-12-27T15:31:20Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -148,25 +148,6 @@
    ]
   },
   {
-   "id": "a-c-a-san-lorenzo-san-lorenzo",
-   "nombre": "A.C.A. San Lorenzo",
-   "localidad": "San Lorenzo",
-   "buques": [
-    {
-     "mmsi": "636024349",
-     "nombre": "ZY YULONG",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 199.0,
-     "fluvial": false,
-     "calado": 7.0,
-     "destino": "ARSLO>ZONACOMUN",
-     "desde": "2026-12-26T03:01:39Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "molinos-agro-fray-luis-beltran",
    "nombre": "Molinos Agro",
    "localidad": "Fray Luis Beltran",
@@ -200,6 +181,44 @@
      "calado": 7.2,
      "destino": "AR SLO",
      "desde": "2026-12-27T00:31:23Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
+   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
+   "localidad": "Puerto Arroyo Seco",
+   "buques": [
+    {
+     "mmsi": "352246000",
+     "nombre": "NEW ENDEAVOR",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "fluvial": false,
+     "calado": 6.3,
+     "destino": "RECALADA PS",
+     "desde": "2026-12-24T03:31:19Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "zona-franca-santafesina-villa-constitucion",
+   "nombre": "Zona Franca Santafesina",
+   "localidad": "Villa Constitución",
+   "buques": [
+    {
+     "mmsi": "255727000",
+     "nombre": "NANJING CONFIDENCE",
+     "bandera": "PT",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.3,
+     "destino": "AR VCN",
+     "desde": "2026-12-23T01:11:02Z",
      "desde_antes": false
     }
    ]
@@ -387,7 +406,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-26",
   "altura": 5.01
