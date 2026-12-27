@@ -208,7 +208,7 @@ mmsi,imo,nombre,bandera,tipo_ais,eslora,fluvial,llegada,llegada_vista,salida,sal
 477410900,9847396,BBG BEIHAI,HK,70,229,no,2026-12-24T13:40:57Z,si,,no,espera,,,,7,7,AR ASO
 725001045,9580156,SPL ATACAMA,CL,70,180,no,2026-12-24T14:31:19Z,si,2026-12-24T16:10:57Z,si,transito,,,,6.3,6,ROSARIO
 701170000,9477775,MAKENITA H,AR,85,151,no,2026-12-24T14:41:01Z,si,2026-12-27T00:01:44Z,si,carga,terminal-chacabuco-ypf-argentina-puerto-general-san-martin,0.0,47.7,8.1,5.5,LA PLATA
-636015849,9491240,MYKONOS SEAS,LR,70,190,no,2026-12-24T16:31:17Z,si,,no,carga,molinos-agro-fray-luis-beltran,56.0,5.8,6.5,6.4,AR SLO
+636015849,9491240,MYKONOS SEAS,LR,70,190,no,2026-12-24T16:31:17Z,si,,no,carga,molinos-agro-fray-luis-beltran,56.0,6.2,6.5,6.4,AR SLO
 355174000,9561875,APOGEE SPIRIT,PA,70,171,no,2026-12-24T16:50:59Z,si,,no,carga,cofco-international-argentina-s-a-timbues,45.3,15.5,5.6,5.1,ARROS
 755004432,7922324,VICKY B,PY,72,103,no,2026-12-24T17:40:59Z,si,2026-12-25T08:31:33Z,si,transito,,,,3.2,3.2,ASUNCION
 538010590,9958896,PACIFIC ETERNITY,MH,70,200,no,2026-12-24T22:31:16Z,si,,no,carga,cofco-international-argentina-s-a-puerto-general-san-martin,50.2,5.5,6.8,6.8,ARSLO
