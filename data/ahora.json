@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T12:31:37Z",
+ "actualizado": "2026-12-27T12:41:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -167,25 +167,6 @@
    ]
   },
   {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "636015849",
-     "nombre": "MYKONOS SEAS",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 190.0,
-     "fluvial": false,
-     "calado": 6.4,
-     "destino": "AR SLO",
-     "desde": "2026-12-27T05:51:15Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "cargill-argentina-alvear",
    "nombre": "Cargill Argentina",
    "localidad": "Alvear",
@@ -228,18 +209,6 @@
    "calado": 6.4,
    "destino": "AR SLO..",
    "desde": "2026-12-22T14:01:42Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "538005964",
-   "nombre": "MERCHIA",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 200.0,
-   "fluvial": false,
-   "calado": 7.4,
-   "destino": "AR.ROS",
-   "desde": "2026-12-23T02:41:04Z",
    "desde_antes": false
   },
   {
@@ -363,18 +332,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "352002017",
-   "nombre": "SOUNION",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 199.0,
-   "fluvial": false,
-   "calado": 6.4,
-   "destino": "AR ROS",
-   "desde": "2026-12-27T02:11:03Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "755075000",
    "nombre": "IMPALA CAMPANA.",
    "bandera": "PY",
@@ -409,9 +366,33 @@
    "destino": "RECALADA",
    "desde": "2026-12-27T11:11:59Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "538011973",
+   "nombre": "ULUSOY-17",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.0,
+   "destino": "ARRCA",
+   "desde": "2026-12-27T12:11:01Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "477957200",
+   "nombre": "JIN LI",
+   "bandera": "HK",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.4,
+   "destino": "AR RCA",
+   "desde": "2026-12-27T12:11:01Z",
+   "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-26",
   "altura": 5.01
