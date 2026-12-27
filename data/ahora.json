@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T18:41:03Z",
+ "actualizado": "2026-12-27T18:50:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -74,25 +74,6 @@
      "calado": 5.9,
      "destino": "ARSLO",
      "desde": "2026-12-27T04:51:19Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "oil-combustibles-puerto-general-san-martin",
-   "nombre": "Oil Combustibles",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "701138000",
-     "nombre": "POLARIS",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 128.0,
-     "fluvial": false,
-     "calado": 7.2,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-26T21:31:22Z",
      "desde_antes": false
     }
    ]
@@ -394,7 +375,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-26",
   "altura": 5.01
