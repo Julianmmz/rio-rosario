@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T04:11:01Z",
+ "actualizado": "2026-12-27T04:21:02Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -112,6 +112,25 @@
      "calado": 10.4,
      "destino": "ARNEC",
      "desde": "2026-12-23T06:31:28Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "bunge-argentina-s-a-terminal-muelle-pampa-puerto-general-san-martin",
+   "nombre": "Bunge Argentina S.A. - Terminal Muelle Pampa",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "311001182",
+     "nombre": "AFRICAN ROADRUNNER",
+     "bandera": "BS",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.8,
+     "destino": "ARSLO",
+     "desde": "2026-12-27T03:41:11Z",
      "desde_antes": false
     }
    ]
@@ -428,9 +447,21 @@
    "destino": "AR ROS",
    "desde": "2026-12-27T02:11:03Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "353321000",
+   "nombre": "GHALA",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 183.0,
+   "fluvial": false,
+   "calado": 6.8,
+   "destino": "AR_SLO",
+   "desde": "2026-12-27T03:51:00Z",
+   "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-26",
   "altura": 5.01
