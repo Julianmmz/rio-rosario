@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T18:01:33Z",
+ "actualizado": "2026-12-27T18:11:00Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -52,7 +52,7 @@
      "tipo": "carga",
      "eslora": 199.0,
      "fluvial": false,
-     "calado": 6.3,
+     "calado": 9.2,
      "destino": "BR RIO X AR SLO",
      "desde": "2026-12-24T15:31:22Z",
      "desde_antes": false
