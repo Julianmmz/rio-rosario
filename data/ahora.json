@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T04:31:22Z",
+ "actualizado": "2026-12-27T04:40:59Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -286,18 +286,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "563209700",
-   "nombre": "MOUNT HOOD",
-   "bandera": "SG",
-   "tipo": "carga",
-   "eslora": 183.0,
-   "fluvial": false,
-   "calado": 5.9,
-   "destino": "ARSLO",
-   "desde": "2026-12-24T13:01:38Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636015849",
    "nombre": "MYKONOS SEAS",
    "bandera": "LR",
@@ -418,7 +406,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-26",
   "altura": 5.01
