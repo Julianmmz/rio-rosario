@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T23:51:09Z",
+ "actualizado": "2026-12-27T00:01:44Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -205,6 +205,25 @@
    ]
   },
   {
+   "id": "cargill-argentina-alvear",
+   "nombre": "Cargill Argentina",
+   "localidad": "Alvear",
+   "buques": [
+    {
+     "mmsi": "235114799",
+     "nombre": "BERGE ANNUPURI",
+     "bandera": "GB",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 9.9,
+     "destino": "TNSFA",
+     "desde": "2026-12-23T21:11:06Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
    "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
    "localidad": "Puerto Arroyo Seco",
@@ -370,18 +389,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "636020763",
-   "nombre": "STAR ELIZABETH",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.2,
-   "destino": "AR SLO",
-   "desde": "2026-12-25T04:51:01Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "352006561",
    "nombre": "UM KANDA",
    "bandera": "PA",
@@ -442,18 +449,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "255915951",
-   "nombre": "TRUE PRESTIGE",
-   "bandera": "PT",
-   "tipo": "carga",
-   "eslora": 175.0,
-   "fluvial": false,
-   "calado": 6.0,
-   "destino": "ROSARIO",
-   "desde": "2026-12-26T13:41:00Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701001056",
    "nombre": "ENRICO H",
    "bandera": "AR",
@@ -502,7 +497,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-26",
   "altura": 5.01
