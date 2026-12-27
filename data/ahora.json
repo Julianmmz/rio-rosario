@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T00:50:58Z",
+ "actualizado": "2026-12-27T01:01:37Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -186,6 +186,25 @@
    ]
   },
   {
+   "id": "cargill-argentina-alvear",
+   "nombre": "Cargill Argentina",
+   "localidad": "Alvear",
+   "buques": [
+    {
+     "mmsi": "636020763",
+     "nombre": "STAR ELIZABETH",
+     "bandera": "LR",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "fluvial": false,
+     "calado": 7.2,
+     "destino": "AR SLO",
+     "desde": "2026-12-27T00:31:23Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
    "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
    "localidad": "Puerto Arroyo Seco",
@@ -200,6 +219,25 @@
      "calado": 6.3,
      "destino": "RECALADA PS",
      "desde": "2026-12-24T03:31:19Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "zona-franca-santafesina-villa-constitucion",
+   "nombre": "Zona Franca Santafesina",
+   "localidad": "Villa Constitución",
+   "buques": [
+    {
+     "mmsi": "255727000",
+     "nombre": "NANJING CONFIDENCE",
+     "bandera": "PT",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.3,
+     "destino": "AR VCN",
+     "desde": "2026-12-23T01:11:02Z",
      "desde_antes": false
     }
    ]
@@ -409,21 +447,9 @@
    "destino": "AR ROS",
    "desde": "2026-12-26T23:01:39Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 60.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-26T23:11:05Z",
-   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-26",
   "altura": 5.01
