@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T06:20:58Z",
+ "actualizado": "2026-12-27T06:31:33Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -143,6 +143,25 @@
      "calado": 7.0,
      "destino": "GHTKD>ARSLO",
      "desde": "2026-12-26T03:01:39Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "molinos-agro-fray-luis-beltran",
+   "nombre": "Molinos Agro",
+   "localidad": "Fray Luis Beltran",
+   "buques": [
+    {
+     "mmsi": "636015849",
+     "nombre": "MYKONOS SEAS",
+     "bandera": "LR",
+     "tipo": "carga",
+     "eslora": 190.0,
+     "fluvial": false,
+     "calado": 6.4,
+     "destino": "AR SLO",
+     "desde": "2026-12-27T05:51:15Z",
      "desde_antes": false
     }
    ]
@@ -303,6 +322,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "538013332",
+   "nombre": "LIMA TRADER",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 190.0,
+   "fluvial": false,
+   "calado": 6.2,
+   "destino": "ROSARIO",
+   "desde": "2026-12-26T08:41:01Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "538012927",
    "nombre": "DELIGHT DIVA",
    "bandera": "MH",
@@ -423,7 +454,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 12,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-26",
   "altura": 5.01
