@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T13:01:37Z",
+ "actualizado": "2026-12-27T13:11:09Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -402,9 +402,21 @@
    "destino": "AR RCA",
    "desde": "2026-12-27T12:11:01Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006245",
+   "nombre": "SAN JOSE V",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 154.0,
+   "fluvial": true,
+   "calado": 2.5,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-27T12:41:01Z",
+   "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 3,
  "rio": {
   "fecha": "2026-12-26",
   "altura": 5.01
