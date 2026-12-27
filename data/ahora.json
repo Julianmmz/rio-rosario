@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T10:40:59Z",
+ "actualizado": "2026-12-27T10:51:00Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -181,25 +181,6 @@
      "calado": 7.2,
      "destino": "AR SLO",
      "desde": "2026-12-27T00:31:23Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
-   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
-   "localidad": "Puerto Arroyo Seco",
-   "buques": [
-    {
-     "mmsi": "352246000",
-     "nombre": "NEW ENDEAVOR",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 6.3,
-     "destino": "RECALADA PS",
-     "desde": "2026-12-24T03:31:19Z",
      "desde_antes": false
     }
    ]
