@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T00:01:44Z",
+ "actualizado": "2026-12-27T00:08:45Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -205,25 +205,6 @@
    ]
   },
   {
-   "id": "cargill-argentina-alvear",
-   "nombre": "Cargill Argentina",
-   "localidad": "Alvear",
-   "buques": [
-    {
-     "mmsi": "235114799",
-     "nombre": "BERGE ANNUPURI",
-     "bandera": "GB",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 9.9,
-     "destino": "TNSFA",
-     "desde": "2026-12-23T21:11:06Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
    "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
    "localidad": "Puerto Arroyo Seco",
@@ -410,18 +391,6 @@
    "calado": 7.5,
    "destino": "ARSLO",
    "desde": "2026-12-26T09:11:03Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "477754600",
-   "nombre": "MAERSK VENEZIA",
-   "bandera": "HK",
-   "tipo": "carga",
-   "eslora": 187.0,
-   "fluvial": false,
-   "calado": 9.2,
-   "destino": "ARROS",
-   "desde": "2026-12-26T10:21:01Z",
    "desde_antes": false
   },
   {
