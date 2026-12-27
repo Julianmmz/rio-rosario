@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T23:31:22Z",
+ "actualizado": "2026-12-27T23:41:05Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -385,9 +385,33 @@
    "destino": "ARSLO",
    "desde": "2026-12-27T22:50:58Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006242",
+   "nombre": "JILGUERO 1",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 60.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "SAN NICOLASS",
+   "desde": "2026-12-27T23:01:41Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "636022366",
+   "nombre": "NEW LEADER",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 183.0,
+   "fluvial": false,
+   "calado": 6.4,
+   "destino": "AR SLO",
+   "desde": "2026-12-27T23:01:41Z",
+   "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-27",
   "altura": 5.0
