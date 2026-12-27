@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T05:51:15Z",
+ "actualizado": "2026-12-27T06:01:38Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -415,6 +415,18 @@
    "calado": 6.4,
    "destino": "AR ROS",
    "desde": "2026-12-27T02:11:03Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "353321000",
+   "nombre": "GHALA",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 183.0,
+   "fluvial": false,
+   "calado": 6.8,
+   "destino": "AR_SLO",
+   "desde": "2026-12-27T03:51:00Z",
    "desde_antes": false
   },
   {
