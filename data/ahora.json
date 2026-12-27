@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T04:51:19Z",
+ "actualizado": "2026-12-27T05:01:41Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -416,9 +416,21 @@
    "destino": "SAN LORENZO ARG.",
    "desde": "2026-12-27T04:11:01Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006242",
+   "nombre": "JILGUERO 1",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 60.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "SAN NICOLASS",
+   "desde": "2026-12-27T04:31:22Z",
+   "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-26",
   "altura": 5.01
