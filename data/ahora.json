@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T15:31:20Z",
+ "actualizado": "2026-12-27T15:41:00Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -124,44 +124,6 @@
      "calado": 6.8,
      "destino": "ARSLO",
      "desde": "2026-12-27T03:41:11Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "ypf-fluvial-san-lorenzo",
-   "nombre": "YPF Fluvial",
-   "localidad": "San Lorenzo",
-   "buques": [
-    {
-     "mmsi": "701123000",
-     "nombre": "EDUARDO V",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 127.0,
-     "fluvial": false,
-     "calado": 7.9,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-25T17:41:03Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "636015849",
-     "nombre": "MYKONOS SEAS",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 190.0,
-     "fluvial": false,
-     "calado": 6.4,
-     "destino": "AR SLO",
-     "desde": "2026-12-27T05:51:15Z",
      "desde_antes": false
     }
    ]
@@ -404,9 +366,21 @@
    "destino": "AR RCA",
    "desde": "2026-12-27T12:11:01Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006245",
+   "nombre": "SAN JOSE V",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 154.0,
+   "fluvial": true,
+   "calado": 2.5,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-27T15:01:37Z",
+   "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-26",
   "altura": 5.01
