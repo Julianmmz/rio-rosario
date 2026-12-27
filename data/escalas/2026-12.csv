@@ -76,7 +76,7 @@ mmsi,imo,nombre,bandera,tipo_ais,eslora,fluvial,llegada,llegada_vista,salida,sal
 538006286,9728473,ALBERTO TOPIC,MH,70,180,no,2026-12-15T13:31:14Z,si,2026-12-19T08:31:28Z,si,carga,cofco-international-argentina-s-a-puerto-general-san-martin,23.5,56.7,5,9.8,AOLAD
 755707081,,IB ENCARNACION,PY,79,399,si,2026-12-15T13:40:55Z,si,2026-12-16T03:31:10Z,si,transito,,,,2.9,2.9,NUEVA PALMIRA
 538009031,9575436,ALEXANDROS III,MH,70,180,no,2026-12-15T14:10:56Z,si,2026-12-15T15:01:33Z,si,transito,,,,6.1,6.1,AR ROS
-563209700,9979046,MOUNT HOOD,SG,70,183,no,2026-12-15T20:01:29Z,si,,no,carga,cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin,265.5,13.1,10.3,5.9,ARSLO
+563209700,9979046,MOUNT HOOD,SG,70,183,no,2026-12-15T20:01:29Z,si,,no,carga,cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin,265.5,13.2,10.3,5.9,ARSLO
 701006760,9813319,ALBERTO V,AR,80,114,no,2026-12-15T20:21:01Z,si,2026-12-16T01:08:38Z,si,transito,,,,2.8,2.8,DOCK SUD
 701001056,,ENRICO H,AR,80,218,si,2026-12-15T21:50:50Z,si,2026-12-16T13:31:17Z,si,espera,,,,2.4,2.5,BARRANQUERAS
 477035500,9780615,TCLC QUANZHOU,HK,70,199,no,2026-12-15T22:01:26Z,si,2026-12-21T00:31:18Z,si,carga,cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin|guide-s-a-villa-gobernador-galvez,11.2,98.7,6.4,10.5,ZONA COMUN
