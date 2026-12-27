@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T22:41:01Z",
+ "actualizado": "2026-12-27T22:50:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -219,6 +219,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "538005964",
+   "nombre": "MERCHIA",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 200.0,
+   "fluvial": false,
+   "calado": 7.4,
+   "destino": "AR.ROS",
+   "desde": "2026-12-23T02:41:04Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "538012927",
    "nombre": "DELIGHT DIVA",
    "bandera": "MH",
@@ -228,6 +240,18 @@
    "calado": 7.5,
    "destino": "ARSLO",
    "desde": "2026-12-26T09:11:03Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "255915951",
+   "nombre": "TRUE PRESTIGE",
+   "bandera": "PT",
+   "tipo": "carga",
+   "eslora": 175.0,
+   "fluvial": false,
+   "calado": 6.0,
+   "destino": "ROSARIO",
+   "desde": "2026-12-26T13:41:00Z",
    "desde_antes": false
   },
   {
