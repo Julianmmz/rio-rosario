@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T19:01:41Z",
+ "actualizado": "2026-12-27T19:11:02Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -272,18 +272,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "352002017",
-   "nombre": "SOUNION",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 199.0,
-   "fluvial": false,
-   "calado": 6.4,
-   "destino": "AR ROS",
-   "desde": "2026-12-27T02:11:03Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "755075000",
    "nombre": "IMPALA CAMPANA.",
    "bandera": "PY",
@@ -332,18 +320,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 60.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-27T17:01:34Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701006245",
    "nombre": "SAN JOSE V",
    "bandera": "AR",
@@ -356,7 +332,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-27",
   "altura": 5.0
