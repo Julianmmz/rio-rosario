@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T02:51:00Z",
+ "actualizado": "2026-12-27T03:01:38Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -102,7 +102,7 @@
      "tipo": "carga",
      "eslora": 200.0,
      "fluvial": false,
-     "calado": 10.0,
+     "calado": 10.5,
      "destino": "ARSLO",
      "desde": "2026-12-26T15:21:00Z",
      "desde_antes": false
@@ -440,21 +440,9 @@
    "destino": "AR ROS",
    "desde": "2026-12-26T23:01:39Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "352002017",
-   "nombre": "SOUNION",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 199.0,
-   "fluvial": false,
-   "calado": 6.4,
-   "destino": "AR ROS",
-   "desde": "2026-12-27T02:11:03Z",
-   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-26",
   "altura": 5.01
