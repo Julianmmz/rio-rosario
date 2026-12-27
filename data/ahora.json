@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T04:21:02Z",
+ "actualizado": "2026-12-27T04:31:22Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,25 +17,6 @@
      "calado": 7.1,
      "destino": "AR SLO",
      "desde": "2026-12-26T04:01:37Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "louis-dreyfus-commodities-oliveros",
-   "nombre": "Louis Dreyfus Commodities",
-   "localidad": "Oliveros",
-   "buques": [
-    {
-     "mmsi": "563169600",
-     "nombre": "CRYSTAL",
-     "bandera": "SG",
-     "tipo": "carga",
-     "eslora": 210.0,
-     "fluvial": false,
-     "calado": 10.5,
-     "destino": "LASPALMAS",
-     "desde": "2026-12-21T07:01:34Z",
      "desde_antes": false
     }
    ]
@@ -435,33 +416,9 @@
    "destino": "AR ROS",
    "desde": "2026-12-26T23:01:39Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "352002017",
-   "nombre": "SOUNION",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 199.0,
-   "fluvial": false,
-   "calado": 6.4,
-   "destino": "AR ROS",
-   "desde": "2026-12-27T02:11:03Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "353321000",
-   "nombre": "GHALA",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 183.0,
-   "fluvial": false,
-   "calado": 6.8,
-   "destino": "AR_SLO",
-   "desde": "2026-12-27T03:51:00Z",
-   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-26",
   "altura": 5.01
