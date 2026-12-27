@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T17:40:59Z",
+ "actualizado": "2026-12-27T17:51:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -219,18 +219,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "538005964",
-   "nombre": "MERCHIA",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 200.0,
-   "fluvial": false,
-   "calado": 7.4,
-   "destino": "AR.ROS",
-   "desde": "2026-12-23T02:41:04Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "352002033",
    "nombre": "COOL BREEZE",
    "bandera": "PA",
@@ -303,6 +291,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "636023029",
+   "nombre": "RED AZALEA",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 199.0,
+   "fluvial": false,
+   "calado": 6.9,
+   "destino": "AR ROS",
+   "desde": "2026-12-26T23:01:39Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "352002017",
    "nombre": "SOUNION",
    "bandera": "PA",
@@ -363,18 +363,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006245",
-   "nombre": "SAN JOSE V",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 154.0,
-   "fluvial": true,
-   "calado": 2.5,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-27T15:01:37Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "755042000",
    "nombre": "RE ASUNCION",
    "bandera": "PY",
@@ -399,7 +387,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-26",
   "altura": 5.01
