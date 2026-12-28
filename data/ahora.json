@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T07:41:02Z",
+ "actualizado": "2026-12-28T07:51:05Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -167,44 +167,6 @@
    ]
   },
   {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "636015849",
-     "nombre": "MYKONOS SEAS",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 190.0,
-     "fluvial": false,
-     "calado": 6.4,
-     "destino": "AR SLO",
-     "desde": "2026-12-27T05:51:15Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cargill-argentina-alvear",
-   "nombre": "Cargill Argentina",
-   "localidad": "Alvear",
-   "buques": [
-    {
-     "mmsi": "352002017",
-     "nombre": "SOUNION",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 199.0,
-     "fluvial": false,
-     "calado": 6.4,
-     "destino": "AR ROS",
-     "desde": "2026-12-28T05:41:02Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "zona-franca-santafesina-villa-constitucion",
    "nombre": "Zona Franca Santafesina",
    "localidad": "Villa Constitución",
@@ -343,6 +305,18 @@
    "calado": 6.4,
    "destino": "AR SLO",
    "desde": "2026-12-27T23:01:41Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "352002979",
+   "nombre": "EVA ISTANBUL",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 179.0,
+   "fluvial": false,
+   "calado": 6.7,
+   "destino": "ARROS",
+   "desde": "2026-12-28T01:11:02Z",
    "desde_antes": false
   },
   {
