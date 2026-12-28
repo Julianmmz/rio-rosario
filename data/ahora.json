@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T20:51:02Z",
+ "actualizado": "2026-12-28T21:01:37Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -150,25 +150,6 @@
      "calado": 7.4,
      "destino": "AR RCA",
      "desde": "2026-12-28T19:41:07Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "219382000",
-     "nombre": "MAERSK CYPRUS",
-     "bandera": "DK",
-     "tipo": "tanquero",
-     "eslora": 183.0,
-     "fluvial": false,
-     "calado": 9.2,
-     "destino": "ARSLO",
-     "desde": "2026-12-28T20:11:19Z",
      "desde_antes": false
     }
    ]
