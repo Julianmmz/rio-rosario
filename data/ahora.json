@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T18:21:02Z",
+ "actualizado": "2026-12-28T18:31:26Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,6 +17,18 @@
      "calado": 7.0,
      "destino": "ARRCA",
      "desde": "2026-12-27T21:21:18Z",
+     "desde_antes": false
+    },
+    {
+     "mmsi": "636021138",
+     "nombre": "RICHMOND PARK",
+     "bandera": "LR",
+     "tipo": "tanquero",
+     "eslora": 149.0,
+     "fluvial": false,
+     "calado": 5.6,
+     "destino": "ARSLO",
+     "desde": "2026-12-28T05:51:18Z",
      "desde_antes": false
     }
    ]
@@ -150,25 +162,6 @@
      "calado": 5.6,
      "destino": "ARSLO",
      "desde": "2026-12-28T06:01:38Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "a-c-a-san-lorenzo-san-lorenzo",
-   "nombre": "A.C.A. San Lorenzo",
-   "localidad": "San Lorenzo",
-   "buques": [
-    {
-     "mmsi": "636018214",
-     "nombre": "VILLA DESTE",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 9.0,
-     "destino": "SAN LORENZO  AR",
-     "desde": "2026-12-27T16:10:59Z",
      "desde_antes": false
     }
    ]
