@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T03:51:18Z",
+ "actualizado": "2026-12-28T04:01:47Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -172,6 +172,44 @@
      "desde_antes": false
     }
    ]
+  },
+  {
+   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
+   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
+   "localidad": "Puerto Arroyo Seco",
+   "buques": [
+    {
+     "mmsi": "352246000",
+     "nombre": "NEW ENDEAVOR",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "fluvial": false,
+     "calado": 6.3,
+     "destino": "RECALADA PS",
+     "desde": "2026-12-24T03:31:19Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "zona-franca-santafesina-villa-constitucion",
+   "nombre": "Zona Franca Santafesina",
+   "localidad": "Villa Constitución",
+   "buques": [
+    {
+     "mmsi": "255727000",
+     "nombre": "NANJING CONFIDENCE",
+     "bandera": "PT",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.3,
+     "destino": "AR VCN",
+     "desde": "2026-12-23T01:11:02Z",
+     "desde_antes": false
+    }
+   ]
   }
  ],
  "fondeados": [
@@ -308,18 +346,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006245",
-   "nombre": "SAN JOSE V",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 95.0,
-   "fluvial": true,
-   "calado": 2.5,
-   "destino": "ARROYO SECO",
-   "desde": "2026-12-27T18:31:18Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538007659",
    "nombre": "DISCOVERER",
    "bandera": "MH",
@@ -380,7 +406,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 3,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-27",
   "altura": 5.0
