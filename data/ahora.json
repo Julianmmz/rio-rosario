@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T23:10:57Z",
+ "actualizado": "2026-12-28T23:21:22Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -339,18 +339,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "636027150",
-   "nombre": "ALETHINI",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 177.0,
-   "fluvial": false,
-   "calado": 6.6,
-   "destino": "ARSLO",
-   "desde": "2026-12-28T18:11:18Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "311001163",
    "nombre": "MYTIKAS",
    "bandera": "BS",
@@ -384,6 +372,18 @@
    "calado": 6.6,
    "destino": "ARRCA",
    "desde": "2026-12-28T22:31:22Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
+   "destino": "",
+   "desde": "2026-12-28T22:51:17Z",
    "desde_antes": false
   }
  ],
