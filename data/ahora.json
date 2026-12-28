@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T14:41:06Z",
+ "actualizado": "2026-12-28T14:51:03Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -110,6 +110,25 @@
    ]
   },
   {
+   "id": "cofco-international-argentina-s-a-puerto-general-san-martin",
+   "nombre": "Cofco International Argentina S.A.",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "311002071",
+     "nombre": "SENTOSA 66",
+     "bandera": "BS",
+     "tipo": "carga",
+     "eslora": 225.0,
+     "fluvial": false,
+     "calado": 6.4,
+     "destino": "AR SLO..",
+     "desde": "2026-12-28T14:11:11Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "bunge-argentina-s-a-terminal-muelle-pampa-puerto-general-san-martin",
    "nombre": "Bunge Argentina S.A. - Terminal Muelle Pampa",
    "localidad": "Puerto General San Martín",
@@ -184,25 +203,6 @@
      "desde_antes": false
     }
    ]
-  },
-  {
-   "id": "zona-franca-santafesina-villa-constitucion",
-   "nombre": "Zona Franca Santafesina",
-   "localidad": "Villa Constitución",
-   "buques": [
-    {
-     "mmsi": "255727000",
-     "nombre": "NANJING CONFIDENCE",
-     "bandera": "PT",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.3,
-     "destino": "AR VCN",
-     "desde": "2026-12-23T01:11:02Z",
-     "desde_antes": false
-    }
-   ]
   }
  ],
  "fondeados": [
@@ -228,18 +228,6 @@
    "calado": 7.5,
    "destino": "ARSLO",
    "desde": "2026-12-26T09:11:03Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "255915951",
-   "nombre": "TRUE PRESTIGE",
-   "bandera": "PT",
-   "tipo": "carga",
-   "eslora": 175.0,
-   "fluvial": false,
-   "calado": 6.0,
-   "destino": "ROSARIO",
-   "desde": "2026-12-26T13:41:00Z",
    "desde_antes": false
   },
   {
@@ -327,6 +315,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755075000",
+   "nombre": "IMPALA CAMPANA.",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 296.0,
+   "fluvial": true,
+   "calado": 2.8,
+   "destino": "SAN LORENZO ARG.",
+   "desde": "2026-12-28T12:21:00Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "701007072",
    "nombre": "BASTIANIN",
    "bandera": "AR",
@@ -339,7 +339,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-27",
   "altura": 5.0
