@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T19:41:07Z",
+ "actualizado": "2026-12-28T19:51:07Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -155,20 +155,20 @@
    ]
   },
   {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
+   "id": "a-c-a-san-lorenzo-san-lorenzo",
+   "nombre": "A.C.A. San Lorenzo",
+   "localidad": "San Lorenzo",
    "buques": [
     {
-     "mmsi": "352006561",
-     "nombre": "UM KANDA",
-     "bandera": "PA",
+     "mmsi": "636018214",
+     "nombre": "VILLA DESTE",
+     "bandera": "LR",
      "tipo": "carga",
      "eslora": 229.0,
      "fluvial": false,
-     "calado": 7.4,
-     "destino": "ARROS",
-     "desde": "2026-12-27T17:21:02Z",
+     "calado": 9.0,
+     "destino": "SAN LORENZO  AR",
+     "desde": "2026-12-27T16:10:59Z",
      "desde_antes": false
     }
    ]
@@ -197,6 +197,18 @@
    "calado": 7.5,
    "destino": "ARSLO",
    "desde": "2026-12-26T09:11:03Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "255915951",
+   "nombre": "TRUE PRESTIGE",
+   "bandera": "PT",
+   "tipo": "carga",
+   "eslora": 175.0,
+   "fluvial": false,
+   "calado": 6.0,
+   "destino": "ROSARIO",
+   "desde": "2026-12-26T13:41:00Z",
    "desde_antes": false
   },
   {
@@ -257,6 +269,18 @@
    "calado": 7.3,
    "destino": "ARSLO",
    "desde": "2026-12-28T15:51:03Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701001264",
+   "nombre": "TRIUNFOS",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 27.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-28T18:01:37Z",
    "desde_antes": false
   },
   {
