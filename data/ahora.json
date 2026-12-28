@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T08:51:04Z",
+ "actualizado": "2026-12-28T08:52:49Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -167,20 +167,20 @@
    ]
   },
   {
-   "id": "cargill-argentina-alvear",
-   "nombre": "Cargill Argentina",
-   "localidad": "Alvear",
+   "id": "aceitera-vicentin-fray-luis-beltran",
+   "nombre": "Aceitera Vicentín",
+   "localidad": "Fray Luis Beltran",
    "buques": [
     {
-     "mmsi": "352002017",
-     "nombre": "SOUNION",
+     "mmsi": "352006836",
+     "nombre": "SANDPIPER",
      "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 199.0,
+     "tipo": "tanquero",
+     "eslora": 159.0,
      "fluvial": false,
-     "calado": 6.4,
-     "destino": "AR ROS",
-     "desde": "2026-12-28T05:41:02Z",
+     "calado": 7.0,
+     "destino": "SAN LORENJO",
+     "desde": "2026-12-27T14:31:20Z",
      "desde_antes": false
     }
    ]
