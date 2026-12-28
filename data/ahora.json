@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T17:01:42Z",
+ "actualizado": "2026-12-28T17:11:13Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,18 +17,6 @@
      "calado": 7.0,
      "destino": "ARRCA",
      "desde": "2026-12-27T21:21:18Z",
-     "desde_antes": false
-    },
-    {
-     "mmsi": "636021138",
-     "nombre": "RICHMOND PARK",
-     "bandera": "LR",
-     "tipo": "tanquero",
-     "eslora": 149.0,
-     "fluvial": false,
-     "calado": 5.6,
-     "destino": "ARSLO",
-     "desde": "2026-12-28T05:51:18Z",
      "desde_antes": false
     }
    ]
@@ -306,21 +294,9 @@
    "destino": "ARSLO",
    "desde": "2026-12-28T15:51:03Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "701001264",
-   "nombre": "TRIUNFOS",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 27.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-28T16:01:40Z",
-   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-27",
   "altura": 5.0
