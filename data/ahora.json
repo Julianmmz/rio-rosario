@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T05:10:59Z",
+ "actualizado": "2026-12-28T05:21:04Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -52,7 +52,7 @@
      "tipo": "carga",
      "eslora": 171.0,
      "fluvial": false,
-     "calado": 9.9,
+     "calado": 10.0,
      "destino": "BRSSZ",
      "desde": "2026-12-26T20:31:20Z",
      "desde_antes": false
