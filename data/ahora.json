@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T22:31:22Z",
+ "actualizado": "2026-12-28T22:41:02Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -200,18 +200,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "477410900",
-   "nombre": "BBG BEIHAI",
-   "bandera": "HK",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.0,
-   "destino": "AR ASO",
-   "desde": "2026-12-24T22:21:16Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538012927",
    "nombre": "DELIGHT DIVA",
    "bandera": "MH",
@@ -318,9 +306,21 @@
    "destino": "ARSLO",
    "desde": "2026-12-28T18:11:18Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "311001163",
+   "nombre": "MYTIKAS",
+   "bandera": "BS",
+   "tipo": "carga",
+   "eslora": 183.0,
+   "fluvial": false,
+   "calado": 6.7,
+   "destino": "AR SLO",
+   "desde": "2026-12-28T22:10:59Z",
+   "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-27",
   "altura": 5.0
