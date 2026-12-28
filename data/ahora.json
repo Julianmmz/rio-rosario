@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T14:31:22Z",
+ "actualizado": "2026-12-28T14:41:06Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -327,18 +327,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701001264",
-   "nombre": "TRIUNFOS",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 27.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-28T13:41:05Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701007072",
    "nombre": "BASTIANIN",
    "bandera": "AR",
@@ -351,7 +339,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-27",
   "altura": 5.0
