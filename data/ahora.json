@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T09:31:32Z",
+ "actualizado": "2026-12-28T09:41:03Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -48,6 +48,25 @@
      "calado": 6.7,
      "destino": "AR SLO",
      "desde": "2026-12-27T04:40:59Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "cofco-international-argentina-s-a-timbues",
+   "nombre": "Cofco International Argentina S.A",
+   "localidad": "Timbúes",
+   "buques": [
+    {
+     "mmsi": "314501000",
+     "nombre": "BRAVE DEFENDER",
+     "bandera": "BB",
+     "tipo": "carga",
+     "eslora": 177.0,
+     "fluvial": false,
+     "calado": 6.1,
+     "destino": "RECALADA",
+     "desde": "2026-12-28T09:01:40Z",
      "desde_antes": false
     }
    ]
@@ -184,25 +203,6 @@
      "desde_antes": false
     }
    ]
-  },
-  {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
-   "buques": [
-    {
-     "mmsi": "352006561",
-     "nombre": "UM KANDA",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 7.4,
-     "destino": "ARROS",
-     "desde": "2026-12-27T17:21:02Z",
-     "desde_antes": false
-    }
-   ]
   }
  ],
  "fondeados": [
@@ -228,18 +228,6 @@
    "calado": 6.4,
    "destino": "AR SLO..",
    "desde": "2026-12-22T14:01:42Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "477410900",
-   "nombre": "BBG BEIHAI",
-   "bandera": "HK",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.0,
-   "destino": "AR ASO",
-   "desde": "2026-12-24T22:21:16Z",
    "desde_antes": false
   },
   {
@@ -339,6 +327,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "352002979",
+   "nombre": "EVA ISTANBUL",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 179.0,
+   "fluvial": false,
+   "calado": 6.7,
+   "destino": "ARROS",
+   "desde": "2026-12-28T01:11:02Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "701001056",
    "nombre": "ENRICO H",
    "bandera": "AR",
@@ -363,7 +363,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 3,
  "rio": {
   "fecha": "2026-12-27",
   "altura": 5.0
