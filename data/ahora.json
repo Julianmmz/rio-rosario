@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T12:41:05Z",
+ "actualizado": "2026-12-28T12:51:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -236,6 +236,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006297",
+   "nombre": "ANTONIO MARIA FERRO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 45.0,
+   "fluvial": true,
+   "calado": 3.3,
+   "destino": "KM 376",
+   "desde": "2026-12-26T10:01:33Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "219382000",
    "nombre": "MAERSK CYPRUS",
    "bandera": "DK",
@@ -330,9 +342,21 @@
    "destino": "SAN NICOLASS",
    "desde": "2026-12-28T11:41:04Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "755075000",
+   "nombre": "IMPALA CAMPANA.",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 296.0,
+   "fluvial": true,
+   "calado": 2.8,
+   "destino": "SAN LORENZO ARG.",
+   "desde": "2026-12-28T12:21:00Z",
+   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-27",
   "altura": 5.0
