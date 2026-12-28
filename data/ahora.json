@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T04:31:33Z",
+ "actualizado": "2026-12-28T04:41:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -238,6 +238,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "538005964",
+   "nombre": "MERCHIA",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 200.0,
+   "fluvial": false,
+   "calado": 7.4,
+   "destino": "AR.ROS",
+   "desde": "2026-12-23T02:41:04Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "538012927",
    "nombre": "DELIGHT DIVA",
    "bandera": "MH",
@@ -370,18 +382,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "352002979",
-   "nombre": "EVA ISTANBUL",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 179.0,
-   "fluvial": false,
-   "calado": 6.7,
-   "destino": "ARROS",
-   "desde": "2026-12-28T01:11:02Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701001056",
    "nombre": "ENRICO H",
    "bandera": "AR",
@@ -394,7 +394,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-27",
   "altura": 5.0
