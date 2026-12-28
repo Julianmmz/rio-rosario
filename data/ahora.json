@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T17:41:08Z",
+ "actualizado": "2026-12-28T17:51:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -248,18 +248,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "636022366",
-   "nombre": "NEW LEADER",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 183.0,
-   "fluvial": false,
-   "calado": 6.4,
-   "destino": "AR SLO",
-   "desde": "2026-12-27T23:01:41Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701001056",
    "nombre": "ENRICO H",
    "bandera": "AR",
@@ -308,7 +296,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-27",
   "altura": 5.0
