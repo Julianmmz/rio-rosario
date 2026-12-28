@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T06:11:06Z",
+ "actualizado": "2026-12-28T06:21:21Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,6 +17,18 @@
      "calado": 7.0,
      "destino": "ARRCA",
      "desde": "2026-12-27T21:21:18Z",
+     "desde_antes": false
+    },
+    {
+     "mmsi": "636021138",
+     "nombre": "RICHMOND PARK",
+     "bandera": "LR",
+     "tipo": "tanquero",
+     "eslora": 149.0,
+     "fluvial": false,
+     "calado": 5.6,
+     "destino": "ARSLO",
+     "desde": "2026-12-28T05:51:18Z",
      "desde_antes": false
     }
    ]
@@ -238,18 +250,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "538005964",
-   "nombre": "MERCHIA",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 200.0,
-   "fluvial": false,
-   "calado": 7.4,
-   "destino": "AR.ROS",
-   "desde": "2026-12-23T02:41:04Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538012927",
    "nombre": "DELIGHT DIVA",
    "bandera": "MH",
@@ -394,7 +394,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-27",
   "altura": 5.0
