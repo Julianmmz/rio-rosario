@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T18:01:37Z",
+ "actualizado": "2026-12-28T18:11:18Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -200,6 +200,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "255915951",
+   "nombre": "TRUE PRESTIGE",
+   "bandera": "PT",
+   "tipo": "carga",
+   "eslora": 175.0,
+   "fluvial": false,
+   "calado": 6.0,
+   "destino": "ROSARIO",
+   "desde": "2026-12-26T13:41:00Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "219382000",
    "nombre": "MAERSK CYPRUS",
    "bandera": "DK",
@@ -233,6 +245,18 @@
    "calado": 6.9,
    "destino": "SAN LORENZO",
    "desde": "2026-12-27T20:20:59Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "352002979",
+   "nombre": "EVA ISTANBUL",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 179.0,
+   "fluvial": false,
+   "calado": 6.7,
+   "destino": "ARROS",
+   "desde": "2026-12-28T01:11:02Z",
    "desde_antes": false
   },
   {
@@ -284,7 +308,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-27",
   "altura": 5.0
