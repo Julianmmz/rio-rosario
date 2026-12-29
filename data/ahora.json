@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T22:51:01Z",
+ "actualizado": "2026-12-29T23:01:49Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -422,6 +422,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "636025361",
+   "nombre": "MSC RUTH F",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 159.0,
+   "fluvial": false,
+   "calado": 7.6,
+   "destino": "ARROS",
+   "desde": "2026-12-29T17:31:24Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "563314500",
    "nombre": "GENERAL GUISAN",
    "bandera": "SG",
@@ -506,7 +518,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-29",
   "altura": 5.09
