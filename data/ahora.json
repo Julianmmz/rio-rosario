@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T13:11:19Z",
+ "actualizado": "2026-12-29T13:21:05Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -167,20 +167,20 @@
    ]
   },
   {
-   "id": "zona-franca-santafesina-villa-constitucion",
-   "nombre": "Zona Franca Santafesina",
-   "localidad": "Villa Constitución",
+   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
+   "nombre": "Punta Alvear - Cargill Argentina S.A.",
+   "localidad": "Pueblo Esther",
    "buques": [
     {
-     "mmsi": "255727000",
-     "nombre": "NANJING CONFIDENCE",
-     "bandera": "PT",
+     "mmsi": "352006561",
+     "nombre": "UM KANDA",
+     "bandera": "PA",
      "tipo": "carga",
-     "eslora": 180.0,
+     "eslora": 229.0,
      "fluvial": false,
-     "calado": 6.3,
-     "destino": "AR VCN",
-     "desde": "2026-12-23T01:11:02Z",
+     "calado": 7.4,
+     "destino": "ARROS",
+     "desde": "2026-12-27T17:21:02Z",
      "desde_antes": false
     }
    ]
@@ -260,18 +260,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "352002979",
-   "nombre": "EVA ISTANBUL",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 179.0,
-   "fluvial": false,
-   "calado": 6.7,
-   "destino": "ARROS",
-   "desde": "2026-12-28T01:11:02Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701001056",
    "nombre": "ENRICO H",
    "bandera": "AR",
@@ -329,18 +317,6 @@
    "calado": 6.6,
    "destino": "ARRCA",
    "desde": "2026-12-28T22:31:22Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 60.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-29T01:21:03Z",
    "desde_antes": false
   },
   {
@@ -414,9 +390,21 @@
    "destino": "SAN LORENZO",
    "desde": "2026-12-29T09:51:06Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701001264",
+   "nombre": "TRIUNFOS",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 27.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-29T12:51:02Z",
+   "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-28",
   "altura": 5.05
