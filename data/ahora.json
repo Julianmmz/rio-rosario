@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T10:40:59Z",
+ "actualizado": "2026-12-29T10:51:04Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -74,6 +74,18 @@
      "calado": 5.9,
      "destino": "ARSLO",
      "desde": "2026-12-27T04:51:19Z",
+     "desde_antes": false
+    },
+    {
+     "mmsi": "249804000",
+     "nombre": "SUMMER LADY",
+     "bandera": "MT",
+     "tipo": "carga",
+     "eslora": 197.0,
+     "fluvial": false,
+     "calado": 6.5,
+     "destino": "AR SLO",
+     "desde": "2026-12-29T10:11:04Z",
      "desde_antes": false
     }
    ]
@@ -155,25 +167,6 @@
    ]
   },
   {
-   "id": "cargill-argentina-alvear",
-   "nombre": "Cargill Argentina",
-   "localidad": "Alvear",
-   "buques": [
-    {
-     "mmsi": "352002017",
-     "nombre": "SOUNION",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 199.0,
-     "fluvial": false,
-     "calado": 6.4,
-     "destino": "AR ROS",
-     "desde": "2026-12-28T05:41:02Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "zona-franca-santafesina-villa-constitucion",
    "nombre": "Zona Franca Santafesina",
    "localidad": "Villa Constitución",
@@ -204,30 +197,6 @@
    "calado": 10.2,
    "destino": "AR AVC",
    "desde": "2026-12-20T23:01:50Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "538005964",
-   "nombre": "MERCHIA",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 200.0,
-   "fluvial": false,
-   "calado": 7.4,
-   "destino": "AR.ROS",
-   "desde": "2026-12-23T02:41:04Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "477410900",
-   "nombre": "BBG BEIHAI",
-   "bandera": "HK",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.0,
-   "destino": "AR ASO",
-   "desde": "2026-12-24T22:21:16Z",
    "desde_antes": false
   },
   {
@@ -276,6 +245,18 @@
    "calado": 6.4,
    "destino": "AR SLO",
    "desde": "2026-12-27T23:01:41Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "352002979",
+   "nombre": "EVA ISTANBUL",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 179.0,
+   "fluvial": false,
+   "calado": 6.7,
+   "destino": "ARROS",
+   "desde": "2026-12-28T01:11:02Z",
    "desde_antes": false
   },
   {
@@ -423,7 +404,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-28",
   "altura": 5.05
