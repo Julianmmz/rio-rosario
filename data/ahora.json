@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T12:01:33Z",
+ "actualizado": "2026-12-29T12:11:00Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -339,18 +339,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 60.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-29T01:21:03Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "755075000",
    "nombre": "IMPALA CAMPANA.",
    "bandera": "PY",
@@ -421,9 +409,21 @@
    "destino": "SAN LORENZO",
    "desde": "2026-12-29T09:51:06Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "755004073",
+   "nombre": "MBIGUA",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 50.0,
+   "fluvial": true,
+   "calado": 4.5,
+   "destino": "VILLETA-PY",
+   "desde": "2026-12-29T11:31:42Z",
+   "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-28",
   "altura": 5.05
