@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T12:51:02Z",
+ "actualizado": "2026-12-29T13:01:39Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -165,6 +165,25 @@
      "desde_antes": false
     }
    ]
+  },
+  {
+   "id": "zona-franca-santafesina-villa-constitucion",
+   "nombre": "Zona Franca Santafesina",
+   "localidad": "Villa Constitución",
+   "buques": [
+    {
+     "mmsi": "255727000",
+     "nombre": "NANJING CONFIDENCE",
+     "bandera": "PT",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.3,
+     "destino": "AR VCN",
+     "desde": "2026-12-23T01:11:02Z",
+     "desde_antes": false
+    }
+   ]
   }
  ],
  "fondeados": [
@@ -178,6 +197,18 @@
    "calado": 10.2,
    "destino": "AR AVC",
    "desde": "2026-12-20T23:01:50Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "477410900",
+   "nombre": "BBG BEIHAI",
+   "bandera": "HK",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.0,
+   "destino": "AR ASO",
+   "desde": "2026-12-24T22:21:16Z",
    "desde_antes": false
   },
   {
@@ -226,6 +257,18 @@
    "calado": 6.4,
    "destino": "AR SLO",
    "desde": "2026-12-27T23:01:41Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "352002979",
+   "nombre": "EVA ISTANBUL",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 179.0,
+   "fluvial": false,
+   "calado": 6.7,
+   "destino": "ARROS",
+   "desde": "2026-12-28T01:11:02Z",
    "desde_antes": false
   },
   {
