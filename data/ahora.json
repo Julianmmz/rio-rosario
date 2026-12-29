@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T12:21:16Z",
+ "actualizado": "2026-12-29T12:31:23Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -167,39 +167,20 @@
    ]
   },
   {
-   "id": "cargill-argentina-alvear",
-   "nombre": "Cargill Argentina",
-   "localidad": "Alvear",
+   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
+   "nombre": "Punta Alvear - Cargill Argentina S.A.",
+   "localidad": "Pueblo Esther",
    "buques": [
     {
-     "mmsi": "352002017",
-     "nombre": "SOUNION",
+     "mmsi": "352006561",
+     "nombre": "UM KANDA",
      "bandera": "PA",
      "tipo": "carga",
-     "eslora": 199.0,
+     "eslora": 229.0,
      "fluvial": false,
-     "calado": 6.4,
-     "destino": "AR ROS",
-     "desde": "2026-12-28T05:41:02Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "zona-franca-santafesina-villa-constitucion",
-   "nombre": "Zona Franca Santafesina",
-   "localidad": "Villa Constitución",
-   "buques": [
-    {
-     "mmsi": "255727000",
-     "nombre": "NANJING CONFIDENCE",
-     "bandera": "PT",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.3,
-     "destino": "AR VCN",
-     "desde": "2026-12-23T01:11:02Z",
+     "calado": 7.4,
+     "destino": "ARROS",
+     "desde": "2026-12-27T17:21:02Z",
      "desde_antes": false
     }
    ]
@@ -288,18 +269,6 @@
    "calado": 6.4,
    "destino": "AR SLO",
    "desde": "2026-12-27T23:01:41Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "352002979",
-   "nombre": "EVA ISTANBUL",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 179.0,
-   "fluvial": false,
-   "calado": 6.7,
-   "destino": "ARROS",
-   "desde": "2026-12-28T01:11:02Z",
    "desde_antes": false
   },
   {
@@ -435,7 +404,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-28",
   "altura": 5.05
