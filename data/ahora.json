@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T14:11:18Z",
+ "actualizado": "2026-12-29T14:21:03Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -181,6 +181,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "538005964",
+   "nombre": "MERCHIA",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 200.0,
+   "fluvial": false,
+   "calado": 7.4,
+   "destino": "AR.ROS",
+   "desde": "2026-12-23T02:41:04Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "477410900",
    "nombre": "BBG BEIHAI",
    "bandera": "HK",
@@ -313,6 +325,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006242",
+   "nombre": "JILGUERO 1",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 60.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "SAN NICOLASS",
+   "desde": "2026-12-29T01:21:03Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "755075000",
    "nombre": "IMPALA CAMPANA.",
    "bandera": "PY",
@@ -361,18 +385,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "564045000",
-   "nombre": "MTM SAVANNAH",
-   "bandera": "SG",
-   "tipo": "tanquero",
-   "eslora": 150.0,
-   "fluvial": false,
-   "calado": 6.1,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-29T09:51:06Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701006297",
    "nombre": "ANTONIO MARIA FERRO",
    "bandera": "AR",
@@ -385,7 +397,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 12,
  "rio": {
   "fecha": "2026-12-28",
   "altura": 5.05
