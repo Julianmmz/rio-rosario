@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T23:01:49Z",
+ "actualizado": "2026-12-29T23:11:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -105,25 +105,6 @@
      "calado": 6.5,
      "destino": "AR SLO",
      "desde": "2026-12-29T10:11:04Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "oil-combustibles-puerto-general-san-martin",
-   "nombre": "Oil Combustibles",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "701138000",
-     "nombre": "POLARIS",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 128.0,
-     "fluvial": false,
-     "calado": 7.8,
-     "destino": "ARROYO SECO",
-     "desde": "2026-12-26T21:31:22Z",
      "desde_antes": false
     }
    ]
@@ -515,6 +496,18 @@
    "calado": 2.4,
    "destino": "",
    "desde": "2026-12-29T21:51:04Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "212759000",
+   "nombre": "IOLE R",
+   "bandera": "CY",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 8.8,
+   "destino": "RECALADA  P/S",
+   "desde": "2026-12-29T22:41:01Z",
    "desde_antes": false
   }
  ],
