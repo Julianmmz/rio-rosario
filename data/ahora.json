@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T10:21:00Z",
+ "actualizado": "2026-12-29T10:31:31Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -169,25 +169,6 @@
      "calado": 6.4,
      "destino": "AR ROS",
      "desde": "2026-12-28T05:41:02Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
-   "buques": [
-    {
-     "mmsi": "352006561",
-     "nombre": "UM KANDA",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 7.4,
-     "destino": "ARROS",
-     "desde": "2026-12-27T17:21:02Z",
      "desde_antes": false
     }
    ]
@@ -428,9 +409,33 @@
    "destino": "ARROYO SECO",
    "desde": "2026-12-29T09:11:24Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "538008378",
+   "nombre": "AVRA",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 199.0,
+   "fluvial": false,
+   "calado": 7.2,
+   "destino": "BRPNG>ARSLO",
+   "desde": "2026-12-29T09:51:06Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "564045000",
+   "nombre": "MTM SAVANNAH",
+   "bandera": "SG",
+   "tipo": "tanquero",
+   "eslora": 150.0,
+   "fluvial": false,
+   "calado": 6.1,
+   "destino": "SAN LORENZO",
+   "desde": "2026-12-29T09:51:06Z",
+   "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-28",
   "altura": 5.05
