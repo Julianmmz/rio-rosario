@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T14:01:41Z",
+ "actualizado": "2026-12-29T14:11:18Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -165,25 +165,6 @@
      "desde_antes": false
     }
    ]
-  },
-  {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "219382000",
-     "nombre": "MAERSK CYPRUS",
-     "bandera": "DK",
-     "tipo": "tanquero",
-     "eslora": 183.0,
-     "fluvial": false,
-     "calado": 10.2,
-     "destino": "CACBC",
-     "desde": "2026-12-28T20:11:19Z",
-     "desde_antes": false
-    }
-   ]
   }
  ],
  "fondeados": [
@@ -197,18 +178,6 @@
    "calado": 10.2,
    "destino": "AR AVC",
    "desde": "2026-12-20T23:01:50Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "538005964",
-   "nombre": "MERCHIA",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 200.0,
-   "fluvial": false,
-   "calado": 7.4,
-   "destino": "AR.ROS",
-   "desde": "2026-12-23T02:41:04Z",
    "desde_antes": false
   },
   {
@@ -233,6 +202,18 @@
    "calado": 7.5,
    "destino": "ARNEC",
    "desde": "2026-12-26T09:11:03Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "255915951",
+   "nombre": "TRUE PRESTIGE",
+   "bandera": "PT",
+   "tipo": "carga",
+   "eslora": 175.0,
+   "fluvial": false,
+   "calado": 6.0,
+   "destino": "ROSARIO",
+   "desde": "2026-12-26T13:41:00Z",
    "desde_antes": false
   },
   {
@@ -404,7 +385,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-28",
   "altura": 5.05
