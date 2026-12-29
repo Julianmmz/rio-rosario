@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T20:31:24Z",
+ "actualizado": "2026-12-29T20:41:02Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -110,25 +110,6 @@
    ]
   },
   {
-   "id": "oil-combustibles-puerto-general-san-martin",
-   "nombre": "Oil Combustibles",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "701138000",
-     "nombre": "POLARIS",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 128.0,
-     "fluvial": false,
-     "calado": 7.2,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-26T21:31:22Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "cofco-international-argentina-s-a-puerto-general-san-martin",
    "nombre": "Cofco International Argentina S.A.",
    "localidad": "Puerto General San Martín",
@@ -219,6 +200,25 @@
      "calado": 7.4,
      "destino": "AR RCA",
      "desde": "2026-12-28T19:41:07Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "molinos-agro-fray-luis-beltran",
+   "nombre": "Molinos Agro",
+   "localidad": "Fray Luis Beltran",
+   "buques": [
+    {
+     "mmsi": "564045000",
+     "nombre": "MTM SAVANNAH",
+     "bandera": "SG",
+     "tipo": "tanquero",
+     "eslora": 150.0,
+     "fluvial": false,
+     "calado": 6.1,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-29T14:51:02Z",
      "desde_antes": false
     }
    ]
@@ -391,18 +391,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755056000",
-   "nombre": "RE KYRIOS",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 397.0,
-   "fluvial": true,
-   "calado": 2.9,
-   "destino": "ASUNCION",
-   "desde": "2026-12-29T09:31:26Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "255915951",
    "nombre": "TRUE PRESTIGE",
    "bandera": "PT",
@@ -439,18 +427,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006857",
-   "nombre": "BAP  24",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 33.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-29T18:21:02Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "563314500",
    "nombre": "GENERAL GUISAN",
    "bandera": "SG",
@@ -475,18 +451,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701007072",
-   "nombre": "BASTIANIN",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 41.0,
-   "fluvial": false,
-   "calado": 2.4,
-   "destino": "",
-   "desde": "2026-12-29T19:21:25Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636017984",
    "nombre": "SHU GUANG",
    "bandera": "LR",
@@ -508,6 +472,18 @@
    "calado": null,
    "destino": "",
    "desde": "2026-12-29T19:51:03Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "636020763",
+   "nombre": "STAR ELIZABETH",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 9.6,
+   "destino": "AR SLO",
+   "desde": "2026-12-29T20:01:51Z",
    "desde_antes": false
   }
  ],
