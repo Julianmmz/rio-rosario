@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T16:11:04Z",
+ "actualizado": "2026-12-29T16:21:05Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,25 +17,6 @@
      "calado": 6.7,
      "destino": "AR SLO",
      "desde": "2026-12-27T04:40:59Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cofco-international-argentina-s-a-timbues",
-   "nombre": "Cofco International Argentina S.A",
-   "localidad": "Timbúes",
-   "buques": [
-    {
-     "mmsi": "314501000",
-     "nombre": "BRAVE DEFENDER",
-     "bandera": "BB",
-     "tipo": "carga",
-     "eslora": 177.0,
-     "fluvial": false,
-     "calado": 6.1,
-     "destino": "RECALADA",
-     "desde": "2026-12-28T09:01:40Z",
      "desde_antes": false
     }
    ]
@@ -327,6 +308,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "212426000",
+   "nombre": "AEOLIA",
+   "bandera": "CY",
+   "tipo": "carga",
+   "eslora": 199.0,
+   "fluvial": false,
+   "calado": 6.6,
+   "destino": "ARRCA",
+   "desde": "2026-12-28T22:31:22Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "755075000",
    "nombre": "IMPALA CAMPANA.",
    "bandera": "PY",
@@ -348,18 +341,6 @@
    "calado": 6.5,
    "destino": "AR SLO",
    "desde": "2026-12-29T08:51:02Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "538008378",
-   "nombre": "AVRA",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 199.0,
-   "fluvial": false,
-   "calado": 7.2,
-   "destino": "BRPNG>ARSLO",
-   "desde": "2026-12-29T09:51:06Z",
    "desde_antes": false
   },
   {
@@ -385,21 +366,9 @@
    "destino": "",
    "desde": "2026-12-29T14:31:23Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "701006926",
-   "nombre": "FAVORITO SAN ANTONIO",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 34.0,
-   "fluvial": true,
-   "calado": 2.8,
-   "destino": "",
-   "desde": "2026-12-29T15:21:07Z",
-   "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 14,
  "rio": {
   "fecha": "2026-12-28",
   "altura": 5.05
