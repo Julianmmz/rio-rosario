@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T14:51:02Z",
+ "actualizado": "2026-12-29T15:01:54Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -162,6 +162,44 @@
      "calado": 7.4,
      "destino": "AR RCA",
      "desde": "2026-12-28T19:41:07Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "cargill-argentina-alvear",
+   "nombre": "Cargill Argentina",
+   "localidad": "Alvear",
+   "buques": [
+    {
+     "mmsi": "352002017",
+     "nombre": "SOUNION",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 199.0,
+     "fluvial": false,
+     "calado": 6.4,
+     "destino": "AR ROS",
+     "desde": "2026-12-28T05:41:02Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
+   "nombre": "Punta Alvear - Cargill Argentina S.A.",
+   "localidad": "Pueblo Esther",
+   "buques": [
+    {
+     "mmsi": "352006561",
+     "nombre": "UM KANDA",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "fluvial": false,
+     "calado": 7.4,
+     "destino": "ARROS",
+     "desde": "2026-12-27T17:21:02Z",
      "desde_antes": false
     }
    ]
@@ -404,15 +442,15 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006297",
-   "nombre": "ANTONIO MARIA FERRO",
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
    "bandera": "AR",
    "tipo": "carga",
-   "eslora": 45.0,
-   "fluvial": true,
-   "calado": 3.3,
-   "destino": "KM 376",
-   "desde": "2026-12-29T13:31:27Z",
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
+   "destino": "",
+   "desde": "2026-12-29T14:31:23Z",
    "desde_antes": false
   }
  ],
