@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T16:01:39Z",
+ "actualizado": "2026-12-29T16:11:04Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -167,25 +167,6 @@
    ]
   },
   {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "564045000",
-     "nombre": "MTM SAVANNAH",
-     "bandera": "SG",
-     "tipo": "tanquero",
-     "eslora": 150.0,
-     "fluvial": false,
-     "calado": 6.1,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-29T14:51:02Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "cargill-argentina-alvear",
    "nombre": "Cargill Argentina",
    "localidad": "Alvear",
@@ -238,18 +219,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "477410900",
-   "nombre": "BBG BEIHAI",
-   "bandera": "HK",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.0,
-   "destino": "AR ASO",
-   "desde": "2026-12-24T22:21:16Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538012927",
    "nombre": "DELIGHT DIVA",
    "bandera": "MH",
@@ -259,18 +228,6 @@
    "calado": 7.5,
    "destino": "ARNEC",
    "desde": "2026-12-26T09:11:03Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "255915951",
-   "nombre": "TRUE PRESTIGE",
-   "bandera": "PT",
-   "tipo": "carga",
-   "eslora": 175.0,
-   "fluvial": false,
-   "calado": 6.0,
-   "destino": "ROSARIO",
-   "desde": "2026-12-26T13:41:00Z",
    "desde_antes": false
   },
   {
@@ -304,8 +261,8 @@
    "tipo": "carga",
    "eslora": 183.0,
    "fluvial": false,
-   "calado": 6.4,
-   "destino": "AR SLO",
+   "calado": 10.2,
+   "destino": "PE CLL",
    "desde": "2026-12-27T23:01:41Z",
    "desde_antes": false
   },
@@ -442,7 +399,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 12,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-28",
   "altura": 5.05
