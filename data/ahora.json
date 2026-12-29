@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T15:01:54Z",
+ "actualizado": "2026-12-29T15:11:02Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -36,25 +36,6 @@
      "calado": 6.1,
      "destino": "RECALADA",
      "desde": "2026-12-28T09:01:40Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "terminal-6-s-a-timbues",
-   "nombre": "Terminal 6 S.A",
-   "localidad": "Timbúes",
-   "buques": [
-    {
-     "mmsi": "352002033",
-     "nombre": "COOL BREEZE",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 177.0,
-     "fluvial": false,
-     "calado": 6.5,
-     "destino": "ARSLO",
-     "desde": "2026-12-27T20:01:34Z",
      "desde_antes": false
     }
    ]
@@ -418,18 +399,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "210737000",
-   "nombre": "MIRANDA",
-   "bandera": "CY",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.0,
-   "destino": "AR SLO",
-   "desde": "2026-12-29T09:01:39Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538008378",
    "nombre": "AVRA",
    "bandera": "MH",
@@ -439,6 +408,18 @@
    "calado": 7.2,
    "destino": "BRPNG>ARSLO",
    "desde": "2026-12-29T09:51:06Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "701001264",
+   "nombre": "TRIUNFOS",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 27.0,
+   "fluvial": true,
+   "calado": null,
+   "destino": "",
+   "desde": "2026-12-29T12:51:02Z",
    "desde_antes": false
   },
   {
@@ -454,7 +435,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 15,
  "rio": {
   "fecha": "2026-12-28",
   "altura": 5.05
