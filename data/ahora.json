@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T09:21:04Z",
+ "actualizado": "2026-12-29T09:31:26Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -193,25 +193,6 @@
    ]
   },
   {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
-   "buques": [
-    {
-     "mmsi": "352006561",
-     "nombre": "UM KANDA",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 7.4,
-     "destino": "ARROS",
-     "desde": "2026-12-27T17:21:02Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "zona-franca-santafesina-villa-constitucion",
    "nombre": "Zona Franca Santafesina",
    "localidad": "Villa Constitución",
@@ -365,18 +346,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "311001163",
-   "nombre": "MYTIKAS",
-   "bandera": "BS",
-   "tipo": "carga",
-   "eslora": 183.0,
-   "fluvial": false,
-   "calado": 6.7,
-   "destino": "AR SLO",
-   "desde": "2026-12-28T22:10:59Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "212426000",
    "nombre": "AEOLIA",
    "bandera": "CY",
@@ -386,18 +355,6 @@
    "calado": 6.6,
    "destino": "ARRCA",
    "desde": "2026-12-28T22:31:22Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "249804000",
-   "nombre": "SUMMER LADY",
-   "bandera": "MT",
-   "tipo": "carga",
-   "eslora": 197.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "AR SLO",
-   "desde": "2026-12-29T04:31:23Z",
    "desde_antes": false
   },
   {
@@ -425,7 +382,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-28",
   "altura": 5.05
