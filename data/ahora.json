@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T10:11:04Z",
+ "actualizado": "2026-12-29T10:21:00Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -150,6 +150,25 @@
      "calado": 7.4,
      "destino": "AR RCA",
      "desde": "2026-12-28T19:41:07Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "cargill-argentina-alvear",
+   "nombre": "Cargill Argentina",
+   "localidad": "Alvear",
+   "buques": [
+    {
+     "mmsi": "352002017",
+     "nombre": "SOUNION",
+     "bandera": "PA",
+     "tipo": "carga",
+     "eslora": 199.0,
+     "fluvial": false,
+     "calado": 6.4,
+     "destino": "AR ROS",
+     "desde": "2026-12-28T05:41:02Z",
      "desde_antes": false
     }
    ]
@@ -411,7 +430,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-28",
   "altura": 5.05
