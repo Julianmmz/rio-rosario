@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T14:41:14Z",
+ "actualizado": "2026-12-29T14:51:02Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -86,25 +86,6 @@
      "calado": 6.5,
      "destino": "AR SLO",
      "desde": "2026-12-29T10:11:04Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "oil-combustibles-puerto-general-san-martin",
-   "nombre": "Oil Combustibles",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "701138000",
-     "nombre": "POLARIS",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 128.0,
-     "fluvial": false,
-     "calado": 7.2,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-26T21:31:22Z",
      "desde_antes": false
     }
    ]
@@ -219,18 +200,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "538005964",
-   "nombre": "MERCHIA",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 200.0,
-   "fluvial": false,
-   "calado": 7.4,
-   "destino": "AR.ROS",
-   "desde": "2026-12-23T02:41:04Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "477410900",
    "nombre": "BBG BEIHAI",
    "bandera": "HK",
@@ -252,6 +221,18 @@
    "calado": 7.5,
    "destino": "ARNEC",
    "desde": "2026-12-26T09:11:03Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "255915951",
+   "nombre": "TRUE PRESTIGE",
+   "bandera": "PT",
+   "tipo": "carga",
+   "eslora": 175.0,
+   "fluvial": false,
+   "calado": 6.0,
+   "destino": "ROSARIO",
+   "desde": "2026-12-26T13:41:00Z",
    "desde_antes": false
   },
   {
@@ -435,7 +416,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 13,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-28",
   "altura": 5.05
