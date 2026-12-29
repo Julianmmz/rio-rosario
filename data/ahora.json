@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T06:31:24Z",
+ "actualizado": "2026-12-29T06:51:04Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -207,6 +207,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "477410900",
+   "nombre": "BBG BEIHAI",
+   "bandera": "HK",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.0,
+   "destino": "AR ASO",
+   "desde": "2026-12-24T22:21:16Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "538012927",
    "nombre": "DELIGHT DIVA",
    "bandera": "MH",
@@ -325,9 +337,21 @@
    "destino": "AR SLO",
    "desde": "2026-12-29T04:31:23Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "755075000",
+   "nombre": "IMPALA CAMPANA.",
+   "bandera": "PY",
+   "tipo": "tanquero",
+   "eslora": 296.0,
+   "fluvial": true,
+   "calado": 2.8,
+   "destino": "SAN LORENZO ARG.",
+   "desde": "2026-12-29T06:21:02Z",
+   "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-28",
   "altura": 5.05
