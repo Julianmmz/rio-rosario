@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T21:01:43Z",
+ "actualizado": "2026-12-29T21:11:04Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -427,14 +427,14 @@
    "desde_antes": false
   },
   {
-   "mmsi": "636017984",
-   "nombre": "SHU GUANG",
-   "bandera": "LR",
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
+   "bandera": "AR",
    "tipo": "carga",
-   "eslora": 229.0,
+   "eslora": 41.0,
    "fluvial": false,
-   "calado": 7.7,
-   "destino": "AR ROS",
+   "calado": 2.4,
+   "destino": "",
    "desde": "2026-12-29T19:21:25Z",
    "desde_antes": false
   },
@@ -449,9 +449,21 @@
    "destino": "AR SLO",
    "desde": "2026-12-29T20:01:51Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "352001185",
+   "nombre": "THESEUS I",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 200.0,
+   "fluvial": false,
+   "calado": 6.9,
+   "destino": "RECALADA",
+   "desde": "2026-12-29T20:41:02Z",
+   "desde_antes": false
   }
  ],
- "navegando": 13,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-28",
   "altura": 5.05
