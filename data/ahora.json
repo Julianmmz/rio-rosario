@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T20:21:03Z",
+ "actualizado": "2026-12-29T20:31:24Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -205,25 +205,6 @@
    ]
   },
   {
-   "id": "a-c-a-san-lorenzo-san-lorenzo",
-   "nombre": "A.C.A. San Lorenzo",
-   "localidad": "San Lorenzo",
-   "buques": [
-    {
-     "mmsi": "636018214",
-     "nombre": "VILLA DESTE",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 10.5,
-     "destino": "NECOCHEA  AR",
-     "desde": "2026-12-27T16:10:59Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "aceitera-vicentin-fray-luis-beltran",
    "nombre": "Aceitera Vicentín",
    "localidad": "Fray Luis Beltran",
@@ -347,18 +328,6 @@
    "calado": 6.9,
    "destino": "SAN LORENZO",
    "desde": "2026-12-27T20:20:59Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "352002979",
-   "nombre": "EVA ISTANBUL",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 179.0,
-   "fluvial": false,
-   "calado": 6.7,
-   "destino": "ARROS",
-   "desde": "2026-12-28T01:11:02Z",
    "desde_antes": false
   },
   {
@@ -540,21 +509,9 @@
    "destino": "",
    "desde": "2026-12-29T19:51:03Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "701006876",
-   "nombre": "RIO BARADERO",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 21.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-29T19:51:03Z",
-   "desde_antes": false
   }
  ],
- "navegando": 12,
+ "navegando": 13,
  "rio": {
   "fecha": "2026-12-28",
   "altura": 5.05
