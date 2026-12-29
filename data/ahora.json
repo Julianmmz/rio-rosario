@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T09:57:52Z",
+ "actualizado": "2026-12-29T10:01:37Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -327,6 +327,30 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006297",
+   "nombre": "ANTONIO MARIA FERRO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 45.0,
+   "fluvial": true,
+   "calado": 3.3,
+   "destino": "KM 376",
+   "desde": "2026-12-28T19:51:07Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "311001163",
+   "nombre": "MYTIKAS",
+   "bandera": "BS",
+   "tipo": "carga",
+   "eslora": 183.0,
+   "fluvial": false,
+   "calado": 6.7,
+   "destino": "AR SLO",
+   "desde": "2026-12-28T22:10:59Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "212426000",
    "nombre": "AEOLIA",
    "bandera": "CY",
@@ -399,7 +423,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-28",
   "altura": 5.05
