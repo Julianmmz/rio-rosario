@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T20:51:03Z",
+ "actualizado": "2026-12-29T21:01:43Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -205,25 +205,6 @@
    ]
   },
   {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "564045000",
-     "nombre": "MTM SAVANNAH",
-     "bandera": "SG",
-     "tipo": "tanquero",
-     "eslora": 150.0,
-     "fluvial": false,
-     "calado": 6.1,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-29T14:51:02Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "cargill-argentina-alvear",
    "nombre": "Cargill Argentina",
    "localidad": "Alvear",
@@ -238,6 +219,25 @@
      "calado": 6.4,
      "destino": "AR ROS",
      "desde": "2026-12-28T05:41:02Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
+   "nombre": "Punta Alvear - Cargill Argentina S.A.",
+   "localidad": "Pueblo Esther",
+   "buques": [
+    {
+     "mmsi": "636025806",
+     "nombre": "EPIC C",
+     "bandera": "LR",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "fluvial": false,
+     "calado": 6.4,
+     "destino": "ROSARIO",
+     "desde": "2026-12-29T18:11:20Z",
      "desde_antes": false
     }
    ]
@@ -439,18 +439,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701001264",
-   "nombre": "TRIUNFOS",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 27.0,
-   "fluvial": true,
-   "calado": null,
-   "destino": "",
-   "desde": "2026-12-29T19:51:03Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636020763",
    "nombre": "STAR ELIZABETH",
    "bandera": "LR",
@@ -463,7 +451,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 12,
+ "navegando": 13,
  "rio": {
   "fecha": "2026-12-28",
   "altura": 5.05
