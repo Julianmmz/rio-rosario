@@ -1,7 +1,26 @@
 {
- "actualizado": "2026-12-29T17:40:26Z",
+ "actualizado": "2026-12-29T17:51:02Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
+  {
+   "id": "renova-oliveros",
+   "nombre": "Renova",
+   "localidad": "Oliveros",
+   "buques": [
+    {
+     "mmsi": "212426000",
+     "nombre": "AEOLIA",
+     "bandera": "CY",
+     "tipo": "carga",
+     "eslora": 199.0,
+     "fluvial": false,
+     "calado": 6.6,
+     "destino": "ARRCA",
+     "desde": "2026-12-29T17:11:03Z",
+     "desde_antes": false
+    }
+   ]
+  },
   {
    "id": "louis-dreyfus-commodities-oliveros",
    "nombre": "Louis Dreyfus Commodities",
@@ -17,6 +36,25 @@
      "calado": 6.7,
      "destino": "AR SLO",
      "desde": "2026-12-27T04:40:59Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "cofco-international-argentina-s-a-timbues",
+   "nombre": "Cofco International Argentina S.A",
+   "localidad": "Timbúes",
+   "buques": [
+    {
+     "mmsi": "538008378",
+     "nombre": "AVRA",
+     "bandera": "MH",
+     "tipo": "carga",
+     "eslora": 199.0,
+     "fluvial": false,
+     "calado": 7.2,
+     "destino": "BRPNG>ARSLO",
+     "desde": "2026-12-29T17:11:03Z",
      "desde_antes": false
     }
    ]
@@ -146,25 +184,6 @@
      "desde_antes": false
     }
    ]
-  },
-  {
-   "id": "cargill-argentina-alvear",
-   "nombre": "Cargill Argentina",
-   "localidad": "Alvear",
-   "buques": [
-    {
-     "mmsi": "352002017",
-     "nombre": "SOUNION",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 199.0,
-     "fluvial": false,
-     "calado": 6.4,
-     "destino": "AR ROS",
-     "desde": "2026-12-28T05:41:02Z",
-     "desde_antes": false
-    }
-   ]
   }
  ],
  "fondeados": [
@@ -229,6 +248,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "352002979",
+   "nombre": "EVA ISTANBUL",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 179.0,
+   "fluvial": false,
+   "calado": 6.7,
+   "destino": "ARROS",
+   "desde": "2026-12-28T01:11:02Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "701001056",
    "nombre": "ENRICO H",
    "bandera": "AR",
@@ -277,18 +308,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006242",
-   "nombre": "JILGUERO 1",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 60.0,
-   "fluvial": true,
-   "calado": 2.6,
-   "destino": "SAN NICOLASS",
-   "desde": "2026-12-29T01:21:03Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "755075000",
    "nombre": "IMPALA CAMPANA.",
    "bandera": "PY",
@@ -325,7 +344,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 18,
+ "navegando": 17,
  "rio": {
   "fecha": "2026-12-28",
   "altura": 5.05
