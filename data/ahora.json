@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T19:51:03Z",
+ "actualizado": "2026-12-29T20:01:51Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -243,25 +243,6 @@
    ]
   },
   {
-   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
-   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
-   "localidad": "Puerto Arroyo Seco",
-   "buques": [
-    {
-     "mmsi": "538013332",
-     "nombre": "LIMA TRADER",
-     "bandera": "MH",
-     "tipo": "carga",
-     "eslora": 190.0,
-     "fluvial": false,
-     "calado": 6.2,
-     "destino": "ROSARIO",
-     "desde": "2026-12-29T01:11:16Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "zona-franca-santafesina-villa-constitucion",
    "nombre": "Zona Franca Santafesina",
    "localidad": "Villa Constitución",
@@ -497,9 +478,33 @@
    "destino": "VILLETA-PY",
    "desde": "2026-12-29T18:51:03Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701007072",
+   "nombre": "BASTIANIN",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 41.0,
+   "fluvial": false,
+   "calado": 2.4,
+   "destino": "",
+   "desde": "2026-12-29T19:21:25Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "636017984",
+   "nombre": "SHU GUANG",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.7,
+   "destino": "AR ROS",
+   "desde": "2026-12-29T19:21:25Z",
+   "desde_antes": false
   }
  ],
- "navegando": 19,
+ "navegando": 16,
  "rio": {
   "fecha": "2026-12-28",
   "altura": 5.05
