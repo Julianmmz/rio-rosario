@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T17:11:03Z",
+ "actualizado": "2026-12-29T17:21:04Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -67,25 +67,6 @@
      "calado": 6.5,
      "destino": "AR SLO",
      "desde": "2026-12-29T10:11:04Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "oil-combustibles-puerto-general-san-martin",
-   "nombre": "Oil Combustibles",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "701138000",
-     "nombre": "POLARIS",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 128.0,
-     "fluvial": false,
-     "calado": 7.2,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-26T21:31:22Z",
      "desde_antes": false
     }
    ]
@@ -237,7 +218,7 @@
    "tipo": "carga",
    "eslora": 229.0,
    "fluvial": false,
-   "calado": 7.5,
+   "calado": 10.5,
    "destino": "ARNEC",
    "desde": "2026-12-26T09:11:03Z",
    "desde_antes": false
@@ -276,18 +257,6 @@
    "calado": 10.2,
    "destino": "PE CLL",
    "desde": "2026-12-27T23:01:41Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "352002979",
-   "nombre": "EVA ISTANBUL",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 179.0,
-   "fluvial": false,
-   "calado": 6.7,
-   "destino": "ARROS",
-   "desde": "2026-12-28T01:11:02Z",
    "desde_antes": false
   },
   {
@@ -399,7 +368,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 14,
+ "navegando": 15,
  "rio": {
   "fecha": "2026-12-28",
   "altura": 5.05
