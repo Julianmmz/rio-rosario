@@ -1,45 +1,7 @@
 {
- "actualizado": "2026-12-30T15:21:07Z",
+ "actualizado": "2026-12-30T15:31:26Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
-  {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
-   "buques": [
-    {
-     "mmsi": "636025806",
-     "nombre": "EPIC C",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 6.4,
-     "destino": "ROSARIO",
-     "desde": "2026-12-29T18:11:20Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "muelle-sin-identificar-puerto-arroyo-seco",
-   "nombre": "Muelle sin identificar",
-   "localidad": "Puerto Arroyo Seco",
-   "buques": [
-    {
-     "mmsi": "701138000",
-     "nombre": "POLARIS",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 128.0,
-     "fluvial": false,
-     "calado": 7.8,
-     "destino": "ARROYO SECO",
-     "desde": "2026-12-30T01:51:02Z",
-     "desde_antes": false
-    }
-   ]
-  },
   {
    "id": "zona-franca-santafesina-villa-constitucion",
    "nombre": "Zona Franca Santafesina",
