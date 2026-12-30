@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T22:11:04Z",
+ "actualizado": "2026-12-30T22:21:04Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -84,6 +84,18 @@
    "localidad": "Puerto General San Martín",
    "buques": [
     {
+     "mmsi": "249804000",
+     "nombre": "SUMMER LADY",
+     "bandera": "MT",
+     "tipo": "carga",
+     "eslora": 197.0,
+     "fluvial": false,
+     "calado": 6.5,
+     "destino": "AR SLO",
+     "desde": "2026-12-29T10:11:04Z",
+     "desde_antes": false
+    },
+    {
      "mmsi": "311001163",
      "nombre": "MYTIKAS",
      "bandera": "BS",
@@ -131,25 +143,6 @@
      "calado": 6.6,
      "destino": "ARSLO",
      "desde": "2026-12-29T00:31:22Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "terminal-chacabuco-ypf-argentina-puerto-general-san-martin",
-   "nombre": "Terminal Chacabuco - YPF Argentina",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "701098000",
-     "nombre": "PUNTA MEDANOS",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 144.0,
-     "fluvial": false,
-     "calado": 7.9,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-29T19:41:07Z",
      "desde_antes": false
     }
    ]
