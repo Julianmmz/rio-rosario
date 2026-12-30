@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T11:31:31Z",
+ "actualizado": "2026-12-30T11:41:17Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -205,6 +205,25 @@
    ]
   },
   {
+   "id": "molinos-agro-fray-luis-beltran",
+   "nombre": "Molinos Agro",
+   "localidad": "Fray Luis Beltran",
+   "buques": [
+    {
+     "mmsi": "564045000",
+     "nombre": "MTM SAVANNAH",
+     "bandera": "SG",
+     "tipo": "tanquero",
+     "eslora": 150.0,
+     "fluvial": false,
+     "calado": 6.1,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-29T14:51:02Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "cargill-argentina-alvear",
    "nombre": "Cargill Argentina",
    "localidad": "Alvear",
@@ -302,18 +321,6 @@
    "calado": 2.5,
    "destino": "SAN LORENZO",
    "desde": "2026-12-28T02:21:02Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "755075000",
-   "nombre": "IMPALA CAMPANA.",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 296.0,
-   "fluvial": true,
-   "calado": 2.8,
-   "destino": "SAN LORENZO ARG.",
-   "desde": "2026-12-29T06:21:02Z",
    "desde_antes": false
   },
   {
@@ -461,7 +468,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 2,
+ "navegando": 3,
  "rio": {
   "fecha": "2026-12-29",
   "altura": 5.09
