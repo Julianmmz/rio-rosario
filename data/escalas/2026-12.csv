@@ -240,9 +240,9 @@ mmsi,imo,nombre,bandera,tipo_ais,eslora,fluvial,llegada,llegada_vista,salida,sal
 701006760,9813319,ALBERTO V,AR,80,114,no,2026-12-28T03:10:59Z,si,2026-12-28T08:21:05Z,si,transito,,,,2.8,2.8,DOCK SUD
 636019184,9855642,PSARROS D,LR,70,229,no,2026-12-28T09:51:20Z,si,,no,espera,,,,7.3,7.3,ARSLO
 701001264,,TRIUNFOS,AR,70,27,si,2026-12-28T10:31:28Z,si,2026-12-28T22:51:17Z,si,espera,,,,,,
-755004073,,MBIGUA,PY,79,50,si,2026-12-28T11:01:41Z,si,,no,carga,louis-dreyfus-commodities-oliveros,20.1,2.6,4.5,4.5,VILLETA-PY
+755004073,,MBIGUA,PY,79,50,si,2026-12-28T11:01:41Z,si,,no,carga,louis-dreyfus-commodities-oliveros,20.1,2.7,4.5,4.5,VILLETA-PY
 725001045,9580156,SPL ATACAMA,CL,70,180,no,2026-12-28T12:01:38Z,si,2026-12-28T12:51:01Z,si,transito,,,,10,10,ZONA COMUN
-636027150,9343625,ALETHINI,LR,70,177,no,2026-12-28T13:01:37Z,si,,no,carga,bunge-argentina-s-a-terminal-muelle-pampa-puerto-general-san-martin,5.0,41.4,6.6,6.6,ARSLO
+636027150,9343625,ALETHINI,LR,70,177,no,2026-12-28T13:01:37Z,si,,no,carga,bunge-argentina-s-a-terminal-muelle-pampa-puerto-general-san-martin,5.0,41.5,6.6,6.6,ARSLO
 701007072,2471,BASTIANIN,AR,70,41,no,2026-12-28T13:11:18Z,si,,no,espera,,,,2.4,2.4,
 755004318,,NAUTIC TWIN,PY,,120,si,2026-12-28T15:01:42Z,si,2026-12-29T03:51:04Z,si,transito,,,,2.8,2.8,ASUNCION
 212426000,9736157,AEOLIA,CY,70,199,no,2026-12-28T16:41:09Z,si,,no,carga,renova-oliveros,17.8,24.8,6.6,6.6,ARRCA
@@ -252,7 +252,7 @@ mmsi,imo,nombre,bandera,tipo_ais,eslora,fluvial,llegada,llegada_vista,salida,sal
 701006245,,SAN JOSE V,AR,79,95,si,2026-12-29T00:02:02Z,si,2026-12-29T21:01:43Z,si,espera,,,,2.5,2.5,ARROYO SECO
 538013332,9486570,LIMA TRADER,MH,70,190,no,2026-12-29T01:11:16Z,si,,no,carga,dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco,0.0,34.2,6.2,6.2,ROSARIO
 701006242,,JILGUERO 1,AR,79,60,si,2026-12-29T01:21:03Z,si,,no,espera,,,,2.6,2.6,SAN NICOLASS
-210737000,1094670,MIRANDA,CY,70,229,no,2026-12-29T03:01:37Z,si,,no,carga,terminal-6-s-a-timbues,6.0,26.4,7,7,AR SLO
+210737000,1094670,MIRANDA,CY,70,229,no,2026-12-29T03:01:37Z,si,,no,carga,terminal-6-s-a-timbues,6.0,26.5,7,7,AR SLO
 563314500,9888027,GENERAL GUISAN,SG,70,197,no,2026-12-29T03:51:04Z,si,,no,espera,,,,6.5,6.5,AR SLO
 755075000,,IMPALA CAMPANA.,PY,89,296,si,2026-12-29T03:51:04Z,si,,no,espera,,,,2.8,2.8,SAN LORENZO ARG.
 538008378,9859791,AVRA,MH,70,199,no,2026-12-29T04:11:00Z,si,,no,carga,cofco-international-argentina-s-a-timbues,6.3,24.8,7.2,7.2,BRPNG>ARSLO
