@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T04:21:04Z",
+ "actualizado": "2026-12-30T04:31:26Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -355,6 +355,18 @@
    "calado": 7.5,
    "destino": "ROSARIO",
    "desde": "2026-12-29T21:31:24Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "636017984",
+   "nombre": "SHU GUANG",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.7,
+   "destino": "AR ROS",
+   "desde": "2026-12-29T21:41:02Z",
    "desde_antes": false
   },
   {
