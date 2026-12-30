@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T22:01:39Z",
+ "actualizado": "2026-12-30T22:11:04Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -305,6 +305,18 @@
    "calado": 8.2,
    "destino": "RADA LA PLATA",
    "desde": "2026-12-30T14:41:05Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "538012887",
+   "nombre": "YANGON",
+   "bandera": "MH",
+   "tipo": "tanquero",
+   "eslora": 183.0,
+   "fluvial": false,
+   "calado": 7.5,
+   "destino": "ARSLO",
+   "desde": "2026-12-30T20:31:22Z",
    "desde_antes": false
   }
  ],
