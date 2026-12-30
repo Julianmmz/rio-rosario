@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T20:51:12Z",
+ "actualizado": "2026-12-30T21:01:39Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -162,6 +162,25 @@
      "calado": 7.9,
      "destino": "SAN LORENZO",
      "desde": "2026-12-29T19:41:07Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "axion-terminal-san-lorenzo-puerto-general-san-martin",
+   "nombre": "Axion Terminal San Lorenzo",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "755004073",
+     "nombre": "MBIGUA",
+     "bandera": "PY",
+     "tipo": "carga",
+     "eslora": 50.0,
+     "fluvial": true,
+     "calado": 4.5,
+     "destino": "VILLETA-PY",
+     "desde": "2026-12-30T20:31:22Z",
      "desde_antes": false
     }
    ]
@@ -361,9 +380,33 @@
    "destino": "AR SLO",
    "desde": "2026-12-30T17:40:59Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "538012887",
+   "nombre": "YANGON",
+   "bandera": "MH",
+   "tipo": "tanquero",
+   "eslora": 183.0,
+   "fluvial": false,
+   "calado": 7.5,
+   "destino": "ARSLO",
+   "desde": "2026-12-30T20:31:22Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "636015884",
+   "nombre": "GRACE C",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 186.0,
+   "fluvial": false,
+   "calado": 6.5,
+   "destino": "AR ROS",
+   "desde": "2026-12-30T20:31:22Z",
+   "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-30",
   "altura": 5.11
