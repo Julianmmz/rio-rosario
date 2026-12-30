@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T03:01:40Z",
+ "actualizado": "2026-12-30T03:07:52Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -401,15 +401,15 @@
    "desde_antes": false
   },
   {
-   "mmsi": "212759000",
-   "nombre": "IOLE R",
-   "bandera": "CY",
+   "mmsi": "636017984",
+   "nombre": "SHU GUANG",
+   "bandera": "LR",
    "tipo": "carga",
    "eslora": 229.0,
    "fluvial": false,
-   "calado": 8.8,
-   "destino": "RECALADA  P/S",
-   "desde": "2026-12-29T22:41:01Z",
+   "calado": 7.7,
+   "destino": "AR ROS",
+   "desde": "2026-12-29T21:41:02Z",
    "desde_antes": false
   },
   {
@@ -437,7 +437,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-29",
   "altura": 5.09
