@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T03:11:02Z",
+ "actualizado": "2026-12-30T03:21:05Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -200,6 +200,25 @@
      "calado": 6.4,
      "destino": "AR ROS",
      "desde": "2026-12-28T05:41:02Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
+   "nombre": "Punta Alvear - Cargill Argentina S.A.",
+   "localidad": "Pueblo Esther",
+   "buques": [
+    {
+     "mmsi": "636025806",
+     "nombre": "EPIC C",
+     "bandera": "LR",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "fluvial": false,
+     "calado": 6.4,
+     "destino": "ROSARIO",
+     "desde": "2026-12-29T18:11:20Z",
      "desde_antes": false
     }
    ]
@@ -416,9 +435,21 @@
    "destino": "VILLETA-PY",
    "desde": "2026-12-30T00:40:59Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "636016926",
+   "nombre": "HD STAR",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 169.0,
+   "fluvial": false,
+   "calado": 5.8,
+   "destino": "AR ROS",
+   "desde": "2026-12-30T02:41:10Z",
+   "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-29",
   "altura": 5.09
