@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T16:41:04Z",
+ "actualizado": "2026-12-30T16:51:06Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -148,25 +148,6 @@
    ]
   },
   {
-   "id": "bunge-argentina-s-a-terminal-muelle-dempa-puerto-general-san-martin",
-   "nombre": "Bunge Argentina S.A. - Terminal Muelle Dempa",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "538007659",
-     "nombre": "DISCOVERER",
-     "bandera": "MH",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 10.3,
-     "destino": "BRSSZ",
-     "desde": "2026-12-28T06:01:38Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "terminal-chacabuco-ypf-argentina-puerto-general-san-martin",
    "nombre": "Terminal Chacabuco - YPF Argentina",
    "localidad": "Puerto General San Martín",
@@ -200,25 +181,6 @@
      "calado": 8.8,
      "destino": "RECALADA  P/S",
      "desde": "2026-12-30T03:41:07Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "guide-s-a-villa-gobernador-galvez",
-   "nombre": "Guide S.A.",
-   "localidad": "Villa Gobernador Gálvez",
-   "buques": [
-    {
-     "mmsi": "352006443",
-     "nombre": "BOW OCELOT",
-     "bandera": "PA",
-     "tipo": "tanquero",
-     "eslora": 156.0,
-     "fluvial": false,
-     "calado": 7.3,
-     "destino": "AR ROS",
-     "desde": "2026-12-29T19:21:25Z",
      "desde_antes": false
     }
    ]
@@ -310,18 +272,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701001423",
-   "nombre": "GRISEL N",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 205.0,
-   "fluvial": false,
-   "calado": 7.5,
-   "destino": "ROSARIO",
-   "desde": "2026-12-29T21:31:24Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "477957200",
    "nombre": "JIN LI",
    "bandera": "HK",
@@ -406,7 +356,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-29",
   "altura": 5.09
