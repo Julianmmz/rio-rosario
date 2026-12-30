@@ -1,26 +1,7 @@
 {
- "actualizado": "2026-12-30T12:11:04Z",
+ "actualizado": "2026-12-30T12:21:05Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
-  {
-   "id": "renova-oliveros",
-   "nombre": "Renova",
-   "localidad": "Oliveros",
-   "buques": [
-    {
-     "mmsi": "212426000",
-     "nombre": "AEOLIA",
-     "bandera": "CY",
-     "tipo": "carga",
-     "eslora": 199.0,
-     "fluvial": false,
-     "calado": 6.6,
-     "destino": "ARRCA",
-     "desde": "2026-12-29T17:11:03Z",
-     "desde_antes": false
-    }
-   ]
-  },
   {
    "id": "louis-dreyfus-commodities-oliveros",
    "nombre": "Louis Dreyfus Commodities",
@@ -36,25 +17,6 @@
      "calado": 10.5,
      "destino": "ZONA COMUN",
      "desde": "2026-12-27T04:40:59Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cofco-international-argentina-s-a-timbues",
-   "nombre": "Cofco International Argentina S.A",
-   "localidad": "Timbúes",
-   "buques": [
-    {
-     "mmsi": "538008378",
-     "nombre": "AVRA",
-     "bandera": "MH",
-     "tipo": "carga",
-     "eslora": 199.0,
-     "fluvial": false,
-     "calado": 7.2,
-     "destino": "BRPNG>ARSLO",
-     "desde": "2026-12-29T17:11:03Z",
      "desde_antes": false
     }
    ]
@@ -127,166 +89,9 @@
      "desde_antes": false
     }
    ]
-  },
-  {
-   "id": "bunge-argentina-s-a-terminal-muelle-pampa-puerto-general-san-martin",
-   "nombre": "Bunge Argentina S.A. - Terminal Muelle Pampa",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "636027150",
-     "nombre": "ALETHINI",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 177.0,
-     "fluvial": false,
-     "calado": 6.6,
-     "destino": "ARSLO",
-     "desde": "2026-12-29T00:31:22Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "bunge-argentina-s-a-terminal-muelle-dempa-puerto-general-san-martin",
-   "nombre": "Bunge Argentina S.A. - Terminal Muelle Dempa",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "538007659",
-     "nombre": "DISCOVERER",
-     "bandera": "MH",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 5.6,
-     "destino": "ARSLO",
-     "desde": "2026-12-28T06:01:38Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "terminal-chacabuco-ypf-argentina-puerto-general-san-martin",
-   "nombre": "Terminal Chacabuco - YPF Argentina",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "701098000",
-     "nombre": "PUNTA MEDANOS",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 144.0,
-     "fluvial": false,
-     "calado": 7.9,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-29T19:41:07Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "a-c-a-san-lorenzo-san-lorenzo",
-   "nombre": "A.C.A. San Lorenzo",
-   "localidad": "San Lorenzo",
-   "buques": [
-    {
-     "mmsi": "212759000",
-     "nombre": "IOLE R",
-     "bandera": "CY",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 8.8,
-     "destino": "RECALADA  P/S",
-     "desde": "2026-12-30T03:41:07Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "564045000",
-     "nombre": "MTM SAVANNAH",
-     "bandera": "SG",
-     "tipo": "tanquero",
-     "eslora": 150.0,
-     "fluvial": false,
-     "calado": 6.1,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-29T14:51:02Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cargill-argentina-alvear",
-   "nombre": "Cargill Argentina",
-   "localidad": "Alvear",
-   "buques": [
-    {
-     "mmsi": "352002017",
-     "nombre": "SOUNION",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 199.0,
-     "fluvial": false,
-     "calado": 6.4,
-     "destino": "AR ROS",
-     "desde": "2026-12-28T05:41:02Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
-   "buques": [
-    {
-     "mmsi": "636025806",
-     "nombre": "EPIC C",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 6.4,
-     "destino": "ROSARIO",
-     "desde": "2026-12-29T18:11:20Z",
-     "desde_antes": false
-    }
-   ]
   }
  ],
  "fondeados": [
-  {
-   "mmsi": "538011258",
-   "nombre": "CHRISEA",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 225.0,
-   "fluvial": false,
-   "calado": 10.2,
-   "destino": "AR AVC",
-   "desde": "2026-12-20T23:01:50Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "538005964",
-   "nombre": "MERCHIA",
-   "bandera": "MH",
-   "tipo": "carga",
-   "eslora": 200.0,
-   "fluvial": false,
-   "calado": 7.4,
-   "destino": "AR.ROS",
-   "desde": "2026-12-23T02:41:04Z",
-   "desde_antes": false
-  },
   {
    "mmsi": "636023029",
    "nombre": "RED AZALEA",
@@ -297,30 +102,6 @@
    "calado": 6.9,
    "destino": "AR ROS",
    "desde": "2026-12-26T23:01:39Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "257474670",
-   "nombre": "SPAR POLLUX",
-   "bandera": "NO",
-   "tipo": "carga",
-   "eslora": 199.0,
-   "fluvial": false,
-   "calado": 6.9,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-27T20:20:59Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701001056",
-   "nombre": "ENRICO H",
-   "bandera": "AR",
-   "tipo": "tanquero",
-   "eslora": 218.0,
-   "fluvial": true,
-   "calado": 2.5,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-28T02:21:02Z",
    "desde_antes": false
   },
   {
@@ -336,30 +117,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "636020763",
-   "nombre": "STAR ELIZABETH",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 9.6,
-   "destino": "AR SLO",
-   "desde": "2026-12-29T20:01:51Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "352001185",
-   "nombre": "THESEUS I",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 200.0,
-   "fluvial": false,
-   "calado": 6.9,
-   "destino": "RECALADA",
-   "desde": "2026-12-29T20:41:02Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701001423",
    "nombre": "GRISEL N",
    "bandera": "AR",
@@ -369,42 +126,6 @@
    "calado": 7.5,
    "destino": "ROSARIO",
    "desde": "2026-12-29T21:31:24Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "477957200",
-   "nombre": "JIN LI",
-   "bandera": "HK",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 10.5,
-   "destino": "AR RCA",
-   "desde": "2026-12-29T23:51:02Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "636016926",
-   "nombre": "HD STAR",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 169.0,
-   "fluvial": false,
-   "calado": 5.8,
-   "destino": "AR ROS",
-   "desde": "2026-12-30T02:41:10Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "636019184",
-   "nombre": "PSARROS D",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.3,
-   "destino": "ARSLO",
-   "desde": "2026-12-30T05:21:06Z",
    "desde_antes": false
   },
   {
@@ -420,42 +141,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755004073",
-   "nombre": "MBIGUA",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 50.0,
-   "fluvial": true,
-   "calado": 4.5,
-   "destino": "VILLETA-PY",
-   "desde": "2026-12-30T07:41:03Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "563310500",
-   "nombre": "SHAKESPEARE BAY",
-   "bandera": "SG",
-   "tipo": "carga",
-   "eslora": 175.0,
-   "fluvial": false,
-   "calado": 6.0,
-   "destino": "RECALADA",
-   "desde": "2026-12-30T10:21:02Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "710027240",
-   "nombre": "MERCOSUL ITAJAI",
-   "bandera": "BR",
-   "tipo": "carga",
-   "eslora": 195.0,
-   "fluvial": false,
-   "calado": 7.5,
-   "destino": "ARROS",
-   "desde": "2026-12-30T10:31:24Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701153000",
    "nombre": "PAULINO C",
    "bandera": "AR",
@@ -468,7 +153,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 3,
+ "navegando": 2,
  "rio": {
   "fecha": "2026-12-29",
   "altura": 5.09
