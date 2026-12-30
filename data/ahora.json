@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T03:31:25Z",
+ "actualizado": "2026-12-30T03:41:07Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -341,6 +341,30 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755056000",
+   "nombre": "RE KYRIOS",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 397.0,
+   "fluvial": true,
+   "calado": 2.9,
+   "destino": "ASUNCION",
+   "desde": "2026-12-29T09:31:26Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "255915951",
+   "nombre": "TRUE PRESTIGE",
+   "bandera": "PT",
+   "tipo": "carga",
+   "eslora": 175.0,
+   "fluvial": false,
+   "calado": 6.0,
+   "destino": "ROSARIO",
+   "desde": "2026-12-29T16:41:02Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "563314500",
    "nombre": "GENERAL GUISAN",
    "bandera": "SG",
@@ -374,6 +398,18 @@
    "calado": 6.9,
    "destino": "RECALADA",
    "desde": "2026-12-29T20:41:02Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "352002979",
+   "nombre": "EVA ISTANBUL",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 179.0,
+   "fluvial": false,
+   "calado": 6.7,
+   "destino": "ARROS",
+   "desde": "2026-12-29T21:11:04Z",
    "desde_antes": false
   },
   {
