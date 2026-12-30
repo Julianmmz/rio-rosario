@@ -162,7 +162,7 @@ mmsi,imo,nombre,bandera,tipo_ais,eslora,fluvial,llegada,llegada_vista,salida,sal
 538008584,9788679,ND MARITSA,MH,70,200,no,2026-12-21T09:40:56Z,si,,no,carga,louis-dreyfus-commodities-oliveros,131.8,82.5,6.7,10.5,ZONA COMUN
 755075000,,IMPALA CAMPANA.,PY,89,296,si,2026-12-21T10:01:35Z,si,2026-12-21T17:11:13Z,si,transito,,,,2.8,2.8,SAN PEDRO KM 238
 538011512,1043619,DUBAI NATURE,MH,71,199,no,2026-12-21T10:20:55Z,si,2026-12-27T00:50:58Z,si,carga,cofco-international-argentina-s-a-timbues,34.7,87.5,7.1,10.5,KEMBA
-255727000,9769697,NANJING CONFIDENCE,PT,70,180,no,2026-12-21T11:01:38Z,si,,no,carga,zona-franca-santafesina-villa-constitucion,36.5,182.0,6.3,6.3,AR VCN
+255727000,9769697,NANJING CONFIDENCE,PT,70,180,no,2026-12-21T11:01:38Z,si,,no,carga,zona-franca-santafesina-villa-constitucion,36.5,182.2,6.3,6.3,AR VCN
 249191000,1050155,TOINY,MT,70,229,no,2026-12-21T11:50:57Z,si,2026-12-26T07:11:04Z,si,carga,molinos-agro-fray-luis-beltran|aceitera-vicentin-fray-luis-beltran,5.5,99.9,6.9,10.5,RIO GRANDE
 352001914,9493224,ST. OLGA,PA,79,169,no,2026-12-21T12:31:17Z,si,2026-12-26T18:31:25Z,si,carga,cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin,5.3,108.3,5.6,10.1,SY TTS
 563348300,9379985,GINGA PANTHER,SG,89,161,no,2026-12-21T14:20:58Z,si,2026-12-27T09:51:00Z,si,carga,molinos-agro-fray-luis-beltran,74.8,54.5,6.5,10.4,PORT LOUIS
@@ -223,7 +223,7 @@ mmsi,imo,nombre,bandera,tipo_ais,eslora,fluvial,llegada,llegada_vista,salida,sal
 755042000,,RE ASUNCION,PY,82,106,si,2026-12-26T09:21:01Z,si,2026-12-26T09:51:05Z,no,carga,cargill-argentina-alvear,0.0,0.5,2.6,2.6,TRES FRONTERAS
 701006297,,ANTONIO MARIA FERRO,AR,70,45,si,2026-12-26T10:01:33Z,si,2026-12-29T21:41:02Z,no,espera,,,,3.3,3.3,KM 376
 701006245,,SAN JOSE V,AR,79,95,si,2026-12-26T10:31:24Z,si,2026-12-28T07:11:02Z,si,espera,,,,2.5,2.5,ARROYO SECO
-701138000,9388235,POLARIS,AR,81,128,no,2026-12-26T10:51:00Z,si,,no,carga,oil-combustibles-puerto-general-san-martin|muelle-sin-identificar-puerto-arroyo-seco,3.2,86.8,7.2,7.8,ARROYO SECO
+701138000,9388235,POLARIS,AR,81,128,no,2026-12-26T10:51:00Z,si,,no,carga,oil-combustibles-puerto-general-san-martin|muelle-sin-identificar-puerto-arroyo-seco,3.2,87.0,7.2,7.8,ARROYO SECO
 701001056,,ENRICO H,AR,80,218,si,2026-12-26T12:21:02Z,si,2026-12-27T18:50:57Z,si,espera,,,,2.5,2.5,SAN LORENZO
 755075000,,IMPALA CAMPANA.,PY,89,296,si,2026-12-26T14:31:19Z,si,2026-12-28T19:31:21Z,si,espera,,,,2.8,2.8,SAN LORENZO ARG.
 538009801,9466740,HELIOS,MH,80,145,no,2026-12-26T21:01:38Z,si,2026-12-30T02:21:01Z,si,carga,axion-terminal-san-lorenzo-puerto-general-san-martin,0.0,65.3,9,5.9,CAMPANA
@@ -270,7 +270,7 @@ mmsi,imo,nombre,bandera,tipo_ais,eslora,fluvial,llegada,llegada_vista,salida,sal
 352001185,9919644,THESEUS I,PA,70,200,no,2026-12-29T15:01:54Z,si,,no,espera,,,,6.9,6.9,RECALADA
 215658000,9691395,PS FRAMURA,MT,79,223,no,2026-12-29T16:21:05Z,si,2026-12-29T20:21:03Z,si,transito,,,,6.4,10.5,ARBHI
 212759000,9363132,IOLE R,CY,70,229,no,2026-12-29T16:51:01Z,si,,no,carga,a-c-a-san-lorenzo-san-lorenzo,4.3,11.5,8.8,8.8,RECALADA  P/S
-636025806,1045954,EPIC C,LR,70,229,no,2026-12-29T17:11:03Z,si,,no,carga,punta-alvear-cargill-argentina-s-a-pueblo-esther,0.0,21.0,6.4,6.4,ROSARIO
+636025806,1045954,EPIC C,LR,70,229,no,2026-12-29T17:11:03Z,si,,no,carga,punta-alvear-cargill-argentina-s-a-pueblo-esther,0.0,21.2,6.4,6.4,ROSARIO
 701006856,,PILCOMAYO,AR,70,52,si,2026-12-29T18:11:20Z,si,,no,espera,,,,,,
 701006857,,BAP  24,AR,70,33,si,2026-12-29T18:21:02Z,si,,no,espera,,,,,,
 701006876,,RIO BARADERO,AR,70,21,si,2026-12-29T19:41:07Z,si,,no,espera,,,,,,
