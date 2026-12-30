@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T02:41:10Z",
+ "actualizado": "2026-12-30T02:51:03Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -205,20 +205,20 @@
    ]
   },
   {
-   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
-   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
-   "localidad": "Puerto Arroyo Seco",
+   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
+   "nombre": "Punta Alvear - Cargill Argentina S.A.",
+   "localidad": "Pueblo Esther",
    "buques": [
     {
-     "mmsi": "538013332",
-     "nombre": "LIMA TRADER",
-     "bandera": "MH",
+     "mmsi": "636025806",
+     "nombre": "EPIC C",
+     "bandera": "LR",
      "tipo": "carga",
-     "eslora": 190.0,
+     "eslora": 229.0,
      "fluvial": false,
-     "calado": 6.2,
+     "calado": 6.4,
      "destino": "ROSARIO",
-     "desde": "2026-12-29T01:11:16Z",
+     "desde": "2026-12-29T18:11:20Z",
      "desde_antes": false
     }
    ]
