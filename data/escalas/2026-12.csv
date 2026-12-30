@@ -169,7 +169,7 @@ mmsi,imo,nombre,bandera,tipo_ais,eslora,fluvial,llegada,llegada_vista,salida,sal
 538008584,9788679,ND MARITSA,MH,70,200,no,2026-12-21T09:40:56Z,si,,no,carga,louis-dreyfus-commodities-oliveros,131.8,75.8,6.7,10.5,ZONA COMUN
 755075000,,IMPALA CAMPANA.,PY,89,296,si,2026-12-21T10:01:35Z,si,2026-12-21T17:11:13Z,si,transito,,,,2.8,2.8,SAN PEDRO KM 238
 538011512,1043619,DUBAI NATURE,MH,71,199,no,2026-12-21T10:20:55Z,si,2026-12-27T00:50:58Z,si,carga,cofco-international-argentina-s-a-timbues,34.7,87.5,7.1,10.5,KEMBA
-255727000,9769697,NANJING CONFIDENCE,PT,70,180,no,2026-12-21T11:01:38Z,si,,no,carga,zona-franca-santafesina-villa-constitucion,36.5,177.0,6.3,6.3,AR VCN
+255727000,9769697,NANJING CONFIDENCE,PT,70,180,no,2026-12-21T11:01:38Z,si,,no,carga,zona-franca-santafesina-villa-constitucion,36.5,177.2,6.3,6.3,AR VCN
 249191000,1050155,TOINY,MT,70,229,no,2026-12-21T11:50:57Z,si,2026-12-26T07:11:04Z,si,carga,molinos-agro-fray-luis-beltran|aceitera-vicentin-fray-luis-beltran,5.5,99.9,6.9,10.5,RIO GRANDE
 352001914,9493224,ST. OLGA,PA,79,169,no,2026-12-21T12:31:17Z,si,2026-12-26T18:31:25Z,si,carga,cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin,5.3,108.3,5.6,10.1,SY TTS
 563348300,9379985,GINGA PANTHER,SG,89,161,no,2026-12-21T14:20:58Z,si,2026-12-27T09:51:00Z,si,carga,molinos-agro-fray-luis-beltran,74.8,54.5,6.5,10.4,PORT LOUIS
@@ -228,7 +228,7 @@ mmsi,imo,nombre,bandera,tipo_ais,eslora,fluvial,llegada,llegada_vista,salida,sal
 538013332,9486570,LIMA TRADER,MH,70,190,no,2026-12-26T08:41:01Z,si,2026-12-27T07:11:00Z,no,espera,,,,6.2,6.2,ROSARIO
 255915951,9494814,TRUE PRESTIGE,PT,70,175,no,2026-12-26T09:01:36Z,si,,no,espera,,,,6,6,ROSARIO
 755042000,,RE ASUNCION,PY,82,106,si,2026-12-26T09:21:01Z,si,2026-12-26T09:51:05Z,no,carga,cargill-argentina-alvear,0.0,0.5,2.6,2.6,TRES FRONTERAS
-701006297,,ANTONIO MARIA FERRO,AR,70,45,si,2026-12-26T10:01:33Z,si,,no,espera,,,,3.3,3.3,KM 376
+701006297,,ANTONIO MARIA FERRO,AR,70,45,si,2026-12-26T10:01:33Z,si,2026-12-29T21:41:02Z,no,espera,,,,3.3,3.3,KM 376
 701006245,,SAN JOSE V,AR,79,95,si,2026-12-26T10:31:24Z,si,2026-12-28T07:11:02Z,si,espera,,,,2.5,2.5,ARROYO SECO
 701138000,9388235,POLARIS,AR,81,128,no,2026-12-26T10:51:00Z,si,,no,carga,oil-combustibles-puerto-general-san-martin,3.2,73.5,7.2,7.8,ARROYO SECO
 701001056,,ENRICO H,AR,80,218,si,2026-12-26T12:21:02Z,si,2026-12-27T18:50:57Z,si,espera,,,,2.5,2.5,SAN LORENZO
@@ -287,3 +287,4 @@ mmsi,imo,nombre,bandera,tipo_ais,eslora,fluvial,llegada,llegada_vista,salida,sal
 710027240,9697002,MERCOSUL ITAJAI,BR,71,195,no,2026-12-30T01:41:00Z,si,,no,transito,,,,7.5,7.5,ARROS
 636017741,9792008,SOUTHERN PUMA,LR,89,157,no,2026-12-30T01:51:02Z,si,,no,espera,,,,7,7,AR SLO
 563310500,9542661,SHAKESPEARE BAY,SG,70,175,no,2026-12-30T03:21:05Z,si,,no,transito,,,,6,6,RECALADA
+701006297,,ANTONIO MARIA FERRO,AR,70,45,si,2026-12-30T10:21:02Z,si,,no,transito,,,,3.3,3.3,KM 376
