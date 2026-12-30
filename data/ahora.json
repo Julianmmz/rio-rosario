@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T23:11:02Z",
+ "actualizado": "2026-12-30T23:12:56Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -200,6 +200,25 @@
      "calado": 8.8,
      "destino": "RECALADA  P/S",
      "desde": "2026-12-30T03:41:07Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "molinos-agro-fray-luis-beltran",
+   "nombre": "Molinos Agro",
+   "localidad": "Fray Luis Beltran",
+   "buques": [
+    {
+     "mmsi": "538007973",
+     "nombre": "V ISALOS",
+     "bandera": "MH",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.1,
+     "destino": "AR SLO",
+     "desde": "2026-12-30T22:11:04Z",
      "desde_antes": false
     }
    ]
