@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T21:11:03Z",
+ "actualizado": "2026-12-30T21:21:03Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -205,20 +205,20 @@
    ]
   },
   {
-   "id": "guide-s-a-villa-gobernador-galvez",
-   "nombre": "Guide S.A.",
-   "localidad": "Villa Gobernador Gálvez",
+   "id": "molinos-agro-fray-luis-beltran",
+   "nombre": "Molinos Agro",
+   "localidad": "Fray Luis Beltran",
    "buques": [
     {
-     "mmsi": "701001423",
-     "nombre": "GRISEL N",
-     "bandera": "AR",
-     "tipo": "carga",
-     "eslora": 205.0,
+     "mmsi": "564045000",
+     "nombre": "MTM SAVANNAH",
+     "bandera": "SG",
+     "tipo": "tanquero",
+     "eslora": 150.0,
      "fluvial": false,
-     "calado": 7.5,
-     "destino": "ROSARIO",
-     "desde": "2026-12-30T19:11:04Z",
+     "calado": 6.1,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-29T14:51:02Z",
      "desde_antes": false
     }
    ]
@@ -382,6 +382,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "701006297",
+   "nombre": "ANTONIO MARIA FERRO",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 45.0,
+   "fluvial": true,
+   "calado": 3.3,
+   "destino": "KM 376",
+   "desde": "2026-12-30T18:41:15Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "538012887",
    "nombre": "YANGON",
    "bandera": "MH",
@@ -392,21 +404,9 @@
    "destino": "ARSLO",
    "desde": "2026-12-30T20:31:22Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "636015884",
-   "nombre": "GRACE C",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 186.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "AR ROS",
-   "desde": "2026-12-30T20:31:22Z",
-   "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-30",
   "altura": 5.11
