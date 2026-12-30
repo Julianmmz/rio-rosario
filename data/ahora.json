@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T04:51:02Z",
+ "actualizado": "2026-12-30T05:01:54Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -222,6 +222,25 @@
      "desde_antes": false
     }
    ]
+  },
+  {
+   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
+   "nombre": "Punta Alvear - Cargill Argentina S.A.",
+   "localidad": "Pueblo Esther",
+   "buques": [
+    {
+     "mmsi": "636025806",
+     "nombre": "EPIC C",
+     "bandera": "LR",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "fluvial": false,
+     "calado": 6.4,
+     "destino": "ROSARIO",
+     "desde": "2026-12-29T18:11:20Z",
+     "desde_antes": false
+    }
+   ]
   }
  ],
  "fondeados": [
@@ -286,18 +305,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "636019184",
-   "nombre": "PSARROS D",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 229.0,
-   "fluvial": false,
-   "calado": 7.3,
-   "destino": "ARSLO",
-   "desde": "2026-12-28T15:51:03Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "755075000",
    "nombre": "IMPALA CAMPANA.",
    "bandera": "PY",
@@ -307,30 +314,6 @@
    "calado": 2.8,
    "destino": "SAN LORENZO ARG.",
    "desde": "2026-12-29T06:21:02Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "755056000",
-   "nombre": "RE KYRIOS",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 397.0,
-   "fluvial": true,
-   "calado": 2.9,
-   "destino": "ASUNCION",
-   "desde": "2026-12-29T09:31:26Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "255915951",
-   "nombre": "TRUE PRESTIGE",
-   "bandera": "PT",
-   "tipo": "carga",
-   "eslora": 175.0,
-   "fluvial": false,
-   "calado": 6.0,
-   "destino": "ROSARIO",
-   "desde": "2026-12-29T16:41:02Z",
    "desde_antes": false
   },
   {
@@ -428,9 +411,21 @@
    "destino": "AR ROS",
    "desde": "2026-12-30T02:41:10Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701006242",
+   "nombre": "JILGUERO 1",
+   "bandera": "AR",
+   "tipo": "carga",
+   "eslora": 60.0,
+   "fluvial": true,
+   "calado": 2.6,
+   "destino": "SAN NICOLASS",
+   "desde": "2026-12-30T03:21:05Z",
+   "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-29",
   "altura": 5.09
