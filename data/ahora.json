@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T11:21:04Z",
+ "actualizado": "2026-12-30T11:31:31Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -241,25 +241,6 @@
      "desde_antes": false
     }
    ]
-  },
-  {
-   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
-   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
-   "localidad": "Puerto Arroyo Seco",
-   "buques": [
-    {
-     "mmsi": "538013332",
-     "nombre": "LIMA TRADER",
-     "bandera": "MH",
-     "tipo": "carga",
-     "eslora": 190.0,
-     "fluvial": false,
-     "calado": 6.2,
-     "destino": "ROSARIO",
-     "desde": "2026-12-29T01:11:16Z",
-     "desde_antes": false
-    }
-   ]
   }
  ],
  "fondeados": [
@@ -480,7 +461,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 3,
+ "navegando": 2,
  "rio": {
   "fecha": "2026-12-29",
   "altura": 5.09
