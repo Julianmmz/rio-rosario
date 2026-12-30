@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T20:41:06Z",
+ "actualizado": "2026-12-30T20:51:12Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -219,15 +219,15 @@
    "desde_antes": false
   },
   {
-   "mmsi": "538005964",
-   "nombre": "MERCHIA",
-   "bandera": "MH",
+   "mmsi": "636023029",
+   "nombre": "RED AZALEA",
+   "bandera": "LR",
    "tipo": "carga",
-   "eslora": 200.0,
+   "eslora": 199.0,
    "fluvial": false,
-   "calado": 7.4,
-   "destino": "AR.ROS",
-   "desde": "2026-12-23T02:41:04Z",
+   "calado": 6.9,
+   "destino": "AR ROS",
+   "desde": "2026-12-26T23:01:39Z",
    "desde_antes": false
   },
   {
@@ -363,9 +363,9 @@
    "desde_antes": false
   }
  ],
- "navegando": 10,
+ "navegando": 11,
  "rio": {
-  "fecha": "2026-12-29",
-  "altura": 5.09
+  "fecha": "2026-12-30",
+  "altura": 5.11
  }
 }
