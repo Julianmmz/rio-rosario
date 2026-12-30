@@ -169,7 +169,7 @@ mmsi,imo,nombre,bandera,tipo_ais,eslora,fluvial,llegada,llegada_vista,salida,sal
 538008584,9788679,ND MARITSA,MH,70,200,no,2026-12-21T09:40:56Z,si,,no,carga,louis-dreyfus-commodities-oliveros,131.8,75.8,6.7,10.5,ZONA COMUN
 755075000,,IMPALA CAMPANA.,PY,89,296,si,2026-12-21T10:01:35Z,si,2026-12-21T17:11:13Z,si,transito,,,,2.8,2.8,SAN PEDRO KM 238
 538011512,1043619,DUBAI NATURE,MH,71,199,no,2026-12-21T10:20:55Z,si,2026-12-27T00:50:58Z,si,carga,cofco-international-argentina-s-a-timbues,34.7,87.5,7.1,10.5,KEMBA
-255727000,9769697,NANJING CONFIDENCE,PT,70,180,no,2026-12-21T11:01:38Z,si,,no,carga,zona-franca-santafesina-villa-constitucion,36.5,176.0,6.3,6.3,AR VCN
+255727000,9769697,NANJING CONFIDENCE,PT,70,180,no,2026-12-21T11:01:38Z,si,,no,carga,zona-franca-santafesina-villa-constitucion,36.5,176.2,6.3,6.3,AR VCN
 249191000,1050155,TOINY,MT,70,229,no,2026-12-21T11:50:57Z,si,2026-12-26T07:11:04Z,si,carga,molinos-agro-fray-luis-beltran|aceitera-vicentin-fray-luis-beltran,5.5,99.9,6.9,10.5,RIO GRANDE
 352001914,9493224,ST. OLGA,PA,79,169,no,2026-12-21T12:31:17Z,si,2026-12-26T18:31:25Z,si,carga,cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin,5.3,108.3,5.6,10.1,SY TTS
 563348300,9379985,GINGA PANTHER,SG,89,161,no,2026-12-21T14:20:58Z,si,2026-12-27T09:51:00Z,si,carga,molinos-agro-fray-luis-beltran,74.8,54.5,6.5,10.4,PORT LOUIS
