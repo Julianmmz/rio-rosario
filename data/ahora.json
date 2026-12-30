@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T01:01:38Z",
+ "actualizado": "2026-12-30T01:11:02Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -468,18 +468,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701007072",
-   "nombre": "BASTIANIN",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 41.0,
-   "fluvial": false,
-   "calado": 2.4,
-   "destino": "",
-   "desde": "2026-12-29T21:51:04Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "212759000",
    "nombre": "IOLE R",
    "bandera": "CY",
@@ -514,9 +502,21 @@
    "destino": "AR RCA",
    "desde": "2026-12-29T23:51:02Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "755004073",
+   "nombre": "MBIGUA",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 50.0,
+   "fluvial": true,
+   "calado": 4.5,
+   "destino": "VILLETA-PY",
+   "desde": "2026-12-30T00:40:59Z",
+   "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 4,
  "rio": {
   "fecha": "2026-12-29",
   "altura": 5.09
