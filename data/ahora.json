@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T15:01:41Z",
+ "actualizado": "2026-12-30T15:11:05Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -514,9 +514,21 @@
    "destino": "SAN NICOLASS",
    "desde": "2026-12-30T14:21:04Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "701153000",
+   "nombre": "PAULINO C",
+   "bandera": "AR",
+   "tipo": "tanquero",
+   "eslora": 144.0,
+   "fluvial": false,
+   "calado": 8.2,
+   "destino": "RADA LA PLATA",
+   "desde": "2026-12-30T14:41:05Z",
+   "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-29",
   "altura": 5.09
