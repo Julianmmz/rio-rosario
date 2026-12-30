@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T18:01:37Z",
+ "actualizado": "2026-12-30T18:11:05Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -332,19 +332,19 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701006297",
-   "nombre": "ANTONIO MARIA FERRO",
-   "bandera": "AR",
+   "mmsi": "538007973",
+   "nombre": "V ISALOS",
+   "bandera": "MH",
    "tipo": "carga",
-   "eslora": 45.0,
-   "fluvial": true,
-   "calado": 3.3,
-   "destino": "KM 376",
-   "desde": "2026-12-30T16:51:06Z",
+   "eslora": 180.0,
+   "fluvial": false,
+   "calado": 6.1,
+   "destino": "AR SLO",
+   "desde": "2026-12-30T17:40:59Z",
    "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-29",
   "altura": 5.09
