@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T14:51:07Z",
+ "actualizado": "2026-12-30T15:01:41Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -203,6 +203,63 @@
      "desde_antes": false
     }
    ]
+  },
+  {
+   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
+   "nombre": "Punta Alvear - Cargill Argentina S.A.",
+   "localidad": "Pueblo Esther",
+   "buques": [
+    {
+     "mmsi": "636025806",
+     "nombre": "EPIC C",
+     "bandera": "LR",
+     "tipo": "carga",
+     "eslora": 229.0,
+     "fluvial": false,
+     "calado": 6.4,
+     "destino": "ROSARIO",
+     "desde": "2026-12-29T18:11:20Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "muelle-sin-identificar-puerto-arroyo-seco",
+   "nombre": "Muelle sin identificar",
+   "localidad": "Puerto Arroyo Seco",
+   "buques": [
+    {
+     "mmsi": "701138000",
+     "nombre": "POLARIS",
+     "bandera": "AR",
+     "tipo": "tanquero",
+     "eslora": 128.0,
+     "fluvial": false,
+     "calado": 7.8,
+     "destino": "ARROYO SECO",
+     "desde": "2026-12-30T01:51:02Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "zona-franca-santafesina-villa-constitucion",
+   "nombre": "Zona Franca Santafesina",
+   "localidad": "Villa Constitución",
+   "buques": [
+    {
+     "mmsi": "255727000",
+     "nombre": "NANJING CONFIDENCE",
+     "bandera": "PT",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.3,
+     "destino": "AR VCN",
+     "desde": "2026-12-23T01:11:02Z",
+     "desde_antes": false
+    }
+   ]
   }
  ],
  "fondeados": [
@@ -216,6 +273,18 @@
    "calado": 10.2,
    "destino": "AR AVC",
    "desde": "2026-12-20T23:01:50Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "538005964",
+   "nombre": "MERCHIA",
+   "bandera": "MH",
+   "tipo": "carga",
+   "eslora": 200.0,
+   "fluvial": false,
+   "calado": 7.4,
+   "destino": "AR.ROS",
+   "desde": "2026-12-23T02:41:04Z",
    "desde_antes": false
   },
   {
@@ -255,6 +324,30 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755056000",
+   "nombre": "RE KYRIOS",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 397.0,
+   "fluvial": true,
+   "calado": 2.9,
+   "destino": "ASUNCION",
+   "desde": "2026-12-29T09:31:26Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "255915951",
+   "nombre": "TRUE PRESTIGE",
+   "bandera": "PT",
+   "tipo": "carga",
+   "eslora": 175.0,
+   "fluvial": false,
+   "calado": 6.0,
+   "destino": "ROSARIO",
+   "desde": "2026-12-29T16:41:02Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "563314500",
    "nombre": "GENERAL GUISAN",
    "bandera": "SG",
@@ -291,6 +384,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "352002979",
+   "nombre": "EVA ISTANBUL",
+   "bandera": "PA",
+   "tipo": "carga",
+   "eslora": 179.0,
+   "fluvial": false,
+   "calado": 6.7,
+   "destino": "ARROS",
+   "desde": "2026-12-29T21:11:04Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "701001423",
    "nombre": "GRISEL N",
    "bandera": "AR",
@@ -303,6 +408,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "636017984",
+   "nombre": "SHU GUANG",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.7,
+   "destino": "AR ROS",
+   "desde": "2026-12-29T21:41:02Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "477957200",
    "nombre": "JIN LI",
    "bandera": "HK",
@@ -312,6 +429,18 @@
    "calado": 10.5,
    "destino": "AR RCA",
    "desde": "2026-12-29T23:51:02Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "636016926",
+   "nombre": "HD STAR",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 169.0,
+   "fluvial": false,
+   "calado": 5.8,
+   "destino": "AR ROS",
+   "desde": "2026-12-30T02:41:10Z",
    "desde_antes": false
   },
   {
@@ -351,18 +480,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701007072",
-   "nombre": "BASTIANIN",
-   "bandera": "AR",
-   "tipo": "carga",
-   "eslora": 41.0,
-   "fluvial": false,
-   "calado": 2.4,
-   "destino": "",
-   "desde": "2026-12-30T12:31:26Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "701006297",
    "nombre": "ANTONIO MARIA FERRO",
    "bandera": "AR",
@@ -399,7 +516,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-29",
   "altura": 5.09
