@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T02:31:28Z",
+ "actualizado": "2026-12-30T02:41:10Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -186,25 +186,6 @@
    ]
   },
   {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "564045000",
-     "nombre": "MTM SAVANNAH",
-     "bandera": "SG",
-     "tipo": "tanquero",
-     "eslora": 150.0,
-     "fluvial": false,
-     "calado": 6.1,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-29T14:51:02Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "cargill-argentina-alvear",
    "nombre": "Cargill Argentina",
    "localidad": "Alvear",
@@ -224,25 +205,6 @@
    ]
   },
   {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
-   "buques": [
-    {
-     "mmsi": "636025806",
-     "nombre": "EPIC C",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 6.4,
-     "destino": "ROSARIO",
-     "desde": "2026-12-29T18:11:20Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
    "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
    "localidad": "Puerto Arroyo Seco",
@@ -257,25 +219,6 @@
      "calado": 6.2,
      "destino": "ROSARIO",
      "desde": "2026-12-29T01:11:16Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "zona-franca-santafesina-villa-constitucion",
-   "nombre": "Zona Franca Santafesina",
-   "localidad": "Villa Constitución",
-   "buques": [
-    {
-     "mmsi": "255727000",
-     "nombre": "NANJING CONFIDENCE",
-     "bandera": "PT",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.3,
-     "destino": "AR VCN",
-     "desde": "2026-12-23T01:11:02Z",
      "desde_antes": false
     }
    ]
