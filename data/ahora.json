@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T11:51:04Z",
+ "actualizado": "2026-12-31T12:01:43Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -271,18 +271,6 @@
    "calado": 6.5,
    "destino": "AR ROS",
    "desde": "2026-12-30T20:31:22Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "356320000",
-   "nombre": "AFRICAN ARROW",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 199.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "GN CKY > AR ASO",
-   "desde": "2026-12-30T23:01:49Z",
    "desde_antes": false
   },
   {
