@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T15:31:25Z",
+ "actualizado": "2026-12-31T15:41:15Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -112,18 +112,6 @@
      "calado": 6.5,
      "destino": "AR SLO",
      "desde": "2026-12-29T10:11:04Z",
-     "desde_antes": false
-    },
-    {
-     "mmsi": "311001163",
-     "nombre": "MYTIKAS",
-     "bandera": "BS",
-     "tipo": "carga",
-     "eslora": 183.0,
-     "fluvial": false,
-     "calado": 6.2,
-     "destino": "AR SLO",
-     "desde": "2026-12-30T06:41:01Z",
      "desde_antes": false
     }
    ]
@@ -349,9 +337,21 @@
    "destino": "AR SLO",
    "desde": "2026-12-31T12:01:43Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "636025637",
+   "nombre": "PETER S",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 229.0,
+   "fluvial": false,
+   "calado": 7.0,
+   "destino": "ARSLO",
+   "desde": "2026-12-31T15:11:02Z",
+   "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-30",
   "altura": 5.11
