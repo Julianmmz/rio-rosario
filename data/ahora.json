@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T07:11:16Z",
+ "actualizado": "2026-12-31T07:21:18Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -338,6 +338,18 @@
    "desde_antes": false
   },
   {
+   "mmsi": "755056000",
+   "nombre": "RE KYRIOS",
+   "bandera": "PY",
+   "tipo": "carga",
+   "eslora": 397.0,
+   "fluvial": true,
+   "calado": 2.9,
+   "destino": "ASUNCION",
+   "desde": "2026-12-29T09:31:26Z",
+   "desde_antes": false
+  },
+  {
    "mmsi": "563314500",
    "nombre": "GENERAL GUISAN",
    "bandera": "SG",
@@ -347,18 +359,6 @@
    "calado": 6.5,
    "destino": "AR SLO",
    "desde": "2026-12-29T18:31:23Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "352001185",
-   "nombre": "THESEUS I",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 200.0,
-   "fluvial": false,
-   "calado": 6.9,
-   "destino": "RECALADA",
-   "desde": "2026-12-29T20:41:02Z",
    "desde_antes": false
   },
   {
@@ -434,18 +434,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "356320000",
-   "nombre": "AFRICAN ARROW",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 199.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "GN CKY > AR ASO",
-   "desde": "2026-12-30T23:01:49Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538013009",
    "nombre": "NEW OSHIMA",
    "bandera": "MH",
@@ -516,21 +504,9 @@
    "destino": "BRPNG>ARSLO",
    "desde": "2026-12-31T06:31:39Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "352002979",
-   "nombre": "EVA ISTANBUL",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 179.0,
-   "fluvial": false,
-   "calado": 10.5,
-   "destino": "PESVY",
-   "desde": "2026-12-31T06:41:03Z",
-   "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-30",
   "altura": 5.11
