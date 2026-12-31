@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T15:01:41Z",
+ "actualizado": "2026-12-31T15:11:02Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -112,6 +112,18 @@
      "calado": 6.5,
      "destino": "AR SLO",
      "desde": "2026-12-29T10:11:04Z",
+     "desde_antes": false
+    },
+    {
+     "mmsi": "311001163",
+     "nombre": "MYTIKAS",
+     "bandera": "BS",
+     "tipo": "carga",
+     "eslora": 183.0,
+     "fluvial": false,
+     "calado": 6.2,
+     "destino": "AR SLO",
+     "desde": "2026-12-30T06:41:01Z",
      "desde_antes": false
     }
    ]
@@ -262,18 +274,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "356320000",
-   "nombre": "AFRICAN ARROW",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 199.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "GN CKY > AR ASO",
-   "desde": "2026-12-30T23:01:49Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538013009",
    "nombre": "NEW OSHIMA",
    "bandera": "MH",
@@ -340,7 +340,7 @@
    "tipo": "carga",
    "eslora": 229.0,
    "fluvial": false,
-   "calado": 7.0,
+   "calado": 7.4,
    "destino": "ARSLO",
    "desde": "2026-12-31T08:21:20Z",
    "desde_antes": false
@@ -370,7 +370,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 8,
+ "navegando": 9,
  "rio": {
   "fecha": "2026-12-30",
   "altura": 5.11
