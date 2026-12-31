@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T10:01:33Z",
+ "actualizado": "2026-12-31T10:11:10Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -17,6 +17,25 @@
      "calado": 6.6,
      "destino": "ARRCA",
      "desde": "2026-12-29T17:11:03Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "louis-dreyfus-commodities-oliveros",
+   "nombre": "Louis Dreyfus Commodities",
+   "localidad": "Oliveros",
+   "buques": [
+    {
+     "mmsi": "257474670",
+     "nombre": "SPAR POLLUX",
+     "bandera": "NO",
+     "tipo": "carga",
+     "eslora": 199.0,
+     "fluvial": false,
+     "calado": 6.9,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-31T09:31:34Z",
      "desde_antes": false
     }
    ]
@@ -55,6 +74,25 @@
      "calado": 7.5,
      "destino": "ARSLO",
      "desde": "2026-12-31T02:51:00Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "terminal-6-s-a-timbues",
+   "nombre": "Terminal 6 S.A",
+   "localidad": "Timbúes",
+   "buques": [
+    {
+     "mmsi": "314695000",
+     "nombre": "OHIRAYAMA",
+     "bandera": "BB",
+     "tipo": "carga",
+     "eslora": 183.0,
+     "fluvial": false,
+     "calado": 6.7,
+     "destino": "CI ABJ > AR SLO",
+     "desde": "2026-12-31T09:41:04Z",
      "desde_antes": false
     }
    ]
@@ -344,7 +382,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 13,
+ "navegando": 11,
  "rio": {
   "fecha": "2026-12-30",
   "altura": 5.11
