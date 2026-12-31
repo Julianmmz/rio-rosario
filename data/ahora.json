@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T18:51:01Z",
+ "actualizado": "2026-12-31T18:58:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -60,44 +60,6 @@
    ]
   },
   {
-   "id": "terminal-6-s-a-timbues",
-   "nombre": "Terminal 6 S.A",
-   "localidad": "Timbúes",
-   "buques": [
-    {
-     "mmsi": "314695000",
-     "nombre": "OHIRAYAMA",
-     "bandera": "BB",
-     "tipo": "carga",
-     "eslora": 183.0,
-     "fluvial": false,
-     "calado": 6.7,
-     "destino": "CI ABJ > AR SLO",
-     "desde": "2026-12-31T09:41:04Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin",
-   "nombre": "CARGILL Argentina S.A. - Terminal Quebracho",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "311001163",
-     "nombre": "MYTIKAS",
-     "bandera": "BS",
-     "tipo": "carga",
-     "eslora": 183.0,
-     "fluvial": false,
-     "calado": 6.2,
-     "destino": "AR SLO",
-     "desde": "2026-12-30T06:41:01Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "cofco-international-argentina-s-a-puerto-general-san-martin",
    "nombre": "Cofco International Argentina S.A.",
    "localidad": "Puerto General San Martín",
@@ -147,18 +109,6 @@
    "calado": 10.2,
    "destino": "AR AVC",
    "desde": "2026-12-20T23:01:50Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "563314500",
-   "nombre": "GENERAL GUISAN",
-   "bandera": "SG",
-   "tipo": "carga",
-   "eslora": 197.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "AR SLO",
-   "desde": "2026-12-29T18:31:23Z",
    "desde_antes": false
   },
   {
@@ -282,7 +232,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-30",
   "altura": 5.11
