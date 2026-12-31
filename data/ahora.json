@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T22:01:31Z",
+ "actualizado": "2026-12-31T22:10:57Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -166,7 +166,7 @@
      "tipo": "carga",
      "eslora": 180.0,
      "fluvial": false,
-     "calado": 6.1,
+     "calado": 10.2,
      "destino": "AR SLO",
      "desde": "2026-12-30T22:11:04Z",
      "desde_antes": false
