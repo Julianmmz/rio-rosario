@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T13:31:21Z",
+ "actualizado": "2026-12-31T13:41:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -117,25 +117,6 @@
    ]
   },
   {
-   "id": "terminal-chacabuco-ypf-argentina-puerto-general-san-martin",
-   "nombre": "Terminal Chacabuco - YPF Argentina",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "701098000",
-     "nombre": "PUNTA MEDANOS",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 144.0,
-     "fluvial": false,
-     "calado": 7.9,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-29T19:41:07Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "a-c-a-san-lorenzo-san-lorenzo",
    "nombre": "A.C.A. San Lorenzo",
    "localidad": "San Lorenzo",
@@ -169,18 +150,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701001056",
-   "nombre": "ENRICO H",
-   "bandera": "AR",
-   "tipo": "tanquero",
-   "eslora": 218.0,
-   "fluvial": true,
-   "calado": 2.5,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-28T02:21:02Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636019184",
    "nombre": "PSARROS D",
    "bandera": "LR",
@@ -202,18 +171,6 @@
    "calado": 7.0,
    "destino": "AR SLO",
    "desde": "2026-12-30T07:31:23Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "636015884",
-   "nombre": "GRACE C",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 186.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "AR ROS",
-   "desde": "2026-12-30T20:31:22Z",
    "desde_antes": false
   },
   {
@@ -313,7 +270,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-30",
   "altura": 5.11
