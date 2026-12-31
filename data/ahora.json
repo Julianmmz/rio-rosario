@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T04:51:00Z",
+ "actualizado": "2026-12-31T05:01:49Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -162,6 +162,25 @@
      "calado": 8.8,
      "destino": "RECALADA  P/S",
      "desde": "2026-12-30T03:41:07Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "molinos-agro-fray-luis-beltran",
+   "nombre": "Molinos Agro",
+   "localidad": "Fray Luis Beltran",
+   "buques": [
+    {
+     "mmsi": "538007973",
+     "nombre": "V ISALOS",
+     "bandera": "MH",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.1,
+     "destino": "AR SLO",
+     "desde": "2026-12-30T22:11:04Z",
      "desde_antes": false
     }
    ]
@@ -416,9 +435,21 @@
    "destino": "VILLETA-PY",
    "desde": "2026-12-31T03:31:27Z",
    "desde_antes": false
+  },
+  {
+   "mmsi": "636023029",
+   "nombre": "RED AZALEA",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 199.0,
+   "fluvial": false,
+   "calado": 6.9,
+   "destino": "AR ROS",
+   "desde": "2026-12-31T04:31:27Z",
+   "desde_antes": false
   }
  ],
- "navegando": 11,
+ "navegando": 10,
  "rio": {
   "fecha": "2026-12-30",
   "altura": 5.11
