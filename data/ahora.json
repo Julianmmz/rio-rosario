@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T19:51:00Z",
+ "actualizado": "2026-12-31T20:01:43Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -74,6 +74,25 @@
      "calado": 6.9,
      "destino": "RECALADA",
      "desde": "2026-12-31T08:21:20Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "terminal-chacabuco-ypf-argentina-puerto-general-san-martin",
+   "nombre": "Terminal Chacabuco - YPF Argentina",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "701098000",
+     "nombre": "PUNTA MEDANOS",
+     "bandera": "AR",
+     "tipo": "tanquero",
+     "eslora": 144.0,
+     "fluvial": false,
+     "calado": 7.9,
+     "destino": "SAN LORENZO",
+     "desde": "2026-12-29T19:41:07Z",
      "desde_antes": false
     }
    ]
