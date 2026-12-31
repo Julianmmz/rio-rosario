@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T08:11:07Z",
+ "actualizado": "2026-12-31T08:21:20Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -167,25 +167,6 @@
    ]
   },
   {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "538007973",
-     "nombre": "V ISALOS",
-     "bandera": "MH",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.1,
-     "destino": "AR SLO",
-     "desde": "2026-12-30T22:11:04Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "guide-s-a-villa-gobernador-galvez",
    "nombre": "Guide S.A.",
    "localidad": "Villa Gobernador Gálvez",
@@ -200,25 +181,6 @@
      "calado": 7.5,
      "destino": "ROSARIO",
      "desde": "2026-12-30T19:11:04Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cargill-argentina-alvear",
-   "nombre": "Cargill Argentina",
-   "localidad": "Alvear",
-   "buques": [
-    {
-     "mmsi": "352002017",
-     "nombre": "SOUNION",
-     "bandera": "PA",
-     "tipo": "carga",
-     "eslora": 199.0,
-     "fluvial": false,
-     "calado": 6.4,
-     "destino": "AR ROS",
-     "desde": "2026-12-28T05:41:02Z",
      "desde_antes": false
     }
    ]
@@ -290,18 +252,6 @@
    "calado": 6.5,
    "destino": "AR SLO",
    "desde": "2026-12-29T18:31:23Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "636016926",
-   "nombre": "HD STAR",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 169.0,
-   "fluvial": false,
-   "calado": 5.8,
-   "destino": "AR ROS",
-   "desde": "2026-12-30T02:41:10Z",
    "desde_antes": false
   },
   {
@@ -401,18 +351,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "636023029",
-   "nombre": "RED AZALEA",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 199.0,
-   "fluvial": false,
-   "calado": 6.9,
-   "destino": "AR ROS",
-   "desde": "2026-12-31T04:31:27Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538008378",
    "nombre": "AVRA",
    "bandera": "MH",
@@ -425,7 +363,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 14,
+ "navegando": 13,
  "rio": {
   "fecha": "2026-12-30",
   "altura": 5.11
