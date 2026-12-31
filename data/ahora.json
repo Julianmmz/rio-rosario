@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T12:41:18Z",
+ "actualizado": "2026-12-31T12:51:01Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -169,25 +169,6 @@
      "calado": 8.8,
      "destino": "RECALADA  P/S",
      "desde": "2026-12-30T03:41:07Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "molinos-agro-fray-luis-beltran",
-   "nombre": "Molinos Agro",
-   "localidad": "Fray Luis Beltran",
-   "buques": [
-    {
-     "mmsi": "538007973",
-     "nombre": "V ISALOS",
-     "bandera": "MH",
-     "tipo": "carga",
-     "eslora": 180.0,
-     "fluvial": false,
-     "calado": 6.1,
-     "destino": "AR SLO",
-     "desde": "2026-12-30T22:11:04Z",
      "desde_antes": false
     }
    ]
@@ -368,21 +349,9 @@
    "destino": "AR SLO",
    "desde": "2026-12-31T12:01:43Z",
    "desde_antes": false
-  },
-  {
-   "mmsi": "755075000",
-   "nombre": "IMPALA CAMPANA.",
-   "bandera": "PY",
-   "tipo": "tanquero",
-   "eslora": 296.0,
-   "fluvial": true,
-   "calado": 2.8,
-   "destino": "SAN LORENZO ARG.",
-   "desde": "2026-12-31T12:01:43Z",
-   "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-30",
   "altura": 5.11
