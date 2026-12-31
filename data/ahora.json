@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T19:20:56Z",
+ "actualizado": "2026-12-31T19:31:21Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -306,15 +306,15 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701153000",
-   "nombre": "PAULINO C",
+   "mmsi": "701006245",
+   "nombre": "SAN JOSE V",
    "bandera": "AR",
-   "tipo": "tanquero",
-   "eslora": 144.0,
-   "fluvial": false,
-   "calado": 8.2,
-   "destino": "RADA LA PLATA",
-   "desde": "2026-12-31T18:31:17Z",
+   "tipo": "carga",
+   "eslora": 95.0,
+   "fluvial": true,
+   "calado": 2.5,
+   "destino": "ARROYO SECO",
+   "desde": "2026-12-31T18:51:01Z",
    "desde_antes": false
   }
  ],
