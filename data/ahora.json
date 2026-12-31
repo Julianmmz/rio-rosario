@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T12:01:43Z",
+ "actualizado": "2026-12-31T12:11:05Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -172,44 +172,6 @@
      "desde_antes": false
     }
    ]
-  },
-  {
-   "id": "guide-s-a-villa-gobernador-galvez",
-   "nombre": "Guide S.A.",
-   "localidad": "Villa Gobernador Gálvez",
-   "buques": [
-    {
-     "mmsi": "701001423",
-     "nombre": "GRISEL N",
-     "bandera": "AR",
-     "tipo": "carga",
-     "eslora": 205.0,
-     "fluvial": false,
-     "calado": 7.5,
-     "destino": "ROSARIO",
-     "desde": "2026-12-30T19:11:04Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
-   "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
-   "localidad": "Puerto Arroyo Seco",
-   "buques": [
-    {
-     "mmsi": "538005964",
-     "nombre": "MERCHIA",
-     "bandera": "MH",
-     "tipo": "carga",
-     "eslora": 200.0,
-     "fluvial": false,
-     "calado": 7.4,
-     "destino": "AR.ROS",
-     "desde": "2026-12-31T01:21:16Z",
-     "desde_antes": false
-    }
-   ]
   }
  ],
  "fondeados": [
@@ -223,18 +185,6 @@
    "calado": 10.2,
    "destino": "AR AVC",
    "desde": "2026-12-20T23:01:50Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "701001056",
-   "nombre": "ENRICO H",
-   "bandera": "AR",
-   "tipo": "tanquero",
-   "eslora": 218.0,
-   "fluvial": true,
-   "calado": 2.5,
-   "destino": "SAN LORENZO",
-   "desde": "2026-12-28T02:21:02Z",
    "desde_antes": false
   },
   {
@@ -259,18 +209,6 @@
    "calado": 7.0,
    "destino": "AR SLO",
    "desde": "2026-12-30T07:31:23Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "636015884",
-   "nombre": "GRACE C",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 186.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "AR ROS",
-   "desde": "2026-12-30T20:31:22Z",
    "desde_antes": false
   },
   {
@@ -358,7 +296,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 7,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-30",
   "altura": 5.11
