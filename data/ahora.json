@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T18:01:36Z",
+ "actualizado": "2026-12-31T18:11:03Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -60,20 +60,20 @@
    ]
   },
   {
-   "id": "cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin",
-   "nombre": "CARGILL Argentina S.A. - Terminal Quebracho",
-   "localidad": "Puerto General San Martín",
+   "id": "terminal-6-s-a-timbues",
+   "nombre": "Terminal 6 S.A",
+   "localidad": "Timbúes",
    "buques": [
     {
-     "mmsi": "249804000",
-     "nombre": "SUMMER LADY",
-     "bandera": "MT",
+     "mmsi": "314695000",
+     "nombre": "OHIRAYAMA",
+     "bandera": "BB",
      "tipo": "carga",
-     "eslora": 197.0,
+     "eslora": 183.0,
      "fluvial": false,
-     "calado": 6.5,
-     "destino": "AR SLO",
-     "desde": "2026-12-29T10:11:04Z",
+     "calado": 6.7,
+     "destino": "CI ABJ > AR SLO",
+     "desde": "2026-12-31T09:41:04Z",
      "desde_antes": false
     }
    ]
@@ -134,6 +134,25 @@
      "desde_antes": false
     }
    ]
+  },
+  {
+   "id": "molinos-agro-fray-luis-beltran",
+   "nombre": "Molinos Agro",
+   "localidad": "Fray Luis Beltran",
+   "buques": [
+    {
+     "mmsi": "538007973",
+     "nombre": "V ISALOS",
+     "bandera": "MH",
+     "tipo": "carga",
+     "eslora": 180.0,
+     "fluvial": false,
+     "calado": 6.1,
+     "destino": "AR SLO",
+     "desde": "2026-12-30T22:11:04Z",
+     "desde_antes": false
+    }
+   ]
   }
  ],
  "fondeados": [
@@ -171,18 +190,6 @@
    "calado": 7.0,
    "destino": "AR SLO",
    "desde": "2026-12-30T07:31:23Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "636015884",
-   "nombre": "GRACE C",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 186.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "AR ROS",
-   "desde": "2026-12-30T20:31:22Z",
    "desde_antes": false
   },
   {
@@ -282,7 +289,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 6,
+ "navegando": 7,
  "rio": {
   "fecha": "2026-12-30",
   "altura": 5.11
