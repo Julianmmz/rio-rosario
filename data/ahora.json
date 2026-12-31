@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T21:40:59Z",
+ "actualizado": "2026-12-31T21:50:55Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -267,18 +267,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "356320000",
-   "nombre": "AFRICAN ARROW",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 199.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "GN CKY > AR ASO",
-   "desde": "2026-12-30T23:01:49Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538013009",
    "nombre": "NEW OSHIMA",
    "bandera": "MH",
@@ -399,7 +387,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-31",
   "altura": 5.13
