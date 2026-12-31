@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T20:31:16Z",
+ "actualizado": "2026-12-31T20:40:59Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -60,44 +60,6 @@
    ]
   },
   {
-   "id": "terminal-6-s-a-timbues",
-   "nombre": "Terminal 6 S.A",
-   "localidad": "Timbúes",
-   "buques": [
-    {
-     "mmsi": "314695000",
-     "nombre": "OHIRAYAMA",
-     "bandera": "BB",
-     "tipo": "carga",
-     "eslora": 183.0,
-     "fluvial": false,
-     "calado": 6.7,
-     "destino": "CI ABJ > AR SLO",
-     "desde": "2026-12-31T09:41:04Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin",
-   "nombre": "CARGILL Argentina S.A. - Terminal Quebracho",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "311001163",
-     "nombre": "MYTIKAS",
-     "bandera": "BS",
-     "tipo": "carga",
-     "eslora": 183.0,
-     "fluvial": false,
-     "calado": 6.2,
-     "destino": "AR SLO",
-     "desde": "2026-12-30T06:41:01Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "cofco-international-argentina-s-a-puerto-general-san-martin",
    "nombre": "Cofco International Argentina S.A.",
    "localidad": "Puerto General San Martín",
@@ -112,25 +74,6 @@
      "calado": 6.9,
      "destino": "RECALADA",
      "desde": "2026-12-31T08:21:20Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "terminal-chacabuco-ypf-argentina-puerto-general-san-martin",
-   "nombre": "Terminal Chacabuco - YPF Argentina",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "701098000",
-     "nombre": "PUNTA MEDANOS",
-     "bandera": "AR",
-     "tipo": "tanquero",
-     "eslora": 144.0,
-     "fluvial": false,
-     "calado": 7.9,
-     "destino": "SAN LORENZO",
-     "desde": "2026-12-29T19:41:07Z",
      "desde_antes": false
     }
    ]
@@ -190,18 +133,6 @@
    "calado": 7.0,
    "destino": "AR SLO",
    "desde": "2026-12-30T07:31:23Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "636015884",
-   "nombre": "GRACE C",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 186.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "AR ROS",
-   "desde": "2026-12-30T20:31:22Z",
    "desde_antes": false
   },
   {
@@ -325,7 +256,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 2,
+ "navegando": 3,
  "rio": {
   "fecha": "2026-12-30",
   "altura": 5.11
