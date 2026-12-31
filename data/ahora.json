@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T05:01:49Z",
+ "actualizado": "2026-12-31T05:11:04Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -205,25 +205,6 @@
    ]
   },
   {
-   "id": "punta-alvear-cargill-argentina-s-a-pueblo-esther",
-   "nombre": "Punta Alvear - Cargill Argentina S.A.",
-   "localidad": "Pueblo Esther",
-   "buques": [
-    {
-     "mmsi": "636025806",
-     "nombre": "EPIC C",
-     "bandera": "LR",
-     "tipo": "carga",
-     "eslora": 229.0,
-     "fluvial": false,
-     "calado": 6.4,
-     "destino": "ROSARIO",
-     "desde": "2026-12-29T18:11:20Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
    "id": "dreyfus-lagos-ldc-argentina-s-a-puerto-arroyo-seco",
    "nombre": "Dreyfus Lagos - LDC Argentina S.A.",
    "localidad": "Puerto Arroyo Seco",
@@ -377,18 +358,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "356320000",
-   "nombre": "AFRICAN ARROW",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 199.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "GN CKY > AR ASO",
-   "desde": "2026-12-30T23:01:49Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538013009",
    "nombre": "NEW OSHIMA",
    "bandera": "MH",
@@ -434,18 +403,6 @@
    "calado": 4.5,
    "destino": "VILLETA-PY",
    "desde": "2026-12-31T03:31:27Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "636023029",
-   "nombre": "RED AZALEA",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 199.0,
-   "fluvial": false,
-   "calado": 6.9,
-   "destino": "AR ROS",
-   "desde": "2026-12-31T04:31:27Z",
    "desde_antes": false
   }
  ],
