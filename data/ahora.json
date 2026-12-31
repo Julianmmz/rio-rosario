@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T09:21:10Z",
+ "actualizado": "2026-12-31T09:31:34Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -74,25 +74,6 @@
      "calado": 6.5,
      "destino": "AR SLO",
      "desde": "2026-12-29T10:11:04Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "oil-combustibles-puerto-general-san-martin",
-   "nombre": "Oil Combustibles",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "755075000",
-     "nombre": "IMPALA CAMPANA.",
-     "bandera": "PY",
-     "tipo": "tanquero",
-     "eslora": 296.0,
-     "fluvial": true,
-     "calado": 2.8,
-     "destino": "SAN LORENZO ARG.",
-     "desde": "2026-12-31T05:11:04Z",
      "desde_antes": false
     }
    ]
@@ -365,18 +346,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "755004073",
-   "nombre": "MBIGUA",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 50.0,
-   "fluvial": true,
-   "calado": 4.5,
-   "destino": "VILLETA-PY",
-   "desde": "2026-12-31T03:31:27Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538008378",
    "nombre": "AVRA",
    "bandera": "MH",
@@ -413,7 +382,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 13,
+ "navegando": 12,
  "rio": {
   "fecha": "2026-12-30",
   "altura": 5.11
