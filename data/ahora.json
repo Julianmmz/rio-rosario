@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T11:31:39Z",
+ "actualizado": "2026-12-31T11:37:28Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -238,18 +238,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "636016926",
-   "nombre": "HD STAR",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 169.0,
-   "fluvial": false,
-   "calado": 5.8,
-   "destino": "AR ROS",
-   "desde": "2026-12-30T02:41:10Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "636019184",
    "nombre": "PSARROS D",
    "bandera": "LR",
@@ -382,7 +370,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 9,
+ "navegando": 8,
  "rio": {
   "fecha": "2026-12-30",
   "altura": 5.11
