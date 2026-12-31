@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T05:41:01Z",
+ "actualizado": "2026-12-31T05:50:58Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -129,6 +129,25 @@
    ]
   },
   {
+   "id": "oil-combustibles-puerto-general-san-martin",
+   "nombre": "Oil Combustibles",
+   "localidad": "Puerto General San Martín",
+   "buques": [
+    {
+     "mmsi": "755075000",
+     "nombre": "IMPALA CAMPANA.",
+     "bandera": "PY",
+     "tipo": "tanquero",
+     "eslora": 296.0,
+     "fluvial": true,
+     "calado": 2.8,
+     "destino": "SAN LORENZO ARG.",
+     "desde": "2026-12-31T05:11:04Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
    "id": "cofco-international-argentina-s-a-puerto-general-san-martin",
    "nombre": "Cofco International Argentina S.A.",
    "localidad": "Puerto General San Martín",
@@ -140,8 +159,8 @@
      "tipo": "carga",
      "eslora": 225.0,
      "fluvial": false,
-     "calado": 6.4,
-     "destino": "AR SLO",
+     "calado": 9.4,
+     "destino": "AR RAM",
      "desde": "2026-12-28T14:11:11Z",
      "desde_antes": false
     }
@@ -472,6 +491,18 @@
    "calado": 4.5,
    "destino": "VILLETA-PY",
    "desde": "2026-12-31T03:31:27Z",
+   "desde_antes": false
+  },
+  {
+   "mmsi": "636023029",
+   "nombre": "RED AZALEA",
+   "bandera": "LR",
+   "tipo": "carga",
+   "eslora": 199.0,
+   "fluvial": false,
+   "calado": 6.9,
+   "destino": "AR ROS",
+   "desde": "2026-12-31T04:31:27Z",
    "desde_antes": false
   }
  ],
