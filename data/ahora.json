@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T00:21:01Z",
+ "actualizado": "2026-12-31T00:31:41Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -370,18 +370,6 @@
    "desde_antes": false
   },
   {
-   "mmsi": "701153000",
-   "nombre": "PAULINO C",
-   "bandera": "AR",
-   "tipo": "tanquero",
-   "eslora": 144.0,
-   "fluvial": false,
-   "calado": 8.2,
-   "destino": "RADA LA PLATA",
-   "desde": "2026-12-30T14:41:05Z",
-   "desde_antes": false
-  },
-  {
    "mmsi": "538012887",
    "nombre": "YANGON",
    "bandera": "MH",
@@ -390,18 +378,6 @@
    "fluvial": false,
    "calado": 7.5,
    "destino": "ARSLO",
-   "desde": "2026-12-30T20:31:22Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "636015884",
-   "nombre": "GRACE C",
-   "bandera": "LR",
-   "tipo": "carga",
-   "eslora": 186.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "AR ROS",
    "desde": "2026-12-30T20:31:22Z",
    "desde_antes": false
   },
@@ -430,7 +406,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 4,
+ "navegando": 5,
  "rio": {
   "fecha": "2026-12-30",
   "altura": 5.11
