@@ -1,26 +1,7 @@
 {
- "actualizado": "2026-12-31T17:20:57Z",
+ "actualizado": "2026-12-31T17:31:20Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
-  {
-   "id": "renova-oliveros",
-   "nombre": "Renova",
-   "localidad": "Oliveros",
-   "buques": [
-    {
-     "mmsi": "212426000",
-     "nombre": "AEOLIA",
-     "bandera": "CY",
-     "tipo": "carga",
-     "eslora": 199.0,
-     "fluvial": false,
-     "calado": 10.5,
-     "destino": "NZ LYT",
-     "desde": "2026-12-29T17:11:03Z",
-     "desde_antes": false
-    }
-   ]
-  },
   {
    "id": "louis-dreyfus-commodities-oliveros",
    "nombre": "Louis Dreyfus Commodities",
@@ -74,6 +55,25 @@
      "calado": 7.5,
      "destino": "ARSLO",
      "desde": "2026-12-31T02:51:00Z",
+     "desde_antes": false
+    }
+   ]
+  },
+  {
+   "id": "terminal-6-s-a-timbues",
+   "nombre": "Terminal 6 S.A",
+   "localidad": "Timbúes",
+   "buques": [
+    {
+     "mmsi": "314695000",
+     "nombre": "OHIRAYAMA",
+     "bandera": "BB",
+     "tipo": "carga",
+     "eslora": 183.0,
+     "fluvial": false,
+     "calado": 6.7,
+     "destino": "CI ABJ > AR SLO",
+     "desde": "2026-12-31T09:41:04Z",
      "desde_antes": false
     }
    ]
@@ -370,7 +370,7 @@
    "desde_antes": false
   }
  ],
- "navegando": 5,
+ "navegando": 6,
  "rio": {
   "fecha": "2026-12-30",
   "altura": 5.11
