@@ -245,7 +245,7 @@ mmsi,imo,nombre,bandera,tipo_ais,eslora,fluvial,llegada,llegada_vista,salida,sal
 636027150,9343625,ALETHINI,LR,70,177,no,2026-12-28T13:01:37Z,si,2026-12-31T08:11:07Z,si,carga,bunge-argentina-s-a-terminal-muelle-pampa-puerto-general-san-martin,5.0,50.3,6.6,10.2,DZBJA
 701007072,2471,BASTIANIN,AR,70,41,no,2026-12-28T13:11:18Z,si,2026-12-30T21:21:03Z,si,espera,,,,2.4,2.4,
 755004318,,NAUTIC TWIN,PY,,120,si,2026-12-28T15:01:42Z,si,2026-12-29T03:51:04Z,si,transito,,,,2.8,2.8,ASUNCION
-212426000,9736157,AEOLIA,CY,70,199,no,2026-12-28T16:41:09Z,si,,no,carga,renova-oliveros,17.8,48.2,6.6,10.5,NZ LYT
+212426000,9736157,AEOLIA,CY,70,199,no,2026-12-28T16:41:09Z,si,2026-12-31T22:40:56Z,si,carga,renova-oliveros,17.8,48.2,6.6,10.5,NZ LYT
 311001163,1015466,MYTIKAS,BS,70,183,no,2026-12-28T16:51:12Z,si,,no,carga,cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin,30.5,41.7,6.7,6.2,AR SLO
 701124000,9452816,JULIO A,AR,89,120,no,2026-12-28T20:21:03Z,si,2026-12-28T21:51:00Z,si,transito,,,,8.1,5.2,DOCK SUD
 249804000,9679139,SUMMER LADY,MT,70,197,no,2026-12-28T22:41:02Z,si,,no,carga,cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin,4.8,55.8,6.5,6.5,AR SLO
