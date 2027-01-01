@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T23:50:59Z",
+ "actualizado": "2026-12-31T23:59:18Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -377,18 +377,6 @@
    "calado": 6.5,
    "destino": "AR SLO",
    "desde": "2026-12-31T19:41:04Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "755004073",
-   "nombre": "MBIGUA",
-   "bandera": "PY",
-   "tipo": "carga",
-   "eslora": 50.0,
-   "fluvial": true,
-   "calado": 4.5,
-   "destino": "VILLETA-PY",
-   "desde": "2026-12-31T21:31:16Z",
    "desde_antes": false
   },
   {
