@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T00:20:55Z",
+ "actualizado": "2027-01-01T00:31:14Z",
  "ventana_desde": "2026-12-14T00:59:23Z",
  "terminales": [
   {
@@ -74,25 +74,6 @@
      "calado": 6.7,
      "destino": "CI ABJ > AR SLO",
      "desde": "2026-12-31T09:41:04Z",
-     "desde_antes": false
-    }
-   ]
-  },
-  {
-   "id": "cargill-argentina-s-a-terminal-quebracho-puerto-general-san-martin",
-   "nombre": "CARGILL Argentina S.A. - Terminal Quebracho",
-   "localidad": "Puerto General San Martín",
-   "buques": [
-    {
-     "mmsi": "311001163",
-     "nombre": "MYTIKAS",
-     "bandera": "BS",
-     "tipo": "carga",
-     "eslora": 183.0,
-     "fluvial": false,
-     "calado": 6.2,
-     "destino": "AR SLO",
-     "desde": "2026-12-30T06:41:01Z",
      "desde_antes": false
     }
    ]
@@ -233,18 +214,6 @@
    "calado": 6.5,
    "destino": "AR ROS",
    "desde": "2026-12-30T20:31:22Z",
-   "desde_antes": false
-  },
-  {
-   "mmsi": "356320000",
-   "nombre": "AFRICAN ARROW",
-   "bandera": "PA",
-   "tipo": "carga",
-   "eslora": 199.0,
-   "fluvial": false,
-   "calado": 6.5,
-   "destino": "GN CKY > AR ASO",
-   "desde": "2026-12-30T23:01:49Z",
    "desde_antes": false
   },
   {
